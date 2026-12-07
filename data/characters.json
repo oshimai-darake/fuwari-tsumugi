@@ -2120,5 +2120,20 @@
     "id": "80d0fe83-1365-44c4-aeca-49de71230cc9",
     "created_at": "2026-11-09T08:29:53.690Z",
     "icon_path": "icons/80d0fe83-1365-44c4-aeca-49de71230cc9.webp"
+  },
+  {
+    "character_name": "ロンヤオ",
+    "owner_name": "サクラサク",
+    "gender": "男性",
+    "prompt_with_outfit": "ample sclera, bold upper eyelids, delicate long lashes, no dark iris outlines, layered fine multicolored radial hatching, darker upper irises, diagonally hatched pupils, tiny non-glowing complementary-color dot at each pupil center, palereverie, prismatic lighting, iridescent highlights, delicate linework, detailed hair strands, luminous eyes, soft translucent colors, glossy reflections, glossy lips, reddish under eyes, (blue eyes:1.3), blue irises, blond hair, long blond hair, (long ponytail:1.2), high ponytail, hair past shoulders, male, (yellow tai chi suit:1.2), yellow kung fu uniform, yellow tangzhuang, mandarin collar, knotted buttons, long sleeves, wide sleeves, loose pants",
+    "prompt_without_outfit": "ample sclera, bold upper eyelids, delicate long lashes, no dark iris outlines, layered fine multicolored radial hatching, darker upper irises, diagonally hatched pupils, tiny non-glowing complementary-color dot at each pupil center, palereverie, prismatic lighting, iridescent highlights, delicate linework, detailed hair strands, luminous eyes, soft translucent colors, glossy reflections, glossy lips, reddish under eyes, (blue eyes:1.3), blue irises, blond hair, long blond hair, (long ponytail:1.2), high ponytail, hair past shoulders, male",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前:ロンヤオ\n年齢:26歳\n身長:182cm\n嫌いな人:身内を傷つける人\n\n見た目:金髪、碧眼、ポニテール。黄色の太極服を着ている。肌が綺麗。ヨーロッパ系の顔立ち。\n\n性格:常に笑顔。微笑みが耐えない。甘え上手で貢がれ体質。出会って3秒で初対面の人と仲良くなれる。コミュ力高い。陽キャ。\n\n備考:インホァの義兄であり兄弟子。インホァが甘え上手で甘やかし上手になった原因。\nインホァ限定で甘やかす。\n\n過去:中国の奥地にある人体強化施設の初めて生き残った被検体第3号。幼い頃からの実験の結果、傷の回復スピードが異常に早い。赤血球の数が通常の倍以上ある。薬剤耐性が高い。傷の治りが早い代償として、短命である。\n18歳の時に他の仲間ふたりと共闘し、施設を土砂崩れで埋めた実行犯。\n共に生き残ったインホァと仲間と共に裏社会で生きていく。",
+    "image_colors": [
+      "#F2CB30"
+    ],
+    "id": "4b3888b8-1488-4e49-839c-ee536128eac5",
+    "created_at": "2026-12-07T10:59:13.095Z",
+    "icon_path": "icons/4b3888b8-1488-4e49-839c-ee536128eac5.jpg"
   }
 ]
