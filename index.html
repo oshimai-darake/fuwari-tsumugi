@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ふわり×つむぎ図鑑</title>
+<style>
+  :root{ --ink:#33313e; --muted:#8a8698; --line:#e6e2ef; --accent:#7a6fd0; --accent2:#e58bb1; --bg:#faf8fd; --card:#fff; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  header{ position:sticky; top:0; z-index:50; background:rgba(255,255,255,.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  .hwrap{ max-width:1020px; margin:0 auto; padding:10px 16px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .logo{ font-weight:700; font-size:17px; letter-spacing:.06em; cursor:pointer; }
+  .logo span{ color:var(--accent); }
+  nav{ margin-left:auto; display:flex; gap:6px; flex-wrap:wrap; }
+  nav button{ border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 14px; font-size:13px; cursor:pointer; color:var(--ink); }
+  nav button.on{ background:var(--accent); border-color:var(--accent); color:#fff; }
+  main{ max-width:1020px; margin:0 auto; padding:22px 16px 60px; }
+  h1{ font-size:22px; letter-spacing:.05em; margin-bottom:6px; }
+  h2{ font-size:16px; letter-spacing:.05em; margin:26px 0 10px; border-left:4px solid var(--accent); padding-left:9px; }
+  .sub{ color:var(--muted); font-size:13px; }
+  .entrances{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px; }
+  @media (max-width:640px){ .entrances{ grid-template-columns:1fr; } }
+  .ent{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; cursor:pointer; box-shadow:0 4px 16px rgba(90,80,160,.06); }
+  .ent:hover{ border-color:var(--accent); }
+  .ent .big{ font-size:19px; font-weight:700; }
+  .ent .n{ color:var(--accent); font-weight:700; }
+  .tools{ display:flex; gap:8px; flex-wrap:wrap; margin:14px 0; align-items:center; }
+  .tools input[type=search], .tools select{ border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:14px; background:#fff; color:var(--ink); }
+  .tools input[type=search]{ flex:1 1 200px; }
+  .btn{ border:1px solid var(--accent); color:var(--accent); background:#fff; border-radius:999px; padding:7px 16px; font-size:13px; cursor:pointer; }
+  .btn.primary{ background:var(--accent); color:#fff; }
+  .btn.small{ padding:4px 12px; font-size:12px; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(128px,1fr)); gap:12px; margin-top:12px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px; text-align:center; cursor:pointer; position:relative; }
+  .card:hover{ border-color:var(--accent); }
+  .card img{ width:84px; height:84px; object-fit:cover; border-radius:50%; background:#eee; }
+  .card .nm{ font-weight:700; font-size:13.5px; margin-top:6px; word-break:break-all; }
+  .card .ow{ color:var(--muted); font-size:11.5px; word-break:break-all; }
+  .fav{ position:absolute; top:6px; right:8px; border:none; background:none; font-size:16px; cursor:pointer; color:#cfc9dd; }
+  .fav.on{ color:#f2b134; }
+  .swatches{ display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; }
+  .sw{ width:22px; height:22px; border-radius:50%; border:1px solid var(--line); cursor:pointer; }
+  .sw.on{ outline:2px solid var(--accent); outline-offset:2px; }
+  .detail{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; }
+  .dhead{ display:flex; gap:18px; flex-wrap:wrap; align-items:flex-start; }
+  .dhead img{ width:132px; height:132px; border-radius:18px; object-fit:cover; background:#eee; }
+  .dhead .nm{ font-size:21px; font-weight:700; }
+  .meta{ color:var(--muted); font-size:13px; }
+  .meta b{ color:var(--ink); }
+  .alink{ color:var(--accent); cursor:pointer; text-decoration:underline; }
+  pre.prompt{ white-space:pre-wrap; word-break:break-word; background:#f6f4fb; border:1px solid var(--line); border-radius:10px; padding:12px; font-size:12.5px; max-height:300px; overflow:auto; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  .chips{ display:flex; gap:6px; flex-wrap:wrap; }
+  .chip{ background:#efeafd; color:#5a4fb0; border-radius:999px; padding:3px 11px; font-size:12px; }
+  .colors{ display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+  .cdot{ width:20px; height:20px; border-radius:50%; border:1px solid var(--line); display:inline-block; vertical-align:-4px; margin-right:4px; }
+  .kv{ margin:8px 0; font-size:14px; }
+  .kv .k{ color:var(--muted); font-size:12px; display:block; }
+  .pre{ white-space:pre-wrap; word-break:break-word; }
+  .toast{ position:fixed; left:50%; bottom:26px; transform:translateX(-50%); background:#33313e; color:#fff; padding:9px 20px; border-radius:999px; font-size:13px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:99; }
+  .toast.show{ opacity:1; }
+  footer{ max-width:1020px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:12px; }
+  a{ color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <div class="logo" onclick="go('#/')">ふわり<span>×</span>つむぎ図鑑</div>
+    <nav>
+      <button id="nav-chars" onclick="go('#/chars')">キャラから探す</button>
+      <button id="nav-authors" onclick="go('#/authors')">作者から探す</button>
+      <button onclick="location.href='apply.html'">登録申請</button>
+      <button onclick="location.href='studio.html'">管理</button>
+    </nav>
+  </div>
+</header>
+<main id="app"><p class="sub">読み込んでいます…</p></main>
+<footer>ふわり（キャラ図鑑）とつむぎ（作者図鑑）の統合版です。キャラと作者はIDでつながっています。</footer>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+let CHARS = [], PROFS = [], LINKS = [];
+const linkByChar = {}, charsByProf = {};
+let favs = [];
+try { favs = JSON.parse(localStorage.getItem('ft-favs') || '[]'); } catch(e) { favs = []; }
+const PERM = { allowed: '許可', disallowed: '不許可', undecided: '未定' };
+function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function go(hash){ if(location.hash === hash) route(); else location.hash = hash; }
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2200); }
+async function copyText(text, label){
+  try { await navigator.clipboard.writeText(text); toast((label || 'プロンプト') + 'をコピーしました'); }
+  catch(e){ const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); toast((label || 'プロンプト') + 'をコピーしました'); } catch(_){ toast('コピーできませんでした'); } ta.remove(); }
+}
+function profOf(charId){
+  const l = linkByChar[charId];
+  if(l && l.status === 'confirmed' && l.profile_id) return PROFS.find(p => p.id === l.profile_id) || null;
+  return null;
+}
+function isFav(id){ return favs.includes(id); }
+function toggleFav(id, ev){
+  if(ev) ev.stopPropagation();
+  favs = isFav(id) ? favs.filter(f => f !== id) : [...favs, id];
+  localStorage.setItem('ft-favs', JSON.stringify(favs));
+  route();
+}
+async function load(){
+  const [c, p, l] = await Promise.all([
+    fetch('data/characters.json').then(r => r.json()),
+    fetch('data/profiles.json').then(r => r.json()),
+    fetch('data/author-links.json').then(r => r.json()),
+  ]);
+  CHARS = c; PROFS = p; LINKS = l;
+  for(const lk of LINKS){
+    linkByChar[lk.character_id] = lk;
+    if(lk.status === 'confirmed' && lk.profile_id){
+      (charsByProf[lk.profile_id] = charsByProf[lk.profile_id] || []).push(lk.character_id);
+    }
+  }
+  route();
+}
+function setNav(which){
+  $('#nav-chars').classList.toggle('on', which === 'chars');
+  $('#nav-authors').classList.toggle('on', which === 'authors');
+}
+function cardHtml(c){
+  return `<div class="card" onclick="go('#/char/${c.id}')">
+    <button class="fav ${isFav(c.id) ? 'on' : ''}" title="お気に入り" onclick="toggleFav('${c.id}', event)">★</button>
+    <img src="${esc(c.icon_path)}" alt="" loading="lazy">
+    <div class="nm">${esc(c.character_name)}</div>
+    <div class="ow">${esc(c.owner_name)}</div>
+  </div>`;
+}
+function viewHome(){
+  setNav('');
+  const latest = [...CHARS].sort((a, b) => (b.created_at || '').localeCompare(a.created_at || '')).slice(0, 6);
+  $('#app').innerHTML = `
+    <h1>ふわり×つむぎ図鑑</h1>
+    <p class="sub">キャラ ${CHARS.length} 件・作者 ${PROFS.length} 件を登録しています。キャラの作者名から作者プロフィールへ、作者の作品一覧から各キャラへ移動できます。</p>
+    <div class="entrances">
+      <div class="ent" onclick="go('#/chars')"><div class="big">キャラから探す</div><p class="sub">ふわりキャラ図鑑 ― <span class="n">${CHARS.length}</span> キャラ</p></div>
+      <div class="ent" onclick="go('#/authors')"><div class="big">作者から探す</div><p class="sub">つむぎ作者図鑑 ― <span class="n">${PROFS.length}</span> 作者</p></div>
+    </div>
+    <h2>最近の登録</h2>
+    <div class="grid">${latest.map(cardHtml).join('')}</div>
+    <h2>ランダムで出会う</h2>
+    <p class="sub">登録キャラの中から1件、ランダムで開きます。</p>
+    <p style="margin-top:10px"><button class="btn primary" onclick="randomChar()">ランダムで1キャラ開く</button></p>`;
+}
+function randomChar(){
+  const c = CHARS[Math.floor(Math.random() * CHARS.length)];
+  if(c) go('#/char/' + c.id);
+}
+let charQuery = { q: '', gender: '', sort: 'created', favOnly: false, color: '' };
+function viewChars(){
+  setNav('chars');
+  const genders = ['男性', '女性', 'その他', '無性', '不明', '非公開'];
+  const allColors = [...new Set(CHARS.flatMap(c => c.image_colors || []))];
+  $('#app').innerHTML = `
+    <h1>キャラから探す</h1>
+    <p class="sub">ふわりキャラ図鑑 ― 全 ${CHARS.length} 件</p>
+    <div class="tools">
+      <input type="search" id="q" placeholder="キャラ名・作者名・設定で検索" value="${esc(charQuery.q)}">
+      <select id="gender"><option value="">性別：すべて</option>${genders.map(g => `<option value="${g}" ${charQuery.gender === g ? 'selected' : ''}>${g}</option>`).join('')}</select>
+      <select id="sort">
+        <option value="created" ${charQuery.sort === 'created' ? 'selected' : ''}>登録順</option>
+        <option value="name" ${charQuery.sort === 'name' ? 'selected' : ''}>キャラ名順</option>
+        <option value="owner" ${charQuery.sort === 'owner' ? 'selected' : ''}>作者名順</option>
+      </select>
+      <label class="sub"><input type="checkbox" id="favOnly" ${charQuery.favOnly ? 'checked' : ''}> ★のみ</label>
+      <button class="btn" onclick="randomChar()">ランダム</button>
+    </div>
+    ${allColors.length ? `<div class="sub">イメージカラーで探す</div><div class="swatches">${allColors.map(col => `<span class="sw ${charQuery.color === col ? 'on' : ''}" title="${esc(col)}" style="background:${esc(col)}" onclick="pickColor('${esc(col)}')"></span>`).join('')}</div>` : ''}
+    <div id="charGrid"></div>`;
+  const update = () => {
+    charQuery.q = $('#q').value; charQuery.gender = $('#gender').value; charQuery.sort = $('#sort').value; charQuery.favOnly = $('#favOnly').checked;
+    renderCharGrid();
+  };
+  $('#q').addEventListener('input', update);
+  $('#gender').addEventListener('change', update);
+  $('#sort').addEventListener('change', update);
+  $('#favOnly').addEventListener('change', update);
+  renderCharGrid();
+}
+function pickColor(col){
+  charQuery.color = charQuery.color === col ? '' : col;
+  viewChars();
+}
+function renderCharGrid(){
+  let list = CHARS.filter(c => {
+    if(charQuery.gender && c.gender !== charQuery.gender) return false;
+    if(charQuery.favOnly && !isFav(c.id)) return false;
+    if(charQuery.color && !(c.image_colors || []).includes(charQuery.color)) return false;
+    if(charQuery.q){
+      const q = charQuery.q.toLowerCase();
+      const hay = [c.character_name, c.owner_name, c.character_settings || ''].join('\n').toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  if(charQuery.sort === 'name') list.sort((a, b) => a.character_name.localeCompare(b.character_name, 'ja'));
+  else if(charQuery.sort === 'owner') list.sort((a, b) => a.owner_name.localeCompare(b.owner_name, 'ja') || a.character_name.localeCompare(b.character_name, 'ja'));
+  else list.sort((a, b) => (a.created_at || '').localeCompare(b.created_at || ''));
+  $('#charGrid').innerHTML = `<p class="sub">${list.length} 件</p>` +
+    (list.length ? `<div class="grid">${list.map(cardHtml).join('')}</div>` : '<p class="sub" style="margin-top:14px">見つかりませんでした。</p>');
+}
+function promptBlock(title, text){
+  if(!text) return '';
+  const key = 'p' + Math.random().toString(36).slice(2, 9);
+  window._prompts = window._prompts || {};
+  window._prompts[key] = text;
+  return `<h2>${esc(title)}</h2><pre class="prompt">${esc(text)}</pre><p style="margin-top:8px"><button class="btn small" onclick="copyText(window._prompts['${key}'], '${esc(title)}')">コピー</button></p>`;
+}
+function viewChar(id){
+  setNav('chars');
+  const c = CHARS.find(x => x.id === id);
+  if(!c){ $('#app').innerHTML = '<p class="sub">キャラが見つかりません。</p>'; return; }
+  const prof = profOf(id);
+  const authorHtml = prof
+    ? `<span class="alink" onclick="go('#/author/${prof.id}')">${esc(c.owner_name)}</span>（作者プロフィールへ）`
+    : esc(c.owner_name);
+  $('#app').innerHTML = `
+    <p class="sub"><span class="alink" onclick="go('#/chars')">← キャラ一覧</span></p>
+    <div class="detail" style="margin-top:12px">
+      <div class="dhead">
+        <img src="${esc(c.icon_path)}" alt="">
+        <div>
+          <div class="nm">${esc(c.character_name)}</div>
+          <p class="meta">作者：<b>${authorHtml}</b></p>
+          <p class="meta">性別：<b>${esc(c.gender)}</b> ／ 登録：<b>${esc((c.created_at || '').slice(0, 10))}</b></p>
+          <p class="meta">PixAI秘匿プロンプト：<b>${esc(PERM[c.pixai_hidden_prompt] || c.pixai_hidden_prompt)}</b></p>
+          <p style="margin-top:8px"><button class="btn small" onclick="toggleFav('${c.id}', event)">${isFav(c.id) ? '★ お気に入り済み' : '☆ お気に入り'}</button></p>
+        </div>
+      </div>
+      ${promptBlock('プロンプト（服あり）', c.prompt_with_outfit)}
+      ${promptBlock('プロンプト（服なし）', c.prompt_without_outfit)}
+      ${c.character_settings ? `<h2>キャラ設定</h2><p class="pre">${esc(c.character_settings)}</p>` : ''}
+      ${(c.image_colors && c.image_colors.length) ? `<h2>イメージカラー</h2><div class="colors">${c.image_colors.map(col => `<span><span class="cdot" style="background:${esc(col)}"></span>${esc(col)}</span>`).join('')}</div>` : ''}
+      ${(c.image_songs && c.image_songs.length) ? `<h2>イメージソング</h2>${c.image_songs.map(s => `<p class="kv">${esc(s)}</p>`).join('')}` : ''}
+      ${(c.extra_blocks || []).map(b => `<h2>${esc(b.title)}</h2><p class="pre">${esc(b.text)}</p><p style="margin-top:6px"><button class="btn small" onclick='copyText(${JSON.stringify(b.text)}, ${JSON.stringify(b.title)})'>コピー</button></p>`).join('')}
+    </div>`;
+}
+function viewAuthors(){
+  setNav('authors');
+  const rows = PROFS.map(p => {
+    const n = (charsByProf[p.id] || []).length;
+    return `<div class="card" style="text-align:left" onclick="go('#/author/${p.id}')">
+      <div class="nm" style="margin-top:0">${esc(p.name)}</div>
+      <div class="ow">登録キャラ ${n} 件</div>
+      <div class="chips" style="margin-top:6px">${(p.activities || []).slice(0, 4).map(a => `<span class="chip">${esc(a)}</span>`).join('')}</div>
+    </div>`;
+  }).join('');
+  $('#app').innerHTML = `<h1>作者から探す</h1><p class="sub">つむぎ作者図鑑 ― 全 ${PROFS.length} 件</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">${rows}</div>`;
+}
+function linkList(title, urls){
+  if(!urls || !urls.length) return '';
+  return `<div class="kv"><span class="k">${esc(title)}</span>${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`).join('<br>')}</div>`;
+}
+function viewAuthor(id){
+  setNav('authors');
+  const p = PROFS.find(x => x.id === id);
+  if(!p){ $('#app').innerHTML = '<p class="sub">作者が見つかりません。</p>'; return; }
+  const myChars = (charsByProf[id] || []).map(cid => CHARS.find(c => c.id === cid)).filter(Boolean);
+  $('#app').innerHTML = `
+    <p class="sub"><span class="alink" onclick="go('#/authors')">← 作者一覧</span></p>
+    <div class="detail" style="margin-top:12px">
+      <div class="nm" style="font-size:21px;font-weight:700">${esc(p.name)}</div>
+      ${p.birthday ? `<div class="kv"><span class="k">誕生日</span>${esc(p.birthday)}</div>` : ''}
+      ${(p.activities && p.activities.length) ? `<div class="kv"><span class="k">活動</span><span class="chips">${p.activities.map(a => `<span class="chip">${esc(a)}</span>`).join('')}</span></div>` : ''}
+      ${p.other ? `<div class="kv"><span class="k">その他の活動</span>${esc(p.other)}</div>` : ''}
+      ${p.intro ? `<div class="kv"><span class="k">自己紹介</span><span class="pre">${esc(p.intro)}</span></div>` : ''}
+      ${p.zeta ? `<div class="kv"><span class="k">zeta</span><span class="pre">${esc(p.zeta)}</span></div>` : ''}
+      ${p.met ? `<div class="kv"><span class="k">出会い</span><span class="pre">${esc(p.met)}</span></div>` : ''}
+      ${p.fuwari ? `<div class="kv"><span class="k">ふわりでの名前</span>${esc(p.fuwari)}</div>` : ''}
+      ${linkList('モデル', p.models)}
+      ${linkList('LoRA', p.loras)}
+      <h2>この作者のキャラ（${myChars.length}）</h2>
+      ${myChars.length ? `<div class="grid">${myChars.map(cardHtml).join('')}</div>` : '<p class="sub">連携済みのキャラはまだありません。</p>'}
+    </div>`;
+}
+function route(){
+  const h = location.hash.replace(/^#\/?/, '');
+  const [page, param] = h.split('/');
+  if(page === 'chars') viewChars();
+  else if(page === 'char' && param) viewChar(decodeURIComponent(param));
+  else if(page === 'authors') viewAuthors();
+  else if(page === 'author' && param) viewAuthor(decodeURIComponent(param));
+  else viewHome();
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+load().catch(e => { $('#app').innerHTML = '<p class="sub">データの読み込みに失敗しました。' + esc(e.message) + '</p>'; });
+</script>
+</body>
+</html>

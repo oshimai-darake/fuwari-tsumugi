@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登録申請 ｜ ふわり×つむぎ図鑑</title>
+<style>
+  :root{ --ink:#33313e; --muted:#8a8698; --line:#e6e2ef; --accent:#7a6fd0; --bg:#faf8fd; --card:#fff; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  main{ max-width:860px; margin:0 auto; padding:22px 16px 60px; }
+  h1{ font-size:21px; margin-bottom:4px; }
+  h2{ font-size:15.5px; margin:24px 0 8px; border-left:4px solid var(--accent); padding-left:9px; }
+  .sub{ color:var(--muted); font-size:13px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:14px; }
+  label.field{ display:block; margin:12px 0; font-size:13px; color:var(--muted); }
+  label.field input, label.field select, label.field textarea{ display:block; width:100%; margin-top:4px; border:1px solid var(--line); border-radius:10px; padding:9px 12px; font-size:14px; color:var(--ink); background:#fff; font-family:inherit; }
+  textarea{ min-height:90px; }
+  textarea.tall{ min-height:170px; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12.5px; }
+  .btn{ border:1px solid var(--accent); color:var(--accent); background:#fff; border-radius:999px; padding:8px 18px; font-size:13.5px; cursor:pointer; }
+  .btn.primary{ background:var(--accent); color:#fff; }
+  .row{ display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .status{ margin-top:10px; font-size:13.5px; }
+  .err{ color:#c0392b; }
+  .tabs{ display:flex; gap:8px; margin-top:16px; }
+  .tabs button{ border:1px solid var(--line); background:#fff; border-radius:999px; padding:7px 18px; cursor:pointer; font-size:14px; }
+  .tabs button.on{ background:var(--accent); color:#fff; border-color:var(--accent); }
+  .checks{ display:flex; gap:6px 14px; flex-wrap:wrap; margin-top:6px; }
+  .checks label{ font-size:13.5px; color:var(--ink); }
+  .extra-row{ border:1px solid var(--line); border-radius:10px; padding:10px; margin-top:10px; }
+  a{ color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 図鑑へ戻る</a></p>
+  <h1>登録申請</h1>
+  <p class="sub">申請JSONを作成し、コピーしてGitHubのIssueに貼り付けてください。管理者が内容を確認し、図鑑へ反映します（申請と公開反映の権限は分かれています）。</p>
+  <div class="tabs">
+    <button id="tab-char" class="on" onclick="showTab('char')">キャラ申請（ふわり）</button>
+    <button id="tab-prof" onclick="showTab('prof')">作者プロフィール申請（つむぎ）</button>
+  </div>
+
+  <section id="pane-char">
+    <div class="card">
+      <h2 style="margin-top:0">1. フォームで入力する／申請JSONを貼って編集する</h2>
+      <label class="field">既存の申請JSON（あれば貼り付けて「読み込む」）<textarea id="source" class="tall" placeholder='{"schema_version":"1.0", ...}'></textarea></label>
+      <div class="row"><button class="btn" id="loadBtn">読み込む</button></div>
+      <label class="field">キャラ名<input id="f_character_name" maxlength="160"></label>
+      <label class="field">作者名<input id="f_owner_name" maxlength="160"></label>
+      <label class="field">性別<select id="f_gender"></select></label>
+      <label class="field">プロンプト（服あり）<textarea id="f_prompt_with_outfit" class="tall"></textarea></label>
+      <label class="field">プロンプト（服なし）<textarea id="f_prompt_without_outfit" class="tall"></textarea></label>
+      <label class="field">PixAI秘匿プロンプト<select id="f_pixai_hidden_prompt">
+        <option value="allowed">許可</option><option value="disallowed">不許可</option><option value="undecided">未定</option>
+      </select></label>
+      <label class="field">キャラ設定<textarea id="f_character_settings"></textarea></label>
+      <label class="field">イメージカラー（1行に1色、#AABBCC）<textarea id="f_image_colors" style="min-height:56px"></textarea></label>
+      <label class="field">イメージソング（1行に1曲）<textarea id="f_image_songs" style="min-height:56px"></textarea></label>
+      <label class="field">アイコン画像（任意）<input type="file" id="f_icon" accept="image/webp,image/jpeg,image/png"></label>
+      <h2>追記ブロック</h2>
+      <div id="extraList"></div>
+      <div class="row"><button class="btn" id="addExtra">ブロックを追加</button></div>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">2. 申請JSONを作成する</h2>
+      <div class="row"><button class="btn primary" id="genBtn">申請JSONを作成</button></div>
+      <p class="status" id="status1"></p>
+      <div id="output" hidden>
+        <label class="field">申請JSON<textarea id="result" class="tall"></textarea></label>
+        <div class="row">
+          <button class="btn primary" id="copyBtn">コピー</button>
+          <button class="btn" id="issueBtn">GitHub Issueで申請する</button>
+        </div>
+        <p class="sub" style="margin-top:8px">Issueが開いたら、コピーした申請JSONを本文に貼り付けて送信してください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pane-prof" hidden>
+    <div class="card">
+      <h2 style="margin-top:0">作者プロフィール</h2>
+      <label class="field">表示名<input id="p_name" maxlength="80"></label>
+      <label class="field">誕生日（MM-DD、任意）<input id="p_birthday" maxlength="5" placeholder="06-19"></label>
+      <div class="field" style="color:var(--muted);font-size:13px">活動<div class="checks" id="p_activities"></div></div>
+      <label class="field">その他の活動<input id="p_other" maxlength="500"></label>
+      <label class="field">自己紹介（180文字まで）<textarea id="p_intro" maxlength="180"></textarea></label>
+      <label class="field">zeta<textarea id="p_zeta"></textarea></label>
+      <label class="field">出会い<textarea id="p_met"></textarea></label>
+      <label class="field">ふわりでの名前<input id="p_fuwari" maxlength="80"></label>
+      <label class="field">モデルのURL（1行に1件、20件まで）<textarea id="p_models" style="min-height:56px"></textarea></label>
+      <label class="field">LoRAのURL（1行に1件、20件まで）<textarea id="p_loras" style="min-height:56px"></textarea></label>
+      <div class="row"><button class="btn primary" id="genProfBtn">申請JSONを作成</button></div>
+      <p class="status" id="status2"></p>
+      <div id="output2" hidden>
+        <label class="field">申請JSON<textarea id="result2" class="tall"></textarea></label>
+        <div class="row">
+          <button class="btn primary" id="copyBtn2">コピー</button>
+          <button class="btn" id="issueBtn2">GitHub Issueで申請する</button>
+        </div>
+        <p class="sub" style="margin-top:8px">Issueが開いたら、コピーした申請JSONを本文に貼り付けて送信してください。</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const REPO = 'oshimai-darake/fuwari-tsumugi';
+/* ===== ふわり validation.js の移植 ===== */
+const genders = ['男性', '女性', 'その他', '無性', '不明', '非公開'];
+const permissions = { allowed: '許可', disallowed: '不許可', undecided: '未定' };
+const requiredFields = { character_name: 160, owner_name: 160, gender: 160, prompt_with_outfit: 25000, prompt_without_outfit: 25000, pixai_hidden_prompt: 20 };
+function validateImageValues(values = [], label, normalize){
+  if(!Array.isArray(values)) throw Error(label + 'は配列で指定してください。');
+  return values.map(value => {
+    if(typeof value !== 'string' || !value.trim() || /[\r\n]/.test(value)) throw Error(label + 'は1項目ずつ入力してください。');
+    return normalize(value.trim());
+  });
+}
+function validateExtraBlocks(blocks = []){
+  if(!Array.isArray(blocks)) throw Error('追記ブロックは配列で指定してください。');
+  return blocks.map((block, index) => {
+    const title = typeof block?.title === 'string' ? block.title.trim() : '';
+    const text = typeof block?.text === 'string' ? block.text : '';
+    if(!title || title.length > 160 || !text.trim()) throw Error('追記ブロック ' + (index + 1) + ' に見出し（160文字以内）と本文を入力してください。');
+    return { title, text };
+  });
+}
+function validateCharacter(value){
+  if(!value || typeof value !== 'object' || Array.isArray(value)) throw Error('キャラクターのJSONを入力してください。');
+  if(value.schema_version !== undefined && value.schema_version !== '1.0') throw Error('schema_version は「1.0」にしてください。');
+  const result = {};
+  for(const [key, limit] of Object.entries(requiredFields)){
+    const text = typeof value[key] === 'string' ? value[key].trim() : '';
+    if(!text || text.length > limit) throw Error(key + ' は1〜' + limit + '文字で入力してください。');
+    result[key] = text;
+  }
+  if(!genders.includes(result.gender)) throw Error('gender は「' + genders.join('・') + '」から選んでください。');
+  if(!Object.hasOwn(permissions, result.pixai_hidden_prompt)) throw Error('pixai_hidden_prompt は allowed / disallowed / undecided から選んでください。');
+  const settings = value.character_settings ?? '';
+  if(typeof settings !== 'string' || settings.length > 16000) throw Error('キャラクター設定は16000文字以内のテキストにしてください。');
+  const extras = validateExtraBlocks(value.extra_blocks);
+  const colors = validateImageValues(value.image_colors, 'イメージカラー', color => {
+    if(!/^#?[0-9a-f]{6}$/i.test(color)) throw Error('イメージカラーは #AABBCC のような6桁のカラーコードで入力してください。');
+    return '#' + color.replace(/^#/, '').toUpperCase();
+  });
+  const songs = validateImageValues(value.image_songs, 'イメージソング', song => song);
+  return { ...result, character_settings: settings,
+    ...(extras.length ? { extra_blocks: extras } : {}),
+    ...(colors.length ? { image_colors: colors } : {}),
+    ...(songs.length ? { image_songs: songs } : {}) };
+}
+function validateIcon(icon){
+  if(typeof icon !== 'string' || icon.length > 450000 || !/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/]+={0,2}$/.test(icon)) throw Error('アイコンを読み込めません。別の画像を選んでください。');
+  return icon;
+}
+/* ===== つむぎ profile.js の移植 ===== */
+const activities = ['AIイラスト','手書きイラスト','一次創作','なりきり','動画制作','作詞','構図プロンプト','衣装プロンプト','プロット制作','プロットトーク'];
+function normalizeProfile(input){
+  if(!input || typeof input !== 'object' || Array.isArray(input)) throw Error('申請JSONの形式を確認してください。');
+  const read = (key, max) => {
+    const value = input[key] ?? '';
+    if(typeof value !== 'string' || value.trim().length > max) throw Error(key + ' の入力形式または文字数を確認してください。');
+    return value.trim();
+  };
+  const name = read('name', 80);
+  if(!name) throw Error('表示名を入力してください。');
+  const birthday = read('birthday', 5);
+  if(birthday){
+    const match = /^(\d{2})-(\d{2})$/.exec(birthday);
+    const date = match && new Date(Date.UTC(2000, Number(match[1]) - 1, Number(match[2])));
+    if(!date || date.getUTCMonth() + 1 !== Number(match[1]) || date.getUTCDate() !== Number(match[2])) throw Error('誕生日を確認してください。');
+  }
+  const labels = input.activities ?? [];
+  if(!Array.isArray(labels) || labels.some(label => !activities.includes(label))) throw Error('活動の入力形式を確認してください。');
+  const other = [...new Set(read('other', 500).split(/[,，]/).map(v => v.trim()).filter(Boolean))].join(', ');
+  const links = key => {
+    const values = input[key] ?? [];
+    if(!Array.isArray(values) || values.length > 20) throw Error('URLは各欄20件までです。');
+    return [...new Set(values.map(value => {
+      if(typeof value !== 'string' || value.length > 2048) throw Error('URLを確認してください。');
+      let url;
+      try { url = new URL(value.trim()); } catch { throw Error('有効なURLを入力してください。'); }
+      if(!['https:', 'http:'].includes(url.protocol) || url.username || url.password) throw Error('http または https のURLを入力してください。');
+      return url.href;
+    }))];
+  };
+  return { name, birthday, activities: [...new Set(labels)], other, zeta: read('zeta', 1000), intro: read('intro', 180), met: read('met', 1000), fuwari: read('fuwari', 80), models: links('models'), loras: links('loras') };
+}
+/* ===== 画面 ===== */
+function showTab(which){
+  $('pane-char').hidden = which !== 'char';
+  $('pane-prof').hidden = which !== 'prof';
+  $('tab-char').classList.toggle('on', which === 'char');
+  $('tab-prof').classList.toggle('on', which === 'prof');
+}
+$('f_gender').innerHTML = genders.map(g => `<option value="${g}">${g}</option>`).join('');
+$('p_activities').innerHTML = activities.map(a => `<label><input type="checkbox" value="${a}"> ${a}</label>`).join('');
+const lines = el => el.value.split(/\r\n?|\n/).map(s => s.trim()).filter(Boolean);
+function addExtraRow(block = {}){
+  const row = document.createElement('div');
+  row.className = 'extra-row';
+  row.innerHTML = `<label class="field">見出し<input class="ex-title" maxlength="160" placeholder="例：画風タグ、XL用"></label>
+    <label class="field">コピーする本文<textarea class="ex-text" rows="3"></textarea></label>
+    <button class="btn" type="button">このブロックを削除</button>`;
+  row.querySelector('.ex-title').value = block.title ?? '';
+  row.querySelector('.ex-text').value = block.text ?? '';
+  row.querySelector('button').onclick = () => row.remove();
+  $('extraList').appendChild(row);
+}
+$('addExtra').onclick = () => addExtraRow();
+function getExtras(){
+  return [...document.querySelectorAll('.extra-row')].map(row => ({
+    title: row.querySelector('.ex-title').value, text: row.querySelector('.ex-text').value,
+  })).filter(b => b.title.trim() || b.text.trim());
+}
+let iconData = '';
+$('f_icon').addEventListener('change', () => {
+  const file = $('f_icon').files[0];
+  if(!file){ iconData = ''; return; }
+  const reader = new FileReader();
+  reader.onload = () => { try { iconData = validateIcon(reader.result); $('status1').textContent = 'アイコンを読み込みました。'; $('status1').className = 'status'; } catch(e){ iconData = ''; $('status1').textContent = e.message; $('status1').className = 'status err'; } };
+  reader.readAsDataURL(file);
+});
+function formCharacter(){
+  return {
+    character_name: $('f_character_name').value, owner_name: $('f_owner_name').value, gender: $('f_gender').value,
+    prompt_with_outfit: $('f_prompt_with_outfit').value, prompt_without_outfit: $('f_prompt_without_outfit').value,
+    pixai_hidden_prompt: $('f_pixai_hidden_prompt').value, character_settings: $('f_character_settings').value,
+    image_colors: lines($('f_image_colors')), image_songs: lines($('f_image_songs')), extra_blocks: getExtras(),
+  };
+}
+function fillCharacter(c){
+  $('f_character_name').value = c.character_name || ''; $('f_owner_name').value = c.owner_name || '';
+  $('f_gender').value = c.gender || '不明';
+  $('f_prompt_with_outfit').value = c.prompt_with_outfit || ''; $('f_prompt_without_outfit').value = c.prompt_without_outfit || '';
+  $('f_pixai_hidden_prompt').value = c.pixai_hidden_prompt || 'undecided';
+  $('f_character_settings').value = c.character_settings || '';
+  $('f_image_colors').value = (c.image_colors || []).join('\n');
+  $('f_image_songs').value = (c.image_songs || []).join('\n');
+  $('extraList').innerHTML = '';
+  (c.extra_blocks || []).forEach(addExtraRow);
+  if(typeof c.icon === 'string' && c.icon) iconData = c.icon;
+}
+$('loadBtn').onclick = () => {
+  try {
+    const raw = $('source').value.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
+    const parsed = JSON.parse(raw);
+    fillCharacter(validateCharacter(parsed));
+    if(typeof parsed.icon === 'string') iconData = parsed.icon;
+    $('status1').textContent = '申請JSONを読み込みました。';
+    $('status1').className = 'status';
+  } catch(e){
+    $('status1').textContent = e instanceof SyntaxError ? 'キャラクターの申請JSONを貼り付けてください。' : e.message;
+    $('status1').className = 'status err';
+  }
+};
+$('genBtn').onclick = () => {
+  try {
+    const data = validateCharacter(formCharacter());
+    const out = { schema_version: '1.0', ...data, ...(iconData ? { icon: iconData } : {}) };
+    $('result').value = JSON.stringify(out, null, 2);
+    $('output').hidden = false;
+    $('status1').textContent = '申請JSONを作成しました。';
+    $('status1').className = 'status';
+  } catch(e){ $('status1').textContent = e.message; $('status1').className = 'status err'; }
+};
+async function copyFrom(el, statusEl){
+  try { await navigator.clipboard.writeText(el.value); statusEl.textContent = '申請JSONをコピーしました。'; statusEl.className = 'status'; }
+  catch { el.select(); statusEl.textContent = '選択したJSONをコピーしてください。'; statusEl.className = 'status'; }
+}
+$('copyBtn').onclick = () => copyFrom($('result'), $('status1'));
+$('copyBtn2').onclick = () => copyFrom($('result2'), $('status2'));
+function openIssue(title){
+  const body = '申請JSONを以下に貼り付けてください。\n\n```json\n\n```';
+  window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank');
+}
+$('issueBtn').onclick = () => openIssue('キャラ登録申請：' + ($('f_character_name').value || '（キャラ名）'));
+$('issueBtn2').onclick = () => openIssue('作者プロフィール申請：' + ($('p_name').value || '（表示名）'));
+$('genProfBtn').onclick = () => {
+  try {
+    const input = {
+      name: $('p_name').value, birthday: $('p_birthday').value,
+      activities: [...document.querySelectorAll('#p_activities input:checked')].map(el => el.value),
+      other: $('p_other').value, zeta: $('p_zeta').value, intro: $('p_intro').value, met: $('p_met').value,
+      fuwari: $('p_fuwari').value, models: lines($('p_models')), loras: lines($('p_loras')),
+    };
+    $('result2').value = JSON.stringify(normalizeProfile(input), null, 2);
+    $('output2').hidden = false;
+    $('status2').textContent = '申請JSONを作成しました。';
+    $('status2').className = 'status';
+  } catch(e){ $('status2').textContent = e.message; $('status2').className = 'status err'; }
+};
+</script>
+</body>
+</html>
