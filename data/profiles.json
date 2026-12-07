@@ -415,5 +415,27 @@
       "https://pixai.art/model/2059460273429792536?share_id=D30E957F-A7BB-4CFD-ADF0-CC025ED1FCE9&utm_medium=referral&utm_source=copy_ios&utm_content=share"
     ],
     "id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8"
+  },
+  {
+    "name": "横木 零(ヨコギ レイ)",
+    "birthday": "05-17",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "動画制作",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "サイト制作",
+    "zeta": "オリキャラ制作\nあとは色んな子を漁りまくっております。\n恋愛が出来ない代表としてやらせてもろてます",
+    "intro": "横木零(ヨコギレイ)と申します！普段はゆっくり界隈に居てキャラを死ぬほど作っております。語りきれない子が大量にいるのでいい子を見つけたら聞いてやってください…よろしくです〜！",
+    "met": "花粉症から教えてもらいました〜",
+    "fuwari": "横木 零(ヨコギ レイ)",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2086456726316398443?share_id=12BA2245-B7C3-43E4-9149-54EAB7027020&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6"
   }
 ]
