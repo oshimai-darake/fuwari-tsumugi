@@ -487,6 +487,20 @@ $('exportBtn').onclick = () => {
 /* ===== 申請JSONの取り込み・アイコン・GitHub直接保存 ===== */
 const REPO = 'oshimai-darake/fuwari-tsumugi';
 const pendingIcons = new Map();
+async function compressIcon(dataUrl){
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = dataUrl; });
+  const S = 256;
+  const side = Math.min(img.naturalWidth, img.naturalHeight);
+  const sx = Math.floor((img.naturalWidth - side) / 2), sy = Math.floor((img.naturalHeight - side) / 2);
+  const cv = document.createElement('canvas'); cv.width = S; cv.height = S;
+  const cx = cv.getContext('2d');
+  cx.fillStyle = '#ffffff'; cx.fillRect(0, 0, S, S);
+  cx.drawImage(img, sx, sy, side, side, 0, 0, S, S);
+  const out = iconFromDataUrl(cv.toDataURL('image/jpeg', 0.85));
+  if(!out) throw Error('アイコンを変換できませんでした。');
+  return out;
+}
+function iconKB(icon){ return Math.round(icon.b64.length * 3 / 4 / 1024); }
 function parsePasted(text){
   const raw = String(text || '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
   return JSON.parse(raw);
@@ -496,7 +510,7 @@ function iconFromDataUrl(d){
   if(!m) return null;
   return { ext: m[1] === 'jpeg' ? 'jpg' : m[1], b64: m[2] };
 }
-$('importCharBtn').onclick = () => {
+$('importCharBtn').onclick = async () => {
   const st = $('importCharStatus');
   try {
     const parsed = parsePasted($('importCharJson').value);
@@ -505,8 +519,8 @@ $('importCharBtn').onclick = () => {
     if(dup && !confirm('同じキャラ名・作者名のキャラが既に登録されています。新規として追加しますか？')) return;
     let ic = null;
     if(typeof parsed.icon === 'string' && parsed.icon){
-      ic = iconFromDataUrl(parsed.icon);
-      if(!ic) throw Error('アイコンの形式が対応していません（webp / jpeg / png のみ）。');
+      if(!iconFromDataUrl(parsed.icon)) throw Error('アイコンの形式が対応していません（webp / jpeg / png のみ）。');
+      ic = await compressIcon(parsed.icon);
     }
     const id = crypto.randomUUID();
     const iconPath = ic ? 'icons/' + id + '.' + ic.ext : '';
@@ -515,7 +529,7 @@ $('importCharBtn').onclick = () => {
     if(!LINKS.some(l => l.character_id === id)) LINKS.push({ character_id: id, character_name: v.character_name, owner_name: v.owner_name, status: 'unlinked', profile_id: null, candidate_profile_ids: [] });
     $('importCharJson').value = '';
     openChar(id);
-    st.textContent = '取り込みました：' + v.character_name + (ic ? '（アイコン付き。保存は「GitHubに直接保存」から）' : '（アイコンなし）');
+    st.textContent = '取り込みました：' + v.character_name + (ic ? '（アイコンは256×256・約' + iconKB(ic) + 'KBに圧縮済み。保存は「GitHubに直接保存」から）' : '（アイコンなし）');
     st.className = 'status ok';
     renderCharList();
   } catch(e){ st.textContent = e instanceof SyntaxError ? '申請JSONを貼り付けてください。' : e.message; st.className = 'status err'; }
@@ -537,19 +551,21 @@ $('importProfBtn').onclick = () => {
 $('c_icon_file').addEventListener('change', () => {
   const f = $('c_icon_file').files[0];
   if(!f || !curChar) return;
-  if(f.size > 700 * 1024){ $('charStatus').textContent = 'アイコンが大きすぎます（700KBまで）。'; $('charStatus').className = 'status err'; return; }
+  if(f.size > 10 * 1024 * 1024){ $('charStatus').textContent = 'アイコンが大きすぎます（10MBまで）。'; $('charStatus').className = 'status err'; return; }
   const reader = new FileReader();
-  reader.onload = () => {
-    const ic = iconFromDataUrl(reader.result);
-    if(!ic){ $('charStatus').textContent = 'アイコンの形式が対応していません（webp / jpeg / png のみ）。'; $('charStatus').className = 'status err'; return; }
-    const path = 'icons/' + curChar.id + '.' + ic.ext;
-    pendingIcons.set(curChar.id, { path, b64: ic.b64 });
-    curChar.icon_path = path;
-    $('c_icon_path').value = path;
-    const pv = $('c_icon_preview'); pv.src = reader.result; pv.style.display = 'block';
-    $('charStatus').textContent = 'アイコンをセットしました。「GitHubに直接保存」で一緒に保存されます。';
-    $('charStatus').className = 'status ok';
-    renderCharList();
+  reader.onload = async () => {
+    if(!iconFromDataUrl(reader.result)){ $('charStatus').textContent = 'アイコンの形式が対応していません（webp / jpeg / png のみ）。'; $('charStatus').className = 'status err'; return; }
+    try {
+      const ic = await compressIcon(reader.result);
+      const path = 'icons/' + curChar.id + '.' + ic.ext;
+      pendingIcons.set(curChar.id, { path, b64: ic.b64 });
+      curChar.icon_path = path;
+      $('c_icon_path').value = path;
+      const pv = $('c_icon_preview'); pv.src = 'data:image/jpeg;base64,' + ic.b64; pv.style.display = 'block';
+      $('charStatus').textContent = 'アイコンをセットしました（256×256・約' + iconKB(ic) + 'KBに圧縮済み）。「GitHubに直接保存」で一緒に保存されます。';
+      $('charStatus').className = 'status ok';
+      renderCharList();
+    } catch(e){ $('charStatus').textContent = e.message; $('charStatus').className = 'status err'; }
   };
   reader.readAsDataURL(f);
 });
