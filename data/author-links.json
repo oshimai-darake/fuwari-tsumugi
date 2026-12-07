@@ -1060,5 +1060,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "cf7713ef-a4ae-45bb-99a5-2d2aee3ec180",
+    "character_name": "汀 和桜(みぎわ なぎさ)",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
