@@ -57,7 +57,6 @@
       <label class="field">キャラ設定<textarea id="f_character_settings"></textarea></label>
       <label class="field">イメージカラー（1行に1色、#AABBCC）<textarea id="f_image_colors" style="min-height:56px"></textarea></label>
       <label class="field">イメージソング（1行に1曲）<textarea id="f_image_songs" style="min-height:56px"></textarea></label>
-      <label class="field">アイコン画像（任意）<input type="file" id="f_icon" accept="image/webp,image/jpeg,image/png"></label>
       <h2>追記ブロック</h2>
       <div id="extraList"></div>
       <div class="row"><button class="btn" id="addExtra">ブロックを追加</button></div>
@@ -151,10 +150,6 @@ function validateCharacter(value){
     ...(colors.length ? { image_colors: colors } : {}),
     ...(songs.length ? { image_songs: songs } : {}) };
 }
-function validateIcon(icon){
-  if(typeof icon !== 'string' || icon.length > 450000 || !/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/]+={0,2}$/.test(icon)) throw Error('アイコンを読み込めません。別の画像を選んでください。');
-  return icon;
-}
 /* ===== つむぎ profile.js の移植 ===== */
 const activities = ['AIイラスト','手書きイラスト','一次創作','なりきり','動画制作','作詞','構図プロンプト','衣装プロンプト','プロット制作','プロットトーク'];
 function normalizeProfile(input){
@@ -215,14 +210,6 @@ function getExtras(){
     title: row.querySelector('.ex-title').value, text: row.querySelector('.ex-text').value,
   })).filter(b => b.title.trim() || b.text.trim());
 }
-let iconData = '';
-$('f_icon').addEventListener('change', () => {
-  const file = $('f_icon').files[0];
-  if(!file){ iconData = ''; return; }
-  const reader = new FileReader();
-  reader.onload = () => { try { iconData = validateIcon(reader.result); $('status1').textContent = 'アイコンを読み込みました。'; $('status1').className = 'status'; } catch(e){ iconData = ''; $('status1').textContent = e.message; $('status1').className = 'status err'; } };
-  reader.readAsDataURL(file);
-});
 function formCharacter(){
   return {
     character_name: $('f_character_name').value, owner_name: $('f_owner_name').value, gender: $('f_gender').value,
@@ -241,14 +228,12 @@ function fillCharacter(c){
   $('f_image_songs').value = (c.image_songs || []).join('\n');
   $('extraList').innerHTML = '';
   (c.extra_blocks || []).forEach(addExtraRow);
-  if(typeof c.icon === 'string' && c.icon) iconData = c.icon;
 }
 $('loadBtn').onclick = () => {
   try {
     const raw = $('source').value.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
     const parsed = JSON.parse(raw);
     fillCharacter(validateCharacter(parsed));
-    if(typeof parsed.icon === 'string') iconData = parsed.icon;
     $('status1').textContent = '申請JSONを読み込みました。';
     $('status1').className = 'status';
   } catch(e){
@@ -259,7 +244,7 @@ $('loadBtn').onclick = () => {
 $('genBtn').onclick = () => {
   try {
     const data = validateCharacter(formCharacter());
-    const out = { schema_version: '1.0', ...data, ...(iconData ? { icon: iconData } : {}) };
+    const out = { schema_version: '1.0', ...data };
     $('result').value = JSON.stringify(out, null, 2);
     $('output').hidden = false;
     $('status1').textContent = '申請JSONを作成しました。';
