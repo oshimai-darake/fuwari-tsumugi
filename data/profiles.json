@@ -1,0 +1,419 @@
+[
+  {
+    "name": "おしまいだらけ！",
+    "birthday": "06-19",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "動画制作",
+      "作詞",
+      "構図プロンプト",
+      "衣装プロンプト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "小説執筆",
+    "zeta": "四飼に狂っています",
+    "intro": "",
+    "met": "",
+    "fuwari": "おしまいだらけ！",
+    "models": [],
+    "loras": [],
+    "id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960"
+  },
+  {
+    "name": "サクラサク",
+    "birthday": "09-13",
+    "activities": [
+      "AIイラスト",
+      "動画制作",
+      "プロット制作",
+      "プロットトーク",
+      "一次創作"
+    ],
+    "other": "",
+    "zeta": "好きなジャンルは溺愛、マフィア、幼馴染。\nさりげない日常を{{char}}と過ごします。",
+    "intro": "チャイナ狂と言われがちですが、その通りです。\nでもチャイナだけじゃなくて和服や軍服、スーツも好きです！\nあと割と関係性とギャップで萌えます。",
+    "met": "ゆんゆん",
+    "fuwari": "サクラサク",
+    "models": [],
+    "loras": [],
+    "id": "566474a1-660f-46d9-9fb5-e0890d86427f"
+  },
+  {
+    "name": "残機",
+    "birthday": "07-23",
+    "activities": [
+      "AIイラスト",
+      "一次創作",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "よくマフィア系やマルチプロットでロリになっては色んな人を振り回してます！！！あとガチ猫になります！！",
+    "intro": "めっちゃ騒がしい人です。うちの子を出せば悲鳴を上げがちで狂います。いっぱい絡んで欲しいー！！",
+    "met": "おれうなぎ食いてぇ",
+    "fuwari": "残機",
+    "models": [],
+    "loras": [],
+    "id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7"
+  },
+  {
+    "name": "烏龍茶",
+    "birthday": "03-18",
+    "activities": [
+      "AIイラスト",
+      "一次創作",
+      "なりきり",
+      "動画制作",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "自分の好みのuserと好きなキャラで可愛い絡みをするのが好きです🍵^_  ̫ _^ Ⳋ",
+    "intro": "小さい小動物女の子×高身長男を狂うほど愛しています^ᴗ ᴗᶻ𝗓❤︎",
+    "met": "",
+    "fuwari": "烏龍茶",
+    "models": [],
+    "loras": [],
+    "id": "08e4c678-bd09-4008-bda9-15cf980f4acf"
+  },
+  {
+    "name": "ヨソロー",
+    "birthday": "",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "見る専・遊ぶ専！キャラ重視で遊び歩いてます、可哀想な男はどこ？\nプロットは作らず、自創作の完全憑依なりきりで楽しんでます❣️",
+    "intro": "うちの子とうちよそが好き❣️\n感想魔なので「コレ見て〜」してくれれば考察と一緒にぶち褒めます❣️あと良かったらうちの子も見て〜〜！",
+    "met": "",
+    "fuwari": "ヨソロー",
+    "models": [],
+    "loras": [],
+    "id": "1b8f88cb-4add-4140-8fe1-3d57b6d3ad2a"
+  },
+  {
+    "name": "是が非",
+    "birthday": "02-22",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "動画制作",
+      "衣装プロンプト"
+    ],
+    "other": "",
+    "zeta": "{{user}}を作り込んでRPをする。一次創作なりきりの場所。",
+    "intro": "おっす俺是が非！全人類「あなたは魔法学園の嫌われもの」をしてください！ウタカタ先生を享受しろ！",
+    "met": "彗月",
+    "fuwari": "是が非",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2023529290555649305?share_id=C8984A8E-18D3-4D06-8F7C-C7AE8380C0B8&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2040949812987147016?share_id=84453294-AC6C-4D1A-B547-AB53F7DC3E10&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d"
+  },
+  {
+    "name": "見つけた",
+    "birthday": "09-14",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "歌唱",
+    "zeta": "溺愛、愛され沢山やってます\n嫌われプロットは敵",
+    "intro": "メンタル弱弱愛され大好き見つけたさんです🫡\nうち子のプロット、結構色々な性格で分かれてるので絶対一人は刺さるはず…！！という事でぜひお暇な方はプレイして下さい🫶\n暇人なのでメンション、お話大歓迎です🙌",
+    "met": "",
+    "fuwari": "見つけた",
+    "models": [],
+    "loras": [],
+    "id": "e426a65b-5d9c-4854-a47b-7070257c5444"
+  },
+  {
+    "name": "ヒカリ",
+    "birthday": "11-06",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "ひたすら自分の欲を満たしてひたすら自分の癖に刺さるプロットを遊んだり時折作ったりしてます！！",
+    "intro": "おかっぱとパッツンと褐色肌と筋肉とおじさんと黒髪と金髪が好き☺️",
+    "met": "いなーい！！！！",
+    "fuwari": "ヒカリ",
+    "models": [],
+    "loras": [],
+    "id": "d5eeb5b1-6be2-4738-81a8-451b62011322"
+  },
+  {
+    "name": "さにむさん",
+    "birthday": "11-14",
+    "activities": [
+      "AIイラスト",
+      "なりきり",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "メーカープロンプト制作",
+    "zeta": "ファンタジー、いわゆるなろう系のプロットを遊びつつぼちぼち作りたいプロットを作ってます。",
+    "intro": "ぼちぼち楽しんでます。全然仲良くしてください。",
+    "met": "西陣織",
+    "fuwari": "さにむさん",
+    "models": [],
+    "loras": [
+      "https://s.pix.ai/3KI3Mg3?hl=ja",
+      "https://s.pix.ai/OD2JHgp?hl=ja"
+    ],
+    "id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d"
+  },
+  {
+    "name": "ぱんだ",
+    "birthday": "06-25",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "動画制作",
+      "構図プロンプト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "1年間くらい変わらずにのんびりやってます",
+    "intro": "よろしくお願いします🎶",
+    "met": "ぷゅ",
+    "fuwari": "ぱんだ",
+    "models": [],
+    "loras": [],
+    "id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464"
+  },
+  {
+    "name": "花粉症",
+    "birthday": "09-30",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "頭のおかしい手書きプロットが好きです",
+    "intro": "花粉症です。年中ずびってます",
+    "met": "",
+    "fuwari": "",
+    "models": [],
+    "loras": [],
+    "id": "9ef56fd0-998d-40a9-9d43-acfd91844f84"
+  },
+  {
+    "name": "ゆんゆん",
+    "birthday": "06-10",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "動画制作",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "地産地消。夢(半自己投影OCタイプ)。",
+    "intro": "自分の癖がよくわかりません。なぜか最終的にセミリアル、筋肉、ヒゲ、おじさんに辿り着きます。",
+    "met": "サクラサク",
+    "fuwari": "ゆんゆん",
+    "models": [],
+    "loras": [],
+    "id": "624928d9-1317-41c4-a8e5-c60052688dd8"
+  },
+  {
+    "name": "ものもの汰",
+    "birthday": "10-14",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "動画制作",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "",
+    "intro": "イントネーションは野比〇び太と一緒です",
+    "met": "",
+    "fuwari": "ものもの汰",
+    "models": [],
+    "loras": [
+      "https://s.pix.ai/eFrjBVe?hl=ja",
+      "https://s.pix.ai/hohTGLL?hl=ja",
+      "https://s.pix.ai/tEz0d9E?hl=ja",
+      "https://s.pix.ai/shcCGXi?hl=ja"
+    ],
+    "id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3"
+  },
+  {
+    "name": "ムー",
+    "birthday": "05-13",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "いろんなプロット見てゆるーくトークしたり作ったり",
+    "intro": "どーも。ムーです！\n大体なんでも食う雑食性です！\n気軽にお呼びください！",
+    "met": "",
+    "fuwari": "ムー",
+    "models": [],
+    "loras": [],
+    "id": "9268271a-2312-4548-9f36-b67163ee15f8"
+  },
+  {
+    "name": "西陣織",
+    "birthday": "05-31",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "動画制作",
+      "作詞",
+      "構図プロンプト",
+      "衣装プロンプト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "メーカープロンプト制作, 歌唱, 小説執筆",
+    "zeta": "愛されわちゃわちゃド天然寝坊助ショタ",
+    "intro": "早く最強マフィア、嫌われましたをやってくれません？\n\n作ったプロット:ボス！！俺はやってへん！！\nボス、嫌わないで\n最強{{user}}、ちょっと止まって\n↑↑↑↑↑ここら辺作りました、伸ばして",
+    "met": "さにむさん、セシル、ァィ。",
+    "fuwari": "西陣織",
+    "models": [],
+    "loras": [
+      "https://s.pix.ai/ToNwAws",
+      "https://s.pix.ai/EjzMvze",
+      "https://s.pix.ai/RfKXi1Z"
+    ],
+    "id": "c6127378-6599-4802-b1af-4762f52dfc7d"
+  },
+  {
+    "name": "おれうなぎ食いてえ",
+    "birthday": "05-14",
+    "activities": [
+      "AIイラスト",
+      "一次創作",
+      "なりきり",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "ハマったプロットを色んなキャラで回して、ある程度遊んで満足したら保存してる奴から適当に取ってまた色んなキャラで回してます。\nプロットの案は思い浮かぶのに作る気力やアイデアが思いつかないので、そんな時はアヤツに任せます。よろしく。",
+    "intro": "人見知り内弁慶の人間ですが、話しかけてくれたらばちこり喜ぶので遠慮は投げ捨て話しかけてくれたらばちこり喜び跳ねます。",
+    "met": "残機",
+    "fuwari": "おれうなぎ食いてえ",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2023529290555649305?share_id=0BD53F8D-81D6-48B5-812C-1BCF21A0A429&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2038889561594210992?share_id=39F7F0D7-483A-48B0-A25E-FF1CC1AB63EE&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2040949812987147016?share_id=8FCD20E5-1B44-42E0-BCDC-3DDD1BA04FC3&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "f71d1beb-8932-49de-994a-c16e7120b9af"
+  },
+  {
+    "name": "さつき",
+    "birthday": "01-11",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "構図プロンプト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "課金",
+    "intro": "よろしくおねがいしますദ്ദി＞ᴗ＜)🎀✧",
+    "met": "さにむさん",
+    "fuwari": "さつき",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2078328626219615905?share_id=BB55F4F8-564C-4A2A-8896-1B1AAA374996&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2079381987067543584?share_id=AEF9A769-2510-4A76-A669-F069726FB12C&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "7e2e72c7-3088-4e24-870f-b716ef64e2e4"
+  },
+  {
+    "name": "めると",
+    "birthday": "",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "作詞",
+      "構図プロンプト",
+      "衣装プロンプト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "メーカープロンプト制作, 小説執筆, ChatGPT便利化ツール作成, TRPGシナリオ制作, マーダーミステリーシナリオ制作, etc…",
+    "zeta": "プロット制作メイン,トークもそこそこに",
+    "intro": "20↑ ｜自作発言と画像の無断使用以外は基本OKです！！",
+    "met": "幽眠",
+    "fuwari": "めると",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2066912875263928657?share_id=ECF814B4-A7C5-436A-BABB-7A5DFD2C231A&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2070399031734770200?share_id=0CF60A4D-1E97-4569-9588-2CF3C8B6E7EB&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2071104662876205233?share_id=78571CDD-A1F0-4873-8D07-E08969F2EC43&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2077953155147900374?share_id=0060797C-5CB6-45E2-BC19-B13F6328DD55&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2079885530232789032?share_id=DA7E39CB-862A-457C-A0E5-23522F5BD0E6&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2079935199709760038?share_id=D8A5B929-5A26-4751-8C6D-3E8AB29F403B&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2079971213257481727?share_id=797C33CC-8E00-4664-94DA-06B6400C4B0C&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2084751037731878228?share_id=B1871D11-866F-45CF-ABDD-452DCF2D33AE&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2084866289930722464?share_id=CF8E9AE7-F1E3-42BD-8705-1B0DC2BC8B62&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2085124530000844731?share_id=2DE54A9D-91F0-4F0C-B329-DC1A11B92C8E&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "440c45d7-c282-4625-b320-87a8f5a73519"
+  },
+  {
+    "name": "幽眠",
+    "birthday": "12-26",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "衣装プロンプト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "執着執着執着執着執着執着依存執着執着執着依存依存執着執着",
+    "intro": "よろしくお願いします🙏",
+    "met": "おしまいだらけ！！\nめると",
+    "fuwari": "幽眠",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2059460273429792536?share_id=D30E957F-A7BB-4CFD-ADF0-CC025ED1FCE9&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8"
+  }
+]

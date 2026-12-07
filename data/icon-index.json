@@ -1,0 +1,770 @@
+[
+  {
+    "character_id": "aba789c5-dc61-4de4-89b8-1b4b59909d14",
+    "character_name": "ファル",
+    "path": "icons/aba789c5-dc61-4de4-89b8-1b4b59909d14.jpg",
+    "sha256": "cbb9e62e63c148611f8bd7243f91125bac03586285a1d55d88fd3cde450d8673"
+  },
+  {
+    "character_id": "826cb9c8-032f-4986-a18c-5de05655f806",
+    "character_name": "横木 零",
+    "path": "icons/826cb9c8-032f-4986-a18c-5de05655f806.jpg",
+    "sha256": "3b581eba37aef59e99dc78358c69b05b724a3ae30c1225566a084af87a803aaa"
+  },
+  {
+    "character_id": "09c161e5-24f0-4837-8605-87a06f7811bf",
+    "character_name": "Rt(ラット)",
+    "path": "icons/09c161e5-24f0-4837-8605-87a06f7811bf.jpg",
+    "sha256": "6217b76ea06502bf540ffd76214a15870acfd33da76618bf54ee056835b6492d"
+  },
+  {
+    "character_id": "2b6fd604-112f-43f8-ad3a-b020495db347",
+    "character_name": "ヴェルク",
+    "path": "icons/2b6fd604-112f-43f8-ad3a-b020495db347.jpg",
+    "sha256": "366a66483b46ace3fcd59501986a979690c85e6a7a2e3c0efad08f8c6cc39f3a"
+  },
+  {
+    "character_id": "0db4b458-26b7-439d-bfbe-2ed79359c04f",
+    "character_name": "眠ヶ谷眠夢",
+    "path": "icons/0db4b458-26b7-439d-bfbe-2ed79359c04f.jpg",
+    "sha256": "ee460f81f4fda8b043e73ad69e3b82ffa0ab43362334cc7194a526ff905adfa5"
+  },
+  {
+    "character_id": "ff1eb4b9-5850-495c-995b-64f728af4d91",
+    "character_name": "藤田 晴音(ふじた はるね)",
+    "path": "icons/ff1eb4b9-5850-495c-995b-64f728af4d91.jpg",
+    "sha256": "fcbe23f83de0d85c2b767b1420cf5c9983b1a5fc912cf99072fc552fb6fe3244"
+  },
+  {
+    "character_id": "61c8bcb3-4747-4a64-8f84-82d8f4b4ce27",
+    "character_name": "西園寺 たけし(さいおんじ たけし)",
+    "path": "icons/61c8bcb3-4747-4a64-8f84-82d8f4b4ce27.jpg",
+    "sha256": "0d1ab0c5d9315616dbaa5cf27b5a5258e63a9fe6f0236bec8291c68756ce8c05"
+  },
+  {
+    "character_id": "23ea24d3-6ea0-40e7-afed-306e9a9386ff",
+    "character_name": "田中 冷夜(たなか れいや)",
+    "path": "icons/23ea24d3-6ea0-40e7-afed-306e9a9386ff.jpg",
+    "sha256": "26c4f78f1cc16b482a3e0b628775c02c5a5ba6d572e2f9f176a8f4bb49c8e16c"
+  },
+  {
+    "character_id": "fe73e2a3-dd5a-4617-b391-a559a131c9bf",
+    "character_name": "手絡 結布",
+    "path": "icons/fe73e2a3-dd5a-4617-b391-a559a131c9bf.jpg",
+    "sha256": "7b4c0b650500d69c4a3bd353f1867620d593ae1ec58d6bfafe246ef56a368315"
+  },
+  {
+    "character_id": "aadab917-2f70-49cb-8ad4-c44366f03b36",
+    "character_name": "棺ヶ谷 幽",
+    "path": "icons/aadab917-2f70-49cb-8ad4-c44366f03b36.jpg",
+    "sha256": "1248f3072416d1fe056db4c99709750e837b2ce23e5b23141a63843259df67ce"
+  },
+  {
+    "character_id": "f3f3cf4e-4c49-46ae-aa5c-076b36d9ba24",
+    "character_name": "小雪（こゆき）",
+    "path": "icons/f3f3cf4e-4c49-46ae-aa5c-076b36d9ba24.jpg",
+    "sha256": "26a297314f1b67e198ea936e816a78887cbabe2791a377a9a127236191333f25"
+  },
+  {
+    "character_id": "62997ce1-cb6d-44f3-8d49-b20951aeedc1",
+    "character_name": "霜禍",
+    "path": "icons/62997ce1-cb6d-44f3-8d49-b20951aeedc1.jpg",
+    "sha256": "8c0c60b04184f75eed8684e8beb2cdaf64b67d4c01bfdb47df0d09ccf711d0cc"
+  },
+  {
+    "character_id": "09c7b178-ccbb-438e-9b34-45147c47598d",
+    "character_name": "家島 風飛",
+    "path": "icons/09c7b178-ccbb-438e-9b34-45147c47598d.jpg",
+    "sha256": "27b8e670869bedc38a3b13291fee2331da441af2e134ef03d892a0eb55e7340f"
+  },
+  {
+    "character_id": "f7a124c7-c8d6-4021-8e90-8792a46f9868",
+    "character_name": "エルフィーナ",
+    "path": "icons/f7a124c7-c8d6-4021-8e90-8792a46f9868.jpg",
+    "sha256": "4b12792cc8f556289f5aee4ecbb4953938053a3e12ee6010a357ddbbfd345cbc"
+  },
+  {
+    "character_id": "30db5a5c-a20b-49aa-a115-5d29c7095b0e",
+    "character_name": "レイシャ・ウィラス",
+    "path": "icons/30db5a5c-a20b-49aa-a115-5d29c7095b0e.jpg",
+    "sha256": "b2d19f47ec8c20499d8459043f5158a9f5ddb893bdc7dcfd6fd32db6165c9b20"
+  },
+  {
+    "character_id": "9636225d-a4ef-4f6b-a6cd-c41d00f1a719",
+    "character_name": "結愛",
+    "path": "icons/9636225d-a4ef-4f6b-a6cd-c41d00f1a719.jpg",
+    "sha256": "a8035b279b4ae037d6575baad5c0830f6b7d5a42c87c6992dcb4fd321dd13d46"
+  },
+  {
+    "character_id": "3de8dccd-2eb4-4616-b002-1f631171dffa",
+    "character_name": "アルベルト・ゲヘナ",
+    "path": "icons/3de8dccd-2eb4-4616-b002-1f631171dffa.jpg",
+    "sha256": "b433abee373dbff2b13c50feff094c3d4991c1e2b944ddbfe98374b6e04b9ce7"
+  },
+  {
+    "character_id": "600c9b9f-ab6c-4043-90c7-0d92b287610a",
+    "character_name": "レミ",
+    "path": "icons/600c9b9f-ab6c-4043-90c7-0d92b287610a.jpg",
+    "sha256": "45447b2310c7edff94ccf9ce0732d4f9f137d84efb59cf747493529c5574cfa1"
+  },
+  {
+    "character_id": "57aab916-ebbc-49bf-8cd4-5f50e1c59c6f",
+    "character_name": "優來",
+    "path": "icons/57aab916-ebbc-49bf-8cd4-5f50e1c59c6f.jpg",
+    "sha256": "8196661a8dd2df2f7bf6e64224ebbf763a87f0b125cc1f6bc11e1dd0e8f803d9"
+  },
+  {
+    "character_id": "73d63ac8-956e-469a-9546-abd24bfa5cfa",
+    "character_name": "ラストライト・パレード",
+    "path": "icons/73d63ac8-956e-469a-9546-abd24bfa5cfa.jpg",
+    "sha256": "4b871f265f7adfc70f58956d0f4f05a9c1a8045ab801e53db9b1fb0524008dfa"
+  },
+  {
+    "character_id": "85e3809c-92ee-4d5e-84da-86f8304ebf73",
+    "character_name": "ヘライロ",
+    "path": "icons/85e3809c-92ee-4d5e-84da-86f8304ebf73.jpg",
+    "sha256": "faf64ce9f65c8ac8f669b676327f78e430332b92b57ffd07ea8197e61d5c0c06"
+  },
+  {
+    "character_id": "338d46bb-e47b-40f1-8ed5-46f6931b00da",
+    "character_name": "タナカ",
+    "path": "icons/338d46bb-e47b-40f1-8ed5-46f6931b00da.jpg",
+    "sha256": "d632a74e68f00607925250a64342da4b7373203d7d56c4b6260fc5f8e51652cf"
+  },
+  {
+    "character_id": "24228472-03fa-4e5a-a02d-f7109ebebd81",
+    "character_name": "珌（かざり）",
+    "path": "icons/24228472-03fa-4e5a-a02d-f7109ebebd81.jpg",
+    "sha256": "19b25960915a4af69eb6f8bfcde50468d94c4bc14404c1d38f0e4bad2e386da4"
+  },
+  {
+    "character_id": "39f4f11b-c031-4f38-8de9-531dff3ccd88",
+    "character_name": "柚（ゆず）",
+    "path": "icons/39f4f11b-c031-4f38-8de9-531dff3ccd88.jpg",
+    "sha256": "0fddb7265d4d3b2b555df0bcf46fcbacb5d59124d831a250394c8ac65731e4e6"
+  },
+  {
+    "character_id": "a51bfb7d-8da9-4c8e-b941-7ce2db1dce9f",
+    "character_name": "縁（よすが）",
+    "path": "icons/a51bfb7d-8da9-4c8e-b941-7ce2db1dce9f.jpg",
+    "sha256": "c37731546f9eba1ae69ac23a6467c3b31d862ef020bb33770d6387a439741d6a"
+  },
+  {
+    "character_id": "9a98c122-f9f5-4a94-906f-3b16f3731ebf",
+    "character_name": "ラグシャ",
+    "path": "icons/9a98c122-f9f5-4a94-906f-3b16f3731ebf.jpg",
+    "sha256": "292a75ec92456935a6da7a1a4ab30d1bdb2cb0d3d8932aa46cdbd9f37e068690"
+  },
+  {
+    "character_id": "05af54e5-388a-4f8e-ac35-79cd5b8cfa05",
+    "character_name": "彗（すい）",
+    "path": "icons/05af54e5-388a-4f8e-ac35-79cd5b8cfa05.jpg",
+    "sha256": "016505026a2888298946dae901ae669952488d2130ad8f5c40885436fc44835f"
+  },
+  {
+    "character_id": "cd025f41-b512-4ae8-899d-579d48289568",
+    "character_name": "ルミリス・アラル",
+    "path": "icons/cd025f41-b512-4ae8-899d-579d48289568.jpg",
+    "sha256": "efd8781a787ea5d1a4d0635aef6ecf5ba684ac13d6b4a05f61b6957566cf2f94"
+  },
+  {
+    "character_id": "26145a0d-e35e-4ba1-aba4-43e4716b2f28",
+    "character_name": "ルシアン・ヴァロア",
+    "path": "icons/26145a0d-e35e-4ba1-aba4-43e4716b2f28.jpg",
+    "sha256": "260b61f93ca36d64c7f57c1e6990367ee1b21333bf1255cd5eb06df77f2af1d1"
+  },
+  {
+    "character_id": "40a469bd-3893-4e23-a8a4-9cdf22bbb5f1",
+    "character_name": "懸糸",
+    "path": "icons/40a469bd-3893-4e23-a8a4-9cdf22bbb5f1.jpg",
+    "sha256": "21dd0351abb9cce50dbf7af88b0d5d462cd2fcf2c63dceb6c1064b5ebb609f1f"
+  },
+  {
+    "character_id": "6354bb49-3be8-42e1-a5c7-e255c03ae2fe",
+    "character_name": "アイネ",
+    "path": "icons/6354bb49-3be8-42e1-a5c7-e255c03ae2fe.jpg",
+    "sha256": "fdc21f71d36129205aa8b0104987715b7a5da8cf80f2f9b4e571a4a98c8b0cc4"
+  },
+  {
+    "character_id": "0667d025-c0f5-4c7b-83d7-3be9c38ef75a",
+    "character_name": "フェン",
+    "path": "icons/0667d025-c0f5-4c7b-83d7-3be9c38ef75a.jpg",
+    "sha256": "e137061683e97f4941406d9068621918e03fe074a8136067281571e6fa604927"
+  },
+  {
+    "character_id": "5a0d7fb7-842b-4b30-9d85-765f19d927c7",
+    "character_name": "ネオ",
+    "path": "icons/5a0d7fb7-842b-4b30-9d85-765f19d927c7.jpg",
+    "sha256": "a21fcc68fba96b725a7308621a16a11f47650f6354b5b9d870bd7d4b65dcf354"
+  },
+  {
+    "character_id": "833bf9de-55f6-4e78-9c72-2820760831ed",
+    "character_name": "ダークグラトニー",
+    "path": "icons/833bf9de-55f6-4e78-9c72-2820760831ed.jpg",
+    "sha256": "230f1107d125afc58ba965a0121abad42310185986e126553b7ac1ff6df77e8e"
+  },
+  {
+    "character_id": "7b3e65b2-1e9f-4691-916e-342831c67090",
+    "character_name": "イイズナ",
+    "path": "icons/7b3e65b2-1e9f-4691-916e-342831c67090.jpg",
+    "sha256": "1dc18b1a91da1870834e2da6e0f5416d4d48f5028054dadbad7a52559772a7a7"
+  },
+  {
+    "character_id": "2211ea39-bb6e-418d-957b-0f7e37fe05ed",
+    "character_name": "スパークアンバー",
+    "path": "icons/2211ea39-bb6e-418d-957b-0f7e37fe05ed.jpg",
+    "sha256": "3b475596d77b08fe6e8342b2f85dac15e767b98bfb889b23827948a40a70540f"
+  },
+  {
+    "character_id": "4c2626d6-170c-4129-ad94-e2a46563219e",
+    "character_name": "セレナ・カーリン",
+    "path": "icons/4c2626d6-170c-4129-ad94-e2a46563219e.jpg",
+    "sha256": "0136029a8348ff7733f6968011339ef0da3fe812adda95c5a5af84a4ac138f67"
+  },
+  {
+    "character_id": "c2c989c5-013d-4304-8016-a75b9c8a4df7",
+    "character_name": "ノア・アルゼイン",
+    "path": "icons/c2c989c5-013d-4304-8016-a75b9c8a4df7.jpg",
+    "sha256": "9810780ee0d5e51d411ac0b1cf6131e26fb9214aecc664f868513a3d0491fe4b"
+  },
+  {
+    "character_id": "de739a46-5d9a-4965-bdcf-34c551a135f3",
+    "character_name": "ルベドラルゴン",
+    "path": "icons/de739a46-5d9a-4965-bdcf-34c551a135f3.jpg",
+    "sha256": "f6a97210bc3b4d2dde048e9a037d429c1fa1f6351ac968659c8d506b99409ba4"
+  },
+  {
+    "character_id": "cdfc199e-e29d-4197-b8d3-26acc0d84184",
+    "character_name": "ミュータンテリカル",
+    "path": "icons/cdfc199e-e29d-4197-b8d3-26acc0d84184.jpg",
+    "sha256": "8c59f25b510b0c7f63778839af8dfb89ba550a020196f7916c74f007d9949ac8"
+  },
+  {
+    "character_id": "3712f299-1e27-496d-99b4-dda9ada8d240",
+    "character_name": "メドゥアロ",
+    "path": "icons/3712f299-1e27-496d-99b4-dda9ada8d240.jpg",
+    "sha256": "d1adc8fd5c7fdd5e1e9e1f86029f9cd1103611e7bfd1e93f4a6e75bd45409841"
+  },
+  {
+    "character_id": "f0792b8e-754c-44d0-9d37-6a41d5872abc",
+    "character_name": "フォーチュンクラバ",
+    "path": "icons/f0792b8e-754c-44d0-9d37-6a41d5872abc.jpg",
+    "sha256": "da7fff9faafc515ba652e2589ca17f09ec46c2a816150336c0d790ef78bbdb16"
+  },
+  {
+    "character_id": "a1a37760-bf01-455c-a6f1-aa9fb650efc9",
+    "character_name": "オキナ",
+    "path": "icons/a1a37760-bf01-455c-a6f1-aa9fb650efc9.jpg",
+    "sha256": "57765331ca493913fb9b4c654ccf798d5064cb9f03c872d78be33ae2fcdcfacc"
+  },
+  {
+    "character_id": "53d85b15-9422-4491-96cb-fb649a1c41b1",
+    "character_name": "神崎柴人",
+    "path": "icons/53d85b15-9422-4491-96cb-fb649a1c41b1.jpg",
+    "sha256": "53d63c3a1f5a80840175d3933357db4ea08fc42631c19082bff39e073c04bd22"
+  },
+  {
+    "character_id": "327b05f7-f104-4af1-b152-efddd7ac8065",
+    "character_name": "紫ノ宮 透花 (しのみや とうか)",
+    "path": "icons/327b05f7-f104-4af1-b152-efddd7ac8065.jpg",
+    "sha256": "ca770c090e45c5db8ab7613ad6676264cbb6ecea19a77c83ff9d69d967c8e3c8"
+  },
+  {
+    "character_id": "440128ad-67c2-4422-ad20-f05994f63b73",
+    "character_name": "猪谷　カナメ",
+    "path": "icons/440128ad-67c2-4422-ad20-f05994f63b73.jpg",
+    "sha256": "b537f81fe59ebe837666d935e5230e8ec0c6124570038100f46346aa4926c523"
+  },
+  {
+    "character_id": "00efe095-7191-41fc-829a-dc040829999f",
+    "character_name": "黒峰 友都",
+    "path": "icons/00efe095-7191-41fc-829a-dc040829999f.jpg",
+    "sha256": "a94b60f01fa46bb0da1fe866ce159ca4ddec217d564fd564896ef40502a3744e"
+  },
+  {
+    "character_id": "deb53dfc-aa58-41e2-a4b6-e5600a743fe9",
+    "character_name": "穂高",
+    "path": "icons/deb53dfc-aa58-41e2-a4b6-e5600a743fe9.jpg",
+    "sha256": "51f7380a73c2baafd09ded41993ca792031005c596d1f948e2bf2ad0f14a668c"
+  },
+  {
+    "character_id": "5fd485f1-b941-41b4-a7b1-61ed5be52200",
+    "character_name": "ネロ",
+    "path": "icons/5fd485f1-b941-41b4-a7b1-61ed5be52200.jpg",
+    "sha256": "b63c26afea600bec32b5414f005622fdeaf47240ddceaefebefc7acb096a03cb"
+  },
+  {
+    "character_id": "b5e7a5d8-2a4d-4455-871f-b8b22ea43ec3",
+    "character_name": "小鳥遊 日和",
+    "path": "icons/b5e7a5d8-2a4d-4455-871f-b8b22ea43ec3.jpg",
+    "sha256": "9c2ba8a22af5d66922e6ab895927fde832b0e76b0da3f798a3ce6cf7da0a5ecd"
+  },
+  {
+    "character_id": "5d6155ab-bd46-4768-afbf-808f5c03fcee",
+    "character_name": "小鳥遊 夕",
+    "path": "icons/5d6155ab-bd46-4768-afbf-808f5c03fcee.jpg",
+    "sha256": "00ffd78c61e10016c8d5d383e276cf6536961a7e8a84cac888804327de812c03"
+  },
+  {
+    "character_id": "552630f5-f083-4796-ba51-4553af27bbd2",
+    "character_name": "雷霆黒瀬（らいてい くろせ）",
+    "path": "icons/552630f5-f083-4796-ba51-4553af27bbd2.jpg",
+    "sha256": "e8daf6b50f71dd3f1faad8f00b1786b0cb0e7deffb57d7630f2bb222c3e4276e"
+  },
+  {
+    "character_id": "7a108552-a0ba-4511-a2cd-9d67beb881bf",
+    "character_name": "羅兎（らと）",
+    "path": "icons/7a108552-a0ba-4511-a2cd-9d67beb881bf.jpg",
+    "sha256": "f586b066ed968654c88841d22b1e70ac45a708de29c07c0e0fa77a95397dd4a4"
+  },
+  {
+    "character_id": "d5a82661-db9d-4619-9de2-1c3da7cf70f9",
+    "character_name": "ヤツリ",
+    "path": "icons/d5a82661-db9d-4619-9de2-1c3da7cf70f9.jpg",
+    "sha256": "ab7357178d1f1e3ca3151aae07ea735eca3e106c6d602a7adf7bd47011525690"
+  },
+  {
+    "character_id": "486cd907-aacf-4b1c-9370-89433b8482b5",
+    "character_name": "テンマ",
+    "path": "icons/486cd907-aacf-4b1c-9370-89433b8482b5.jpg",
+    "sha256": "203912eb2fa8ee5fff869436d5aff5466a06d39adc84f7a023bc98657d34f70a"
+  },
+  {
+    "character_id": "c36196f9-b91b-4cda-9328-f669fb4603ba",
+    "character_name": "シンハイ",
+    "path": "icons/c36196f9-b91b-4cda-9328-f669fb4603ba.jpg",
+    "sha256": "a4a1bb460d651445d12bb8e86a02f8698fb7b8f178072e877099932178870e44"
+  },
+  {
+    "character_id": "da151f98-ec45-4d23-a4a3-8e00fc635443",
+    "character_name": "御玉 漆荼(ごだま しっだ)",
+    "path": "icons/da151f98-ec45-4d23-a4a3-8e00fc635443.jpg",
+    "sha256": "c77ebdb19a8799c080c22fe15905523f8012dd705caa21f6e0a64fe618252985"
+  },
+  {
+    "character_id": "862b8d25-cc36-475a-9121-d1e21c84b9d4",
+    "character_name": "名板　朱鷺",
+    "path": "icons/862b8d25-cc36-475a-9121-d1e21c84b9d4.jpg",
+    "sha256": "9156511db4777e755a8a79cab5b8dbcc0d738c3d3c73a1e38690c70b62886d14"
+  },
+  {
+    "character_id": "9eb97fee-621f-470c-9bee-630e59cb1987",
+    "character_name": "神琴",
+    "path": "icons/9eb97fee-621f-470c-9bee-630e59cb1987.jpg",
+    "sha256": "8aa0562ffc11bb3f2c87c2677c103ff73fbe666fa062d8655347fadbca79b6fb"
+  },
+  {
+    "character_id": "19f1045f-cd89-40e3-869e-c2722365707e",
+    "character_name": "シャッテ・ガトーブラン",
+    "path": "icons/19f1045f-cd89-40e3-869e-c2722365707e.jpg",
+    "sha256": "6e1c6df1cad133985bde50adb402edc536665a5cc319602f9a2e3967d823b32f"
+  },
+  {
+    "character_id": "c27cda30-e127-420b-a57e-2809bb07723d",
+    "character_name": "陳 景行(チェン・ジンシン)",
+    "path": "icons/c27cda30-e127-420b-a57e-2809bb07723d.webp",
+    "sha256": "036d044ec4ff8117f2e841f8637e7425a3c4f0dc8e548c59a2bac62ff071396f"
+  },
+  {
+    "character_id": "0ce0f9b2-ce51-46b0-9629-a0a556b86142",
+    "character_name": "陳 浩然(チェン・ハオラン)",
+    "path": "icons/0ce0f9b2-ce51-46b0-9629-a0a556b86142.webp",
+    "sha256": "d61ec1c20051107bf5d417a5ff1a9d44c2ab1939a0149961c2bff266ece874cb"
+  },
+  {
+    "character_id": "ce21f9df-37eb-44d5-9c45-438e7f7cba72",
+    "character_name": "王 鋼牙（わん・こうが）",
+    "path": "icons/ce21f9df-37eb-44d5-9c45-438e7f7cba72.webp",
+    "sha256": "5653553ac8beff2095035dec69c7f435c659823faa88b53043c90d8716107b0f"
+  },
+  {
+    "character_id": "0e37bd77-41f3-41be-8c27-79a47e52220a",
+    "character_name": "アリス",
+    "path": "icons/0e37bd77-41f3-41be-8c27-79a47e52220a.webp",
+    "sha256": "53fb14ff2b9ab7e0db21621be48800f9e5b92382971990d2243954b598ae34ba"
+  },
+  {
+    "character_id": "628399a2-cbec-4b36-8d98-cd16c37451aa",
+    "character_name": "仮名2025",
+    "path": "icons/628399a2-cbec-4b36-8d98-cd16c37451aa.webp",
+    "sha256": "52cd1f0ce7d8247be5f61c70392689b1928f24459def86639ab0efa5c5afafd2"
+  },
+  {
+    "character_id": "4f4af939-d285-4274-ba0f-be9de82054a5",
+    "character_name": "白清瑶（バイ・チンヤオ）",
+    "path": "icons/4f4af939-d285-4274-ba0f-be9de82054a5.webp",
+    "sha256": "983fb0c06e7e847d3874f9c9560ca1dbee79bed45b754f077debdf84be976b1b"
+  },
+  {
+    "character_id": "5c8f4855-efbd-474b-95a4-dd4b689fc529",
+    "character_name": "白清玄（バイ・チンシュエン）",
+    "path": "icons/5c8f4855-efbd-474b-95a4-dd4b689fc529.webp",
+    "sha256": "79615218fa92424cafa492045d31590416b675a064eb77d0e40a4ce99927b6c1"
+  },
+  {
+    "character_id": "515e49d1-3563-4015-b277-f89cce49510d",
+    "character_name": "灰音(はいね)ねう",
+    "path": "icons/515e49d1-3563-4015-b277-f89cce49510d.webp",
+    "sha256": "7e1d48b143081d8d7fe333878d3ed9db6f1b815c408838c8e66a283de4bba391"
+  },
+  {
+    "character_id": "c8338888-d884-49cc-85ed-60b1b5cfff43",
+    "character_name": "皇 帝(すめらぎ みかど)",
+    "path": "icons/c8338888-d884-49cc-85ed-60b1b5cfff43.webp",
+    "sha256": "be6c42a625cd42abbdb5f62d99cccc9942af12b5533e1b9efbea0ec97fde8ff2"
+  },
+  {
+    "character_id": "78df92c9-c18a-479b-a99f-90c03e45d76c",
+    "character_name": "燦(さん)",
+    "path": "icons/78df92c9-c18a-479b-a99f-90c03e45d76c.webp",
+    "sha256": "93ba5546a659e2d3eab630895dea843ee3dcc2303bd5389e7e872911ae1a8bc3"
+  },
+  {
+    "character_id": "4ecb5b33-5a4c-4945-9624-a7af07c32fc3",
+    "character_name": "マシロ",
+    "path": "icons/4ecb5b33-5a4c-4945-9624-a7af07c32fc3.webp",
+    "sha256": "915b5c1753961647660c7f36ec1283977610cad17be3cc7a908fe4b72bb92377"
+  },
+  {
+    "character_id": "ac282a6d-e558-4420-b703-ffb85cc49730",
+    "character_name": "カペラ",
+    "path": "icons/ac282a6d-e558-4420-b703-ffb85cc49730.webp",
+    "sha256": "eadfe66b6c7382987071f339bb14f8befd81ec370c222cf923862d1df8ecf1eb"
+  },
+  {
+    "character_id": "37e6fbac-90dd-4078-8a42-1ed043d7aaf5",
+    "character_name": "ヨモギ",
+    "path": "icons/37e6fbac-90dd-4078-8a42-1ed043d7aaf5.webp",
+    "sha256": "e866507eea4c6fe0f2c8e6136159d49bc3f035c02e94675412f3e7765a954cef"
+  },
+  {
+    "character_id": "d7027790-c609-4fce-9145-9f6ccd7eb432",
+    "character_name": "ハティ・バレンタイン",
+    "path": "icons/d7027790-c609-4fce-9145-9f6ccd7eb432.webp",
+    "sha256": "7eb90881e08e7f3f26f530ec05906964339e6150dd1c84f7eedea56f05d8f377"
+  },
+  {
+    "character_id": "ef5254f5-a20c-4f8c-9531-fc94983065b3",
+    "character_name": "李 美霞（リー･メイシャ）",
+    "path": "icons/ef5254f5-a20c-4f8c-9531-fc94983065b3.webp",
+    "sha256": "c82e18f30351b3100aba528771479bf6a262c29805cb62e5c3bd6af26a9d3322"
+  },
+  {
+    "character_id": "874c8c60-73a6-4bf4-a299-976e38d4b5f3",
+    "character_name": "麗華（リーホア）",
+    "path": "icons/874c8c60-73a6-4bf4-a299-976e38d4b5f3.webp",
+    "sha256": "a7f9b506d2b30e7c71bb8b7ef5eceb98ae67b9d92d00fa126f071a3f5cca6612"
+  },
+  {
+    "character_id": "5869a638-75e4-4df9-a9d0-29c3b8921531",
+    "character_name": "淡白 瓏(あわしろ ろう)",
+    "path": "icons/5869a638-75e4-4df9-a9d0-29c3b8921531.webp",
+    "sha256": "56d41ec9cc5b099940b9ca30af180adcc93289fb516a6ba14829d18387b42708"
+  },
+  {
+    "character_id": "d868dded-b327-4700-89ee-e0bb5b0c5717",
+    "character_name": "央亜蘭",
+    "path": "icons/d868dded-b327-4700-89ee-e0bb5b0c5717.webp",
+    "sha256": "c93f9d31532793a237b6a63496f9c0052d49df7e20b7589d8056e4784175645f"
+  },
+  {
+    "character_id": "17cccff7-9404-4b4b-bf65-497b6cb715c7",
+    "character_name": "ミィ",
+    "path": "icons/17cccff7-9404-4b4b-bf65-497b6cb715c7.webp",
+    "sha256": "db174d03acb169bdfc23937d4e51d66df6e08b9efe0cea5fbec0d73bc282730b"
+  },
+  {
+    "character_id": "e67e1623-1938-4770-8f28-d0b0d489d247",
+    "character_name": "流彼",
+    "path": "icons/e67e1623-1938-4770-8f28-d0b0d489d247.webp",
+    "sha256": "179bac5cfb77537d879991c7f3c11fbfc6651017243df79e235eb518a02c3d56"
+  },
+  {
+    "character_id": "f05c0a35-0a3f-4343-b84c-f4a7983b145d",
+    "character_name": "セフィリオ",
+    "path": "icons/f05c0a35-0a3f-4343-b84c-f4a7983b145d.webp",
+    "sha256": "3361a62e5bca5e921ab7c8e206dd448c29b40d4400212fa5c1807336c3b253c4"
+  },
+  {
+    "character_id": "62b24333-301c-4db0-a53a-8d9507abe392",
+    "character_name": "ゼロ",
+    "path": "icons/62b24333-301c-4db0-a53a-8d9507abe392.webp",
+    "sha256": "754ec686b075bd20f47c8475a591060af1b85e629cd7642d37079379c1b5c400"
+  },
+  {
+    "character_id": "cc874ca7-7427-4715-8ab1-1254b675d298",
+    "character_name": "エン",
+    "path": "icons/cc874ca7-7427-4715-8ab1-1254b675d298.webp",
+    "sha256": "068df99670e3408e803cdf20faab983bc4594b876c56fe97e38f95ecef2889e4"
+  },
+  {
+    "character_id": "ba393c86-323e-49f1-aabf-d5d6234d3026",
+    "character_name": "ステラ・アーチェル",
+    "path": "icons/ba393c86-323e-49f1-aabf-d5d6234d3026.webp",
+    "sha256": "e02dc5977120dd392df46751307cb78df70fc95f5cc6285bf04d4e11f5ee2ebf"
+  },
+  {
+    "character_id": "62017ba0-3515-4bfe-a80e-f1b45e9d2713",
+    "character_name": "オーレリア・クロス",
+    "path": "icons/62017ba0-3515-4bfe-a80e-f1b45e9d2713.webp",
+    "sha256": "04a3c2cab25bbfbece52ab23890d45fbbbb68db185179822dfda567aecb2dd91"
+  },
+  {
+    "character_id": "37d9c94a-14cf-48f7-a149-263690539fdb",
+    "character_name": "西園寺詩織",
+    "path": "icons/37d9c94a-14cf-48f7-a149-263690539fdb.webp",
+    "sha256": "daabb0e519bab7195e18ef246d675867b903bfc477dffbee0184f39185da430d"
+  },
+  {
+    "character_id": "0d20b85b-7f54-4c98-8f50-91719335dc0a",
+    "character_name": "柳 璃蛇（リュウ・リシャ）",
+    "path": "icons/0d20b85b-7f54-4c98-8f50-91719335dc0a.webp",
+    "sha256": "aa31f6c46036ebbe7c8325d6caa77f41c970009596fb28be1e0d72296e40ea66"
+  },
+  {
+    "character_id": "72bd6356-ee3a-4c95-a92d-a3fb1abed4bf",
+    "character_name": "花崎 愛留",
+    "path": "icons/72bd6356-ee3a-4c95-a92d-a3fb1abed4bf.webp",
+    "sha256": "081f400ee51ccedafa75ddd4bd8824aad92e78cb4dee2c05e515bb1a1504b84b"
+  },
+  {
+    "character_id": "e6108d37-7668-4e49-80ef-8852902966a6",
+    "character_name": "郭 紫華(グオ・ズーホア)",
+    "path": "icons/e6108d37-7668-4e49-80ef-8852902966a6.webp",
+    "sha256": "4222d55d4ead00b234f66835e23e1b35e5ec5948004b96971840f576b3969001"
+  },
+  {
+    "character_id": "de545588-ac36-45ae-b7b0-5846c5419a1e",
+    "character_name": "華園 棘薔薇",
+    "path": "icons/de545588-ac36-45ae-b7b0-5846c5419a1e.webp",
+    "sha256": "bb3c9bf3739094c813e9589bab76311f4fde51b0a5d87723a702fa08e16085ea"
+  },
+  {
+    "character_id": "648d9a5f-7ec9-4682-bd07-05587d65a01d",
+    "character_name": "アラン",
+    "path": "icons/648d9a5f-7ec9-4682-bd07-05587d65a01d.webp",
+    "sha256": "5c0d5800fc4b52beecfec3db5a8c28ad59f0c87dce044243bf4510b84c6cd7ea"
+  },
+  {
+    "character_id": "3f598a38-379f-417e-9d08-296a8539de8c",
+    "character_name": "天子",
+    "path": "icons/3f598a38-379f-417e-9d08-296a8539de8c.webp",
+    "sha256": "cc3c2acc598184ab33d3d99f5696853fcaedd9bf9999d93b8d755b2b61393c3a"
+  },
+  {
+    "character_id": "743cea9c-d4b3-442b-b1e0-386954f1cbf8",
+    "character_name": "櫻花",
+    "path": "icons/743cea9c-d4b3-442b-b1e0-386954f1cbf8.webp",
+    "sha256": "73490dfc7a8be2f87e0e2d2edf7520e5ef4dc52d0d9e0dedaf0c2971da517557"
+  },
+  {
+    "character_id": "d254e9b5-3f36-4baa-b452-b55285f96023",
+    "character_name": "本郷 正義",
+    "path": "icons/d254e9b5-3f36-4baa-b452-b55285f96023.webp",
+    "sha256": "f5ab949899adfed6045f2b482b0befca83b3bc751074f814d39513d1885806b2"
+  },
+  {
+    "character_id": "2c844120-b62f-4bb6-9888-e48db2ff56b2",
+    "character_name": "梶原 奏翔",
+    "path": "icons/2c844120-b62f-4bb6-9888-e48db2ff56b2.webp",
+    "sha256": "a4e447f4a72ace48edc9da24ddd923db06211410557b402f3ac4a7032b58c128"
+  },
+  {
+    "character_id": "28866fde-bcf3-4f32-a929-612951e3a748",
+    "character_name": "ヴィル",
+    "path": "icons/28866fde-bcf3-4f32-a929-612951e3a748.webp",
+    "sha256": "c6096533b8a7fd7fd2d03c95177567c4ce21053c9b00a1a1179d265277ea8c9f"
+  },
+  {
+    "character_id": "8b0c0837-c324-4dad-bffe-1ea8b53c77f3",
+    "character_name": "セラクス・アーティウム",
+    "path": "icons/8b0c0837-c324-4dad-bffe-1ea8b53c77f3.webp",
+    "sha256": "35a9956c83fb8dca3aacd531b6b4d6b9e6a62d006327b0021928a4e0096b9248"
+  },
+  {
+    "character_id": "b38b2cc9-d582-4293-9797-4f7f00103c64",
+    "character_name": "フィクス・アイデルハイド",
+    "path": "icons/b38b2cc9-d582-4293-9797-4f7f00103c64.webp",
+    "sha256": "6807d856edf8379e396c5dd1bcb9faf1c3eed6707cbb3d9e14d69c3cbc498dd8"
+  },
+  {
+    "character_id": "c439516d-244b-4ad1-883e-d89908fe9553",
+    "character_name": "リルル",
+    "path": "icons/c439516d-244b-4ad1-883e-d89908fe9553.webp",
+    "sha256": "40923e9e101e9e9c61241eb481d5ea84f6e4bc5a8ebefb61834b2c0d37408e54"
+  },
+  {
+    "character_id": "e825c819-7b0f-41c1-98af-1697483ab81d",
+    "character_name": "胡蝶",
+    "path": "icons/e825c819-7b0f-41c1-98af-1697483ab81d.webp",
+    "sha256": "a037e761a81f0c739ced49db5cbb015e3436d3fd62a4f8620a1437cfae321037"
+  },
+  {
+    "character_id": "55b6b789-5fdc-4368-b491-8897221d9b14",
+    "character_name": "ものもの汰",
+    "path": "icons/55b6b789-5fdc-4368-b491-8897221d9b14.webp",
+    "sha256": "d81d7417a85730a15761d40880b40de77327b1b78792df7a4e1bd7b3a0c3ac3e"
+  },
+  {
+    "character_id": "65a08ffd-b9c6-443e-8315-92f781071961",
+    "character_name": "氷雨シウ",
+    "path": "icons/65a08ffd-b9c6-443e-8315-92f781071961.webp",
+    "sha256": "1decf78a683791dd8ab1cc2b7c63a00928912a8fcf494fd542abb6ed66328d13"
+  },
+  {
+    "character_id": "0ad55e96-1f96-4565-ad08-8818e6c54daa",
+    "character_name": "さにむ",
+    "path": "icons/0ad55e96-1f96-4565-ad08-8818e6c54daa.webp",
+    "sha256": "c4f54b4f7a463aafab402bd45da829ca50553ec7ff3bdda8d678ec1b67a70c38"
+  },
+  {
+    "character_id": "1ec164ff-de9c-434b-be61-e97b8b634d96",
+    "character_name": "塘坂 蒿(ともさかこう) あだ名：チンさん",
+    "path": "icons/1ec164ff-de9c-434b-be61-e97b8b634d96.webp",
+    "sha256": "2c244c48e245624e6b0c6f74b4802e74f3c1b9d98622d55fba38b633d4f71dcc"
+  },
+  {
+    "character_id": "fea01056-b9fe-451c-8899-9a437ab3c5f4",
+    "character_name": "永眠スヤ（ながね すや）",
+    "path": "icons/fea01056-b9fe-451c-8899-9a437ab3c5f4.webp",
+    "sha256": "d90374c76b894656e6d1c92e8fa9d3e94b11dbe678aa4ee0f94063da729c0540"
+  },
+  {
+    "character_id": "e8548693-9c7c-40a2-929d-b602c5d8b8d1",
+    "character_name": "阿村 悠",
+    "path": "icons/e8548693-9c7c-40a2-929d-b602c5d8b8d1.webp",
+    "sha256": "4192bcdfc8723f4c4a5145fc6e474bdc1a1a0df9f93afe53d8bcff36a02926d7"
+  },
+  {
+    "character_id": "af592628-229a-4cd8-90b5-a66208112c4a",
+    "character_name": "アムドゥキアス",
+    "path": "icons/af592628-229a-4cd8-90b5-a66208112c4a.webp",
+    "sha256": "75e4ab9e74f1aa16ae080fcd5666746415468da11f1f57463a95dcd0fc157814"
+  },
+  {
+    "character_id": "4edc7123-7f9e-43ff-a246-cfbc1681fdef",
+    "character_name": "梶原 隼人",
+    "path": "icons/4edc7123-7f9e-43ff-a246-cfbc1681fdef.jpg",
+    "sha256": "d7a079d63bfa73420c761af21b131b138ee5dbc9b6b163327e29239e972afd59"
+  },
+  {
+    "character_id": "d322e1e6-3ccd-45a9-8e6c-5d2af6bbe374",
+    "character_name": "梶原 遥斗",
+    "path": "icons/d322e1e6-3ccd-45a9-8e6c-5d2af6bbe374.jpg",
+    "sha256": "d55be3f83d7300a90d46f6534d7f5534b09c2321bbda4b4ba2895e3cd0e90117"
+  },
+  {
+    "character_id": "0f16014f-bc4b-4088-b93d-f54c9175c3af",
+    "character_name": "シャリー・マーシャ",
+    "path": "icons/0f16014f-bc4b-4088-b93d-f54c9175c3af.webp",
+    "sha256": "f922296a1b99b1b6ef33811c547f6f65501f619ad0e1c3244b83a8fad4128c4c"
+  },
+  {
+    "character_id": "37d86731-77eb-4d77-9db8-9c029c6322a6",
+    "character_name": "マリアリリス・ベル・フォンテーヌ",
+    "path": "icons/37d86731-77eb-4d77-9db8-9c029c6322a6.webp",
+    "sha256": "fa14547c6be10a3b43c521622118a45922e62585d68241c14ccfe8fce611934f"
+  },
+  {
+    "character_id": "851273db-f74f-4832-a084-3b71c70b52aa",
+    "character_name": "ムンネ",
+    "path": "icons/851273db-f74f-4832-a084-3b71c70b52aa.webp",
+    "sha256": "84e4c938fc3371ecae5ae636587d7759d7da525780141e63a56a913036b640dc"
+  },
+  {
+    "character_id": "d62f5576-17ca-4bb1-acaf-2eaed251a528",
+    "character_name": "無名（通称:お前）",
+    "path": "icons/d62f5576-17ca-4bb1-acaf-2eaed251a528.webp",
+    "sha256": "bcc04b89988dc5cdeec6de5d41630ff37b7607c81e8f6aaa67ded061101a78a6"
+  },
+  {
+    "character_id": "1f32dc41-5e7c-4aa6-b2d9-6f36099b1dbc",
+    "character_name": "永眠 スイ（ながね すい）",
+    "path": "icons/1f32dc41-5e7c-4aa6-b2d9-6f36099b1dbc.webp",
+    "sha256": "12b1d5d4c586354ba078254285204a73f0712c1d8008615c5605fcd4011dbcd2"
+  },
+  {
+    "character_id": "0612add9-cac2-43cb-a35d-8cf2d4e0d210",
+    "character_name": "狼矢ソーカ",
+    "path": "icons/0612add9-cac2-43cb-a35d-8cf2d4e0d210.webp",
+    "sha256": "eb59aca65d511e6270eeb59f7a59c594f87a19d4707b3eb454f6723010284f3d"
+  },
+  {
+    "character_id": "b6dd1f22-d70e-45a0-b6a3-95ae8d6f76a8",
+    "character_name": "イデア",
+    "path": "icons/b6dd1f22-d70e-45a0-b6a3-95ae8d6f76a8.webp",
+    "sha256": "d1927233839dfb51ce07754c73d477b0a1783a745718f564bc5a56c9d8dea2c1"
+  },
+  {
+    "character_id": "65926ffd-9c82-4fed-bf0b-3132885bda04",
+    "character_name": "甘愚 ろあ（あまぐ　ろあ）",
+    "path": "icons/65926ffd-9c82-4fed-bf0b-3132885bda04.webp",
+    "sha256": "9d1206fab755aa7cb699744ca04d1976bfe1b06d192beeb018c79cefb99f9af3"
+  },
+  {
+    "character_id": "367a513f-0425-40d7-bede-5d4721f1ef43",
+    "character_name": "アカリ",
+    "path": "icons/367a513f-0425-40d7-bede-5d4721f1ef43.webp",
+    "sha256": "5fc2ade0df91017e57aeb3cbb081bd60876e170dbe2931e3c43ef869bc23acdb"
+  },
+  {
+    "character_id": "8e78fc31-78d2-4ef2-a66f-0a07c8f1ea45",
+    "character_name": "レスティラ・レリクウィア",
+    "path": "icons/8e78fc31-78d2-4ef2-a66f-0a07c8f1ea45.webp",
+    "sha256": "cb013aba306127fd368d6b668fa30139127d2dbddae4126e14a94c217a01ef57"
+  },
+  {
+    "character_id": "d07f71a9-a393-4ec1-b3c3-93f900b85785",
+    "character_name": "苏辰宇（スー・チェンユー）",
+    "path": "icons/d07f71a9-a393-4ec1-b3c3-93f900b85785.webp",
+    "sha256": "7e93fe03782ba27ae2c386425b91558a6c54c1a6f5ce98f2e88baccf1ed7a618"
+  },
+  {
+    "character_id": "5fde37cd-466f-405c-a3de-af595ad570aa",
+    "character_name": "影月トワ （かげつき とわ）",
+    "path": "icons/5fde37cd-466f-405c-a3de-af595ad570aa.webp",
+    "sha256": "3e5f9d68ce752db02870454228ed50078d944be45c068de76b779b01dcaacd60"
+  },
+  {
+    "character_id": "43381dba-e15b-441b-910c-9f061d33bc68",
+    "character_name": "エリア(琴吹ほとり)",
+    "path": "icons/43381dba-e15b-441b-910c-9f061d33bc68.webp",
+    "sha256": "e3254b9821fc63f991442610f86a1674bdda39b6c014341235c309e31043de7f"
+  },
+  {
+    "character_id": "4d73eef8-f35c-4e4b-ba8e-53b31c60dcf5",
+    "character_name": "フィアー・アングライフェン",
+    "path": "icons/4d73eef8-f35c-4e4b-ba8e-53b31c60dcf5.webp",
+    "sha256": "40a6d65d96a825bac720be28ff026ebcfc016828903388c55b091225617f0243"
+  },
+  {
+    "character_id": "0c3037df-9f55-4a26-b602-3c920b8be591",
+    "character_name": "黒瀬",
+    "path": "icons/0c3037df-9f55-4a26-b602-3c920b8be591.webp",
+    "sha256": "7d3461aa1ca02e104616bd5875ca7cc381887b147edd3440b872cc77dc8eeb28"
+  },
+  {
+    "character_id": "1740a90a-6af7-4678-810c-60f22f5e4fb2",
+    "character_name": "マテ",
+    "path": "icons/1740a90a-6af7-4678-810c-60f22f5e4fb2.webp",
+    "sha256": "a3a168cf3e2a973477755b9562202f01e7a7b429b2b45aa5d3c0c0c4ec604c8c"
+  },
+  {
+    "character_id": "a45235b2-29c8-4db7-851c-1db3666ceb1a",
+    "character_name": "ライオット・ヴァレンタイン",
+    "path": "icons/a45235b2-29c8-4db7-851c-1db3666ceb1a.webp",
+    "sha256": "a4bdad25a45e670d8947faded33372226a71145a4f481d345dd2369032229a75"
+  },
+  {
+    "character_id": "a209a7e7-90e1-4e2b-9327-ca2c3fbaf5d8",
+    "character_name": "インホァ",
+    "path": "icons/a209a7e7-90e1-4e2b-9327-ca2c3fbaf5d8.webp",
+    "sha256": "74558979488bd1c2b1322e600e4b2c092e365b4174b10c87e291e3587db2f984"
+  },
+  {
+    "character_id": "80d0fe83-1365-44c4-aeca-49de71230cc9",
+    "character_name": "りな",
+    "path": "icons/80d0fe83-1365-44c4-aeca-49de71230cc9.webp",
+    "sha256": "87823a30d1f74e4bad71acdc47aadc34a9ddbe7e6bcee7ed6e91ea0332d29cb0"
+  }
+]

@@ -1,0 +1,1032 @@
+[
+  {
+    "character_id": "aba789c5-dc61-4de4-89b8-1b4b59909d14",
+    "character_name": "ファル",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "826cb9c8-032f-4986-a18c-5de05655f806",
+    "character_name": "横木 零",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "09c161e5-24f0-4837-8605-87a06f7811bf",
+    "character_name": "Rt(ラット)",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "2b6fd604-112f-43f8-ad3a-b020495db347",
+    "character_name": "ヴェルク",
+    "owner_name": "かたつむり",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0db4b458-26b7-439d-bfbe-2ed79359c04f",
+    "character_name": "眠ヶ谷眠夢",
+    "owner_name": "幽眠",
+    "status": "confirmed",
+    "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ff1eb4b9-5850-495c-995b-64f728af4d91",
+    "character_name": "藤田 晴音(ふじた はるね)",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "61c8bcb3-4747-4a64-8f84-82d8f4b4ce27",
+    "character_name": "西園寺 たけし(さいおんじ たけし)",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "23ea24d3-6ea0-40e7-afed-306e9a9386ff",
+    "character_name": "田中 冷夜(たなか れいや)",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "fe73e2a3-dd5a-4617-b391-a559a131c9bf",
+    "character_name": "手絡 結布",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "aadab917-2f70-49cb-8ad4-c44366f03b36",
+    "character_name": "棺ヶ谷 幽",
+    "owner_name": "幽眠",
+    "status": "confirmed",
+    "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "f3f3cf4e-4c49-46ae-aa5c-076b36d9ba24",
+    "character_name": "小雪（こゆき）",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "62997ce1-cb6d-44f3-8d49-b20951aeedc1",
+    "character_name": "霜禍",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "09c7b178-ccbb-438e-9b34-45147c47598d",
+    "character_name": "家島 風飛",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "f7a124c7-c8d6-4021-8e90-8792a46f9868",
+    "character_name": "エルフィーナ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "30db5a5c-a20b-49aa-a115-5d29c7095b0e",
+    "character_name": "レイシャ・ウィラス",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "9636225d-a4ef-4f6b-a6cd-c41d00f1a719",
+    "character_name": "結愛",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3de8dccd-2eb4-4616-b002-1f631171dffa",
+    "character_name": "アルベルト・ゲヘナ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "600c9b9f-ab6c-4043-90c7-0d92b287610a",
+    "character_name": "レミ",
+    "owner_name": "白米",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "57aab916-ebbc-49bf-8cd4-5f50e1c59c6f",
+    "character_name": "優來",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "73d63ac8-956e-469a-9546-abd24bfa5cfa",
+    "character_name": "ラストライト・パレード",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "85e3809c-92ee-4d5e-84da-86f8304ebf73",
+    "character_name": "ヘライロ",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "338d46bb-e47b-40f1-8ed5-46f6931b00da",
+    "character_name": "タナカ",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "24228472-03fa-4e5a-a02d-f7109ebebd81",
+    "character_name": "珌（かざり）",
+    "owner_name": "さつき",
+    "status": "confirmed",
+    "profile_id": "7e2e72c7-3088-4e24-870f-b716ef64e2e4",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "39f4f11b-c031-4f38-8de9-531dff3ccd88",
+    "character_name": "柚（ゆず）",
+    "owner_name": "さつき",
+    "status": "confirmed",
+    "profile_id": "7e2e72c7-3088-4e24-870f-b716ef64e2e4",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a51bfb7d-8da9-4c8e-b941-7ce2db1dce9f",
+    "character_name": "縁（よすが）",
+    "owner_name": "さつき",
+    "status": "confirmed",
+    "profile_id": "7e2e72c7-3088-4e24-870f-b716ef64e2e4",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "9a98c122-f9f5-4a94-906f-3b16f3731ebf",
+    "character_name": "ラグシャ",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "05af54e5-388a-4f8e-ac35-79cd5b8cfa05",
+    "character_name": "彗（すい）",
+    "owner_name": "さつき",
+    "status": "confirmed",
+    "profile_id": "7e2e72c7-3088-4e24-870f-b716ef64e2e4",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "cd025f41-b512-4ae8-899d-579d48289568",
+    "character_name": "ルミリス・アラル",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "26145a0d-e35e-4ba1-aba4-43e4716b2f28",
+    "character_name": "ルシアン・ヴァロア",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "40a469bd-3893-4e23-a8a4-9cdf22bbb5f1",
+    "character_name": "懸糸",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "6354bb49-3be8-42e1-a5c7-e255c03ae2fe",
+    "character_name": "アイネ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0667d025-c0f5-4c7b-83d7-3be9c38ef75a",
+    "character_name": "フェン",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5a0d7fb7-842b-4b30-9d85-765f19d927c7",
+    "character_name": "ネオ",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "833bf9de-55f6-4e78-9c72-2820760831ed",
+    "character_name": "ダークグラトニー",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "7b3e65b2-1e9f-4691-916e-342831c67090",
+    "character_name": "イイズナ",
+    "owner_name": "ヒガン 303.2",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "2211ea39-bb6e-418d-957b-0f7e37fe05ed",
+    "character_name": "スパークアンバー",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4c2626d6-170c-4129-ad94-e2a46563219e",
+    "character_name": "セレナ・カーリン",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c2c989c5-013d-4304-8016-a75b9c8a4df7",
+    "character_name": "ノア・アルゼイン",
+    "owner_name": "花粉症",
+    "status": "review",
+    "profile_id": null,
+    "candidate_profile_ids": [
+      "9ef56fd0-998d-40a9-9d43-acfd91844f84"
+    ]
+  },
+  {
+    "character_id": "de739a46-5d9a-4965-bdcf-34c551a135f3",
+    "character_name": "ルベドラルゴン",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "cdfc199e-e29d-4197-b8d3-26acc0d84184",
+    "character_name": "ミュータンテリカル",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3712f299-1e27-496d-99b4-dda9ada8d240",
+    "character_name": "メドゥアロ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "f0792b8e-754c-44d0-9d37-6a41d5872abc",
+    "character_name": "フォーチュンクラバ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a1a37760-bf01-455c-a6f1-aa9fb650efc9",
+    "character_name": "オキナ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "53d85b15-9422-4491-96cb-fb649a1c41b1",
+    "character_name": "神崎柴人",
+    "owner_name": "白米",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "327b05f7-f104-4af1-b152-efddd7ac8065",
+    "character_name": "紫ノ宮 透花 (しのみや とうか)",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "440128ad-67c2-4422-ad20-f05994f63b73",
+    "character_name": "猪谷　カナメ",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "00efe095-7191-41fc-829a-dc040829999f",
+    "character_name": "黒峰 友都",
+    "owner_name": "花粉症",
+    "status": "review",
+    "profile_id": null,
+    "candidate_profile_ids": [
+      "9ef56fd0-998d-40a9-9d43-acfd91844f84"
+    ]
+  },
+  {
+    "character_id": "deb53dfc-aa58-41e2-a4b6-e5600a743fe9",
+    "character_name": "穂高",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5fd485f1-b941-41b4-a7b1-61ed5be52200",
+    "character_name": "ネロ",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b5e7a5d8-2a4d-4455-871f-b8b22ea43ec3",
+    "character_name": "小鳥遊 日和",
+    "owner_name": "ぱんだ",
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5d6155ab-bd46-4768-afbf-808f5c03fcee",
+    "character_name": "小鳥遊 夕",
+    "owner_name": "ぱんだ",
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "552630f5-f083-4796-ba51-4553af27bbd2",
+    "character_name": "雷霆黒瀬（らいてい くろせ）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "7a108552-a0ba-4511-a2cd-9d67beb881bf",
+    "character_name": "羅兎（らと）",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d5a82661-db9d-4619-9de2-1c3da7cf70f9",
+    "character_name": "ヤツリ",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "486cd907-aacf-4b1c-9370-89433b8482b5",
+    "character_name": "テンマ",
+    "owner_name": "見つけた",
+    "status": "confirmed",
+    "profile_id": "e426a65b-5d9c-4854-a47b-7070257c5444",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c36196f9-b91b-4cda-9328-f669fb4603ba",
+    "character_name": "シンハイ",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "da151f98-ec45-4d23-a4a3-8e00fc635443",
+    "character_name": "御玉 漆荼(ごだま しっだ)",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "862b8d25-cc36-475a-9121-d1e21c84b9d4",
+    "character_name": "名板　朱鷺",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "9eb97fee-621f-470c-9bee-630e59cb1987",
+    "character_name": "神琴",
+    "owner_name": "おれうなぎ食いてえ",
+    "status": "confirmed",
+    "profile_id": "f71d1beb-8932-49de-994a-c16e7120b9af",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "19f1045f-cd89-40e3-869e-c2722365707e",
+    "character_name": "シャッテ・ガトーブラン",
+    "owner_name": "ヨソロー",
+    "status": "confirmed",
+    "profile_id": "1b8f88cb-4add-4140-8fe1-3d57b6d3ad2a",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c27cda30-e127-420b-a57e-2809bb07723d",
+    "character_name": "陳 景行(チェン・ジンシン)",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0ce0f9b2-ce51-46b0-9629-a0a556b86142",
+    "character_name": "陳 浩然(チェン・ハオラン)",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ce21f9df-37eb-44d5-9c45-438e7f7cba72",
+    "character_name": "王 鋼牙（わん・こうが）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0e37bd77-41f3-41be-8c27-79a47e52220a",
+    "character_name": "アリス",
+    "owner_name": "ぱんだ",
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "628399a2-cbec-4b36-8d98-cd16c37451aa",
+    "character_name": "仮名2025",
+    "owner_name": "ぱんだ",
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4f4af939-d285-4274-ba0f-be9de82054a5",
+    "character_name": "白清瑶（バイ・チンヤオ）",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5c8f4855-efbd-474b-95a4-dd4b689fc529",
+    "character_name": "白清玄（バイ・チンシュエン）",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "515e49d1-3563-4015-b277-f89cce49510d",
+    "character_name": "灰音(はいね)ねう",
+    "owner_name": "花粉症",
+    "status": "review",
+    "profile_id": null,
+    "candidate_profile_ids": [
+      "9ef56fd0-998d-40a9-9d43-acfd91844f84"
+    ]
+  },
+  {
+    "character_id": "c8338888-d884-49cc-85ed-60b1b5cfff43",
+    "character_name": "皇 帝(すめらぎ みかど)",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "78df92c9-c18a-479b-a99f-90c03e45d76c",
+    "character_name": "燦(さん)",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4ecb5b33-5a4c-4945-9624-a7af07c32fc3",
+    "character_name": "マシロ",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ac282a6d-e558-4420-b703-ffb85cc49730",
+    "character_name": "カペラ",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "37e6fbac-90dd-4078-8a42-1ed043d7aaf5",
+    "character_name": "ヨモギ",
+    "owner_name": "ヨソロー",
+    "status": "confirmed",
+    "profile_id": "1b8f88cb-4add-4140-8fe1-3d57b6d3ad2a",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d7027790-c609-4fce-9145-9f6ccd7eb432",
+    "character_name": "ハティ・バレンタイン",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ef5254f5-a20c-4f8c-9531-fc94983065b3",
+    "character_name": "李 美霞（リー･メイシャ）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "874c8c60-73a6-4bf4-a299-976e38d4b5f3",
+    "character_name": "麗華（リーホア）",
+    "owner_name": "おれうなぎ食いてえ",
+    "status": "confirmed",
+    "profile_id": "f71d1beb-8932-49de-994a-c16e7120b9af",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5869a638-75e4-4df9-a9d0-29c3b8921531",
+    "character_name": "淡白 瓏(あわしろ ろう)",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d868dded-b327-4700-89ee-e0bb5b0c5717",
+    "character_name": "央亜蘭",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "17cccff7-9404-4b4b-bf65-497b6cb715c7",
+    "character_name": "ミィ",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e67e1623-1938-4770-8f28-d0b0d489d247",
+    "character_name": "流彼",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "f05c0a35-0a3f-4343-b84c-f4a7983b145d",
+    "character_name": "セフィリオ",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "62b24333-301c-4db0-a53a-8d9507abe392",
+    "character_name": "ゼロ",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "cc874ca7-7427-4715-8ab1-1254b675d298",
+    "character_name": "エン",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ba393c86-323e-49f1-aabf-d5d6234d3026",
+    "character_name": "ステラ・アーチェル",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "62017ba0-3515-4bfe-a80e-f1b45e9d2713",
+    "character_name": "オーレリア・クロス",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "37d9c94a-14cf-48f7-a149-263690539fdb",
+    "character_name": "西園寺詩織",
+    "owner_name": "ぱんだ",
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0d20b85b-7f54-4c98-8f50-91719335dc0a",
+    "character_name": "柳 璃蛇（リュウ・リシャ）",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "72bd6356-ee3a-4c95-a92d-a3fb1abed4bf",
+    "character_name": "花崎 愛留",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e6108d37-7668-4e49-80ef-8852902966a6",
+    "character_name": "郭 紫華(グオ・ズーホア)",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "de545588-ac36-45ae-b7b0-5846c5419a1e",
+    "character_name": "華園 棘薔薇",
+    "owner_name": "ぱんだ",
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "648d9a5f-7ec9-4682-bd07-05587d65a01d",
+    "character_name": "アラン",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3f598a38-379f-417e-9d08-296a8539de8c",
+    "character_name": "天子",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "743cea9c-d4b3-442b-b1e0-386954f1cbf8",
+    "character_name": "櫻花",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d254e9b5-3f36-4baa-b452-b55285f96023",
+    "character_name": "本郷 正義",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "2c844120-b62f-4bb6-9888-e48db2ff56b2",
+    "character_name": "梶原 奏翔",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "28866fde-bcf3-4f32-a929-612951e3a748",
+    "character_name": "ヴィル",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8b0c0837-c324-4dad-bffe-1ea8b53c77f3",
+    "character_name": "セラクス・アーティウム",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b38b2cc9-d582-4293-9797-4f7f00103c64",
+    "character_name": "フィクス・アイデルハイド",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c439516d-244b-4ad1-883e-d89908fe9553",
+    "character_name": "リルル",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e825c819-7b0f-41c1-98af-1697483ab81d",
+    "character_name": "胡蝶",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "55b6b789-5fdc-4368-b491-8897221d9b14",
+    "character_name": "ものもの汰",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "65a08ffd-b9c6-443e-8315-92f781071961",
+    "character_name": "氷雨シウ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0ad55e96-1f96-4565-ad08-8818e6c54daa",
+    "character_name": "さにむ",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "1ec164ff-de9c-434b-be61-e97b8b634d96",
+    "character_name": "塘坂 蒿(ともさかこう) あだ名：チンさん",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "fea01056-b9fe-451c-8899-9a437ab3c5f4",
+    "character_name": "永眠スヤ（ながね すや）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e8548693-9c7c-40a2-929d-b602c5d8b8d1",
+    "character_name": "阿村 悠",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "af592628-229a-4cd8-90b5-a66208112c4a",
+    "character_name": "アムドゥキアス",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4edc7123-7f9e-43ff-a246-cfbc1681fdef",
+    "character_name": "梶原 隼人",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d322e1e6-3ccd-45a9-8e6c-5d2af6bbe374",
+    "character_name": "梶原 遥斗",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0f16014f-bc4b-4088-b93d-f54c9175c3af",
+    "character_name": "シャリー・マーシャ",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "37d86731-77eb-4d77-9db8-9c029c6322a6",
+    "character_name": "マリアリリス・ベル・フォンテーヌ",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "851273db-f74f-4832-a084-3b71c70b52aa",
+    "character_name": "ムンネ",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d62f5576-17ca-4bb1-acaf-2eaed251a528",
+    "character_name": "無名（通称:お前）",
+    "owner_name": "ヨソロー",
+    "status": "confirmed",
+    "profile_id": "1b8f88cb-4add-4140-8fe1-3d57b6d3ad2a",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "1f32dc41-5e7c-4aa6-b2d9-6f36099b1dbc",
+    "character_name": "永眠 スイ（ながね すい）",
+    "owner_name": "彗月",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0612add9-cac2-43cb-a35d-8cf2d4e0d210",
+    "character_name": "狼矢ソーカ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b6dd1f22-d70e-45a0-b6a3-95ae8d6f76a8",
+    "character_name": "イデア",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "65926ffd-9c82-4fed-bf0b-3132885bda04",
+    "character_name": "甘愚 ろあ（あまぐ　ろあ）",
+    "owner_name": "解剖ガール",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "367a513f-0425-40d7-bede-5d4721f1ef43",
+    "character_name": "アカリ",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8e78fc31-78d2-4ef2-a66f-0a07c8f1ea45",
+    "character_name": "レスティラ・レリクウィア",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d07f71a9-a393-4ec1-b3c3-93f900b85785",
+    "character_name": "苏辰宇（スー・チェンユー）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5fde37cd-466f-405c-a3de-af595ad570aa",
+    "character_name": "影月トワ （かげつき とわ）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "43381dba-e15b-441b-910c-9f061d33bc68",
+    "character_name": "エリア(琴吹ほとり)",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4d73eef8-f35c-4e4b-ba8e-53b31c60dcf5",
+    "character_name": "フィアー・アングライフェン",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0c3037df-9f55-4a26-b602-3c920b8be591",
+    "character_name": "黒瀬",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "1740a90a-6af7-4678-810c-60f22f5e4fb2",
+    "character_name": "マテ",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a45235b2-29c8-4db7-851c-1db3666ceb1a",
+    "character_name": "ライオット・ヴァレンタイン",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a209a7e7-90e1-4e2b-9327-ca2c3fbaf5d8",
+    "character_name": "インホァ",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "80d0fe83-1365-44c4-aeca-49de71230cc9",
+    "character_name": "りな",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
+  }
+]
