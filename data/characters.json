@@ -2200,5 +2200,20 @@
     "id": "cf7713ef-a4ae-45bb-99a5-2d2aee3ec180",
     "created_at": "2026-12-07T14:16:38.874Z",
     "icon_path": "icons/cf7713ef-a4ae-45bb-99a5-2d2aee3ec180.jpg"
+  },
+  {
+    "character_name": "胡桃 転麻(クルミ テンマ)",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "gender": "女性",
+    "prompt_with_outfit": "1girl, 19-year-old young woman, youthful feminine appearance, cute and refined facial features, slender feminine physique, natural adult body proportions, pale porcelain skin,\n\nShort crimson red hair, layered bob haircut, rounded hair silhouette, moderate hair volume, asymmetrical bangs, long uneven bangs partially covering one eye, inward-curled face-framing side locks, slightly outward-flipped hair ends, wide black headband, soft silky hair texture, smooth hair flow,\n\nBlue and purple gradient eyes, cyan lower irises, violet upper irises, half-lidded eyes, delicate black eyelashes, expressionless face, sleepy eyes, subtle pink blush, small mouth, calm and mysterious atmosphere,\n\nOversized white hooded kimono-style dress, wide folded hood around the shoulders, deep crimson hood lining, extremely wide kimono sleeves, loose flowing sleeves, black ribbed cuffs, two small crimson ribbon decorations on the chest, hanging hood drawstrings, wide black waist sash, large crimson bow at the front of the waist, long hanging ribbon tails, ankle-length white pleated skirt, layered cascading side drapes, pointed fabric layers, black and crimson fabric lining, delicate white spider lily embroidery, black socks, no shoes,\n\nThree tiny round white ghost-like creatures, adorable round bodies, tiny black eyes, small mouths, pale pink cheeks, tiny rounded arms, curled tails, soft marshmallow-like appearance,\n\nDelicate anime illustration, thin refined lineart, soft pastel colors, soft cel shading, cool gray shadows, detailed hair strands, delicate fabric folds, soft lighting, masterpiece, best quality, ultra detailed",
+    "prompt_without_outfit": "1girl, solo, 19-year-old young woman, youthful feminine appearance, cute and refined facial features, slender feminine physique, natural adult body proportions, pale porcelain skin,\n\nShort crimson red hair, layered bob haircut, rounded hair silhouette, moderate hair volume, asymmetrical bangs, long uneven bangs partially covering one eye, inward-curled face-framing side locks, slightly outward-flipped hair ends, wide black headband, soft silky hair texture, smooth hair flow,\n\nBlue and purple gradient eyes, cyan lower irises, violet upper irises, half-lidded eyes, delicate black eyelashes, expressionless face, sleepy eyes, subtle pink blush, small mouth, calm and mysterious atmosphere,\n\nDelicate anime illustration, thin refined lineart, soft pastel colors, soft cel shading, cool gray shadows, detailed hair strands, soft lighting, masterpiece, best quality, ultra detailed",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "性格 とにかく和桜が大好きで表では完璧な恋人である。しかし嫉妬心がつよく男の人と話していたら静かに怒る。淡々と質問をして詰めていく。でも全て彼女のために 彼女の幸せのために 2人の未来のためにやっていることである。\nとにかく彼女が大好きで離れて欲しくない。自分だけのものであって欲しい。もし離れるようなことがあるならば監禁してでも止めてくるタイプ。\n能力 転送支配\n身長163\n種族 妖族",
+    "image_colors": [
+      "#BD4542"
+    ],
+    "id": "a6b40132-1dcd-41af-ac30-bc700b092c0a",
+    "created_at": "2026-12-07T14:22:06.249Z",
+    "icon_path": "icons/a6b40132-1dcd-41af-ac30-bc700b092c0a.jpg"
   }
 ]
