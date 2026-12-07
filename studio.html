@@ -56,6 +56,13 @@
 
   <section id="pane-chars">
     <div class="card">
+      <h2 style="margin-top:0">申請JSONの取り込み（キャラ）</h2>
+      <p class="sub">参加者から受け取ったキャラ申請JSONを貼り付けて「取り込む」を押すと、新規キャラとして追加されます。アイコンがJSONに含まれていれば一緒に取り込まれます（保存は「競合チェック・書き出し」タブの「GitHubに直接保存」から）。</p>
+      <label class="field">申請JSON<textarea id="importCharJson" style="min-height:90px" placeholder="ここに申請JSONを貼り付け"></textarea></label>
+      <div class="row"><button class="btn" id="importCharBtn">取り込む</button></div>
+      <p class="status" id="importCharStatus"></p>
+    </div>
+    <div class="card">
       <div class="row" style="margin-top:0">
         <input type="search" id="charSearch" placeholder="キャラ名・作者名で検索" style="flex:1;border:1px solid var(--line);border-radius:10px;padding:8px 12px">
         <button class="btn" id="newChar">新規キャラ</button>
@@ -74,7 +81,9 @@
         <label class="field">イメージカラー（1行に1色）<textarea id="c_image_colors" style="min-height:52px"></textarea></label>
         <label class="field">イメージソング（1行に1曲）<textarea id="c_image_songs" style="min-height:52px"></textarea></label>
         <label class="field">アイコンのパス<input id="c_icon_path" placeholder="icons/xxxx.jpg"></label>
-        <p class="sub">新しいアイコン画像は <code>icons/</code> に「キャラID＋拡張子」の名前で別途コミットし、そのパスをここに入れてください。</p>
+        <label class="field">アイコン画像ファイル（参加者から別に受け取った時）<input type="file" id="c_icon_file" accept="image/webp,image/jpeg,image/png"></label>
+        <img id="c_icon_preview" alt="" style="width:72px;height:72px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:none">
+        <p class="sub">アイコンを選ぶと「キャラID＋拡張子」の名前で保存待ちになり、「GitHubに直接保存」のときに <code>icons/</code> へ一緒に保存されます。</p>
         <h2>追記ブロック</h2>
         <div id="c_extraList"></div>
         <div class="row"><button class="btn" id="c_addExtra">ブロックを追加</button></div>
@@ -88,6 +97,13 @@
   </section>
 
   <section id="pane-profs" hidden>
+    <div class="card">
+      <h2 style="margin-top:0">申請JSONの取り込み（作者）</h2>
+      <p class="sub">参加者から受け取った作者プロフィール申請JSONを貼り付けて「取り込む」を押すと、新規プロフィールとして追加されます。</p>
+      <label class="field">申請JSON<textarea id="importProfJson" style="min-height:90px" placeholder="ここに申請JSONを貼り付け"></textarea></label>
+      <div class="row"><button class="btn" id="importProfBtn">取り込む</button></div>
+      <p class="status" id="importProfStatus"></p>
+    </div>
     <div class="card">
       <div class="row" style="margin-top:0"><button class="btn" id="newProf">新規プロフィール</button></div>
       <div class="list" id="profList" style="margin-top:12px"></div>
@@ -132,6 +148,11 @@
       <p class="sub">読み込み時点の公開データと、現在の公開データを照合します。別の画面や別の人によって更新されていた場合は、書き出しを止めて開き直してください（旧サイトの409相当）。</p>
       <div class="row"><button class="btn" id="checkBtn">公開データと照合する</button></div>
       <p class="status" id="checkStatus"></p>
+      <h2>GitHubに直接保存</h2>
+      <p class="sub">このリポジトリに書き込めるGitHubトークンを入れると、書き出しを経由せず、そのままサイトのデータへ保存できます。トークンはこのブラウザのセッション内だけに保持されます。保存すると数分でサイトに反映されます。</p>
+      <label class="field">GitHubトークン<input type="password" id="ghToken" autocomplete="off" placeholder="github_pat_..."></label>
+      <div class="row"><button class="btn primary" id="ghSaveBtn">検証してGitHubに保存する</button></div>
+      <p class="status" id="ghStatus"></p>
       <h2>書き出し</h2>
       <p class="sub">全レコードの入力規則チェックを通してから、3つのJSONをダウンロードします。ダウンロードしたファイルをGitHubリポジトリの <code>data/</code> へ上書きコミットすると公開に反映されます。</p>
       <div class="row">
@@ -293,6 +314,11 @@ function openChar(id){
   $('c_image_colors').value = (curChar.image_colors || []).join('\n');
   $('c_image_songs').value = (curChar.image_songs || []).join('\n');
   $('c_icon_path').value = curChar.icon_path || '';
+  const pv = $('c_icon_preview');
+  const pend = pendingIcons.get(curChar.id);
+  if(pend){ pv.src = 'data:image/' + (pend.path.endsWith('.jpg') ? 'jpeg' : pend.path.split('.').pop()) + ';base64,' + pend.b64; pv.style.display = 'block'; }
+  else if(curChar.icon_path){ pv.src = iconSrc(curChar); pv.style.display = 'block'; }
+  else { pv.removeAttribute('src'); pv.style.display = 'none'; }
   $('c_extraList').innerHTML = '';
   (curChar.extra_blocks || []).forEach(b => extraRow($('c_extraList'), b));
   $('charStatus').textContent = '';
@@ -327,6 +353,7 @@ $('saveChar').onclick = () => {
 $('deleteChar').onclick = () => {
   if(!curChar) return;
   if(!confirm('「' + curChar.character_name + '」を削除しますか？')) return;
+  pendingIcons.delete(curChar.id);
   CHARS = CHARS.filter(c => c.id !== curChar.id);
   LINKS = LINKS.filter(l => l.character_id !== curChar.id);
   curChar = null; $('charForm').hidden = true;
@@ -433,25 +460,156 @@ function download(name, text){
   a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
+function buildData(){
+  const ids = new Set();
+  const chars = CHARS.map(c => {
+    const v = validateCharacter(c);
+    if(!c.id || ids.has(c.id)) throw Error('登録IDが重複しているか、形式が異なります。');
+    ids.add(c.id);
+    if(!Number.isFinite(Date.parse(c.created_at))) throw Error('登録日時の形式が異なります：' + c.character_name);
+    return { ...v, id: c.id, created_at: new Date(c.created_at).toISOString(), icon_path: c.icon_path || '' };
+  });
+  const profs = PROFS.map(p => ({ ...normalizeProfile(p), id: p.id }));
+  const pids = new Set(profs.map(p => p.id));
+  for(const l of LINKS){ if(l.profile_id && !pids.has(l.profile_id)) throw Error('連携先のプロフィールが存在しません：' + (l.character_name || l.character_id)); }
+  return { charsText: JSON.stringify(chars, null, 2), profsText: JSON.stringify(profs, null, 2), linksText: JSON.stringify(LINKS, null, 2) };
+}
 $('exportBtn').onclick = () => {
   try {
-    const ids = new Set();
-    const chars = CHARS.map(c => {
-      const v = validateCharacter(c);
-      if(!c.id || ids.has(c.id)) throw Error('登録IDが重複しているか、形式が異なります。');
-      ids.add(c.id);
-      if(!Number.isFinite(Date.parse(c.created_at))) throw Error('登録日時の形式が異なります：' + c.character_name);
-      return { ...v, id: c.id, created_at: new Date(c.created_at).toISOString(), icon_path: c.icon_path || '' };
-    });
-    const profs = PROFS.map(p => ({ ...normalizeProfile(p), id: p.id }));
-    const pids = new Set(profs.map(p => p.id));
-    for(const l of LINKS){ if(l.profile_id && !pids.has(l.profile_id)) throw Error('連携先のプロフィールが存在しません：' + (l.character_name || l.character_id)); }
-    download('characters.json', JSON.stringify(chars, null, 2));
-    download('profiles.json', JSON.stringify(profs, null, 2));
-    download('author-links.json', JSON.stringify(LINKS, null, 2));
-    $('exportStatus').textContent = '検証を通しました。3ファイルをダウンロードしました。GitHubの data/ へ上書きコミットしてください。';
+    const d = buildData();
+    download('characters.json', d.charsText);
+    download('profiles.json', d.profsText);
+    download('author-links.json', d.linksText);
+    $('exportStatus').textContent = '検証を通しました。3ファイルをダウンロードしました。GitHubの data/ へ上書きコミットするか、「GitHubに直接保存」を使ってください。';
     $('exportStatus').className = 'status ok';
   } catch(e){ $('exportStatus').textContent = e.message; $('exportStatus').className = 'status err'; }
+};
+/* ===== 申請JSONの取り込み・アイコン・GitHub直接保存 ===== */
+const REPO = 'oshimai-darake/fuwari-tsumugi';
+const pendingIcons = new Map();
+function parsePasted(text){
+  const raw = String(text || '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
+  return JSON.parse(raw);
+}
+function iconFromDataUrl(d){
+  const m = /^data:image\/(webp|jpeg|png);base64,([A-Za-z0-9+/]+={0,2})$/.exec(typeof d === 'string' ? d : '');
+  if(!m) return null;
+  return { ext: m[1] === 'jpeg' ? 'jpg' : m[1], b64: m[2] };
+}
+$('importCharBtn').onclick = () => {
+  const st = $('importCharStatus');
+  try {
+    const parsed = parsePasted($('importCharJson').value);
+    const v = validateCharacter(parsed);
+    const dup = CHARS.find(c => c.character_name === v.character_name && c.owner_name === v.owner_name);
+    if(dup && !confirm('同じキャラ名・作者名のキャラが既に登録されています。新規として追加しますか？')) return;
+    let ic = null;
+    if(typeof parsed.icon === 'string' && parsed.icon){
+      ic = iconFromDataUrl(parsed.icon);
+      if(!ic) throw Error('アイコンの形式が対応していません（webp / jpeg / png のみ）。');
+    }
+    const id = crypto.randomUUID();
+    const iconPath = ic ? 'icons/' + id + '.' + ic.ext : '';
+    if(ic) pendingIcons.set(id, { path: iconPath, b64: ic.b64 });
+    CHARS.push({ ...v, id, created_at: new Date().toISOString(), icon_path: iconPath });
+    if(!LINKS.some(l => l.character_id === id)) LINKS.push({ character_id: id, character_name: v.character_name, owner_name: v.owner_name, status: 'unlinked', profile_id: null, candidate_profile_ids: [] });
+    $('importCharJson').value = '';
+    openChar(id);
+    st.textContent = '取り込みました：' + v.character_name + (ic ? '（アイコン付き。保存は「GitHubに直接保存」から）' : '（アイコンなし）');
+    st.className = 'status ok';
+    renderCharList();
+  } catch(e){ st.textContent = e instanceof SyntaxError ? '申請JSONを貼り付けてください。' : e.message; st.className = 'status err'; }
+};
+$('importProfBtn').onclick = () => {
+  const st = $('importProfStatus');
+  try {
+    const parsed = parsePasted($('importProfJson').value);
+    const v = normalizeProfile(parsed);
+    const id = crypto.randomUUID();
+    PROFS.push({ ...v, id });
+    $('importProfJson').value = '';
+    openProf(id);
+    st.textContent = '取り込みました：' + v.name;
+    st.className = 'status ok';
+    renderProfList();
+  } catch(e){ st.textContent = e instanceof SyntaxError ? '申請JSONを貼り付けてください。' : e.message; st.className = 'status err'; }
+};
+$('c_icon_file').addEventListener('change', () => {
+  const f = $('c_icon_file').files[0];
+  if(!f || !curChar) return;
+  if(f.size > 700 * 1024){ $('charStatus').textContent = 'アイコンが大きすぎます（700KBまで）。'; $('charStatus').className = 'status err'; return; }
+  const reader = new FileReader();
+  reader.onload = () => {
+    const ic = iconFromDataUrl(reader.result);
+    if(!ic){ $('charStatus').textContent = 'アイコンの形式が対応していません（webp / jpeg / png のみ）。'; $('charStatus').className = 'status err'; return; }
+    const path = 'icons/' + curChar.id + '.' + ic.ext;
+    pendingIcons.set(curChar.id, { path, b64: ic.b64 });
+    curChar.icon_path = path;
+    $('c_icon_path').value = path;
+    const pv = $('c_icon_preview'); pv.src = reader.result; pv.style.display = 'block';
+    $('charStatus').textContent = 'アイコンをセットしました。「GitHubに直接保存」で一緒に保存されます。';
+    $('charStatus').className = 'status ok';
+    renderCharList();
+  };
+  reader.readAsDataURL(f);
+});
+const savedToken = sessionStorage.getItem('ft-gh-token');
+if(savedToken) $('ghToken').value = savedToken;
+$('ghToken').addEventListener('input', () => sessionStorage.setItem('ft-gh-token', $('ghToken').value.trim()));
+function b64Text(text){
+  const bytes = new TextEncoder().encode(text);
+  let bin = '';
+  const CHUNK = 0x8000;
+  for(let i = 0; i < bytes.length; i += CHUNK) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CHUNK));
+  return btoa(bin);
+}
+async function ghApi(path, opts = {}){
+  const token = $('ghToken').value.trim();
+  return fetch('https://api.github.com/repos/' + REPO + '/contents/' + path, {
+    ...opts,
+    headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opts.headers || {}) },
+  });
+}
+async function ghGetSha(path){
+  const r = await ghApi(path + '?ref=main');
+  if(r.status === 404) return null;
+  if(!r.ok) throw Error('GitHubから ' + path + ' の情報を取得できませんでした（' + r.status + '）。トークンの権限を確認してください。');
+  return (await r.json()).sha;
+}
+async function ghPut(path, contentB64, message){
+  const sha = await ghGetSha(path);
+  const body = { message, content: contentB64, branch: 'main' };
+  if(sha) body.sha = sha;
+  const r = await ghApi(path, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if(!r.ok) throw Error('GitHubへの保存に失敗しました（' + path + ' / ' + r.status + '）。トークンの権限を確認してください。');
+}
+$('ghSaveBtn').onclick = async () => {
+  const st = $('ghStatus');
+  try {
+    if(!$('ghToken').value.trim()) throw Error('GitHubトークンを入力してください。');
+    st.textContent = '検証しています…'; st.className = 'status';
+    const data = buildData();
+    st.textContent = '公開データと照合しています…';
+    const [ct, pt, lt] = await Promise.all([fetchText(FILES.chars), fetchText(FILES.profs), fetchText(FILES.links)]);
+    const now = { chars: await sha256(ct), profs: await sha256(pt), links: await sha256(lt) };
+    const diff = Object.keys(now).filter(k => now[k] !== loadedHash[k]);
+    if(diff.length) throw Error('公開データが読み込み後に更新されています（' + diff.join(', ') + '）。ページを開き直してから保存し直してください。');
+    const done = [];
+    for(const [path, text] of [['data/characters.json', data.charsText], ['data/profiles.json', data.profsText], ['data/author-links.json', data.linksText]]){
+      st.textContent = path + ' を保存しています…';
+      await ghPut(path, b64Text(text), '管理スタジオから保存');
+      done.push(path);
+    }
+    for(const icon of pendingIcons.values()){
+      st.textContent = icon.path + ' を保存しています…';
+      await ghPut(icon.path, icon.b64, '管理スタジオからアイコンを保存');
+      done.push(icon.path);
+    }
+    pendingIcons.clear();
+    loadedHash.chars = await sha256(data.charsText); loadedHash.profs = await sha256(data.profsText); loadedHash.links = await sha256(data.linksText);
+    st.textContent = '保存しました：' + done.join('、') + '。数分でサイトに反映されます。';
+    st.className = 'status ok';
+  } catch(e){ st.textContent = e.message; st.className = 'status err'; }
 };
 loadAll();
 </script>
