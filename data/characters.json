@@ -2135,5 +2135,20 @@
     "id": "4b3888b8-1488-4e49-839c-ee536128eac5",
     "created_at": "2026-12-07T10:59:13.095Z",
     "icon_path": "icons/4b3888b8-1488-4e49-839c-ee536128eac5.jpg"
+  },
+  {
+    "character_name": "カーヌオ",
+    "owner_name": "サクラサク",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, male, handsome, beautiful face, well-proportioned face, symmetrical face, refined facial features, clean sharp jawline, straight nose bridge, elegant almond-shaped eyes, calm expression, brown hair, black eyes, wavy hair, center-parted bangs, parted bangs swept to both sides, forehead visible, exposed forehead, shoulder-length hair, black gloves, masterpiece, best quality, ultra-detailed, anime-style illustration, stylish oriental-inspired outfit, dynamic pose, vivid colors, vibrant lighting, cool and fashionable aesthetic, sharp lineart, contrasting colors, flat color, perfect hands,\nChinese-style medicine seller, traditional Chinese clothes, hanfu-inspired long robe, cross-collar robe, mandarin collar, frog buttons, wide sleeves, plain solid color robe, single sash, minimal accessories, wooden medicine chest on back, one small medicine bottle at waist,\nclean linework, pure 2d anime-style, sharp fine lineart, opaque cel-shading, hard-edged shadow boundaries, solid local color blocks, ample sclera, bold upper eyelids, delicate long lashes, no dark iris outlines, layered fine multicolored radial hatching, darker upper irises, diagonally hatched pupils, tiny non-glowing complementary-color dot at each pupil center, ⁠p2d_style_819, (trigger word), (high-resolution texture:1.3), (matte skin texture:1.4), (detailed fabric texture:1.2), (film grain texture:1.3), (heavy shadows:1.3), (cinematic lighting:1.4), (black clothes:1.3), (aegyo sal:1.3), (fragile:1.2), sketched hair texture:1.3, aquarelume",
+    "prompt_without_outfit": "1boy, male, handsome, beautiful face, well-proportioned face, symmetrical face, refined facial features, clean sharp jawline, straight nose bridge, elegant almond-shaped eyes, calm expression, brown hair, black eyes, wavy hair, center-parted bangs, parted bangs swept to both sides, forehead visible, exposed forehead, shoulder-length hair, masterpiece, best quality, ultra-detailed, anime-style illustration, dynamic pose, vivid colors, vibrant lighting, cool and fashionable aesthetic, sharp lineart, contrasting colors, flat color, perfect hands,\nclean linework, pure 2d anime-style, sharp fine lineart, opaque cel-shading, hard-edged shadow boundaries, solid local color blocks, ample sclera, bold upper eyelids, delicate long lashes, no dark iris outlines, layered fine multicolored radial hatching, darker upper irises, diagonally hatched pupils, tiny non-glowing complementary-color dot at each pupil center, ⁠p2d_style_819, (trigger word), (high-resolution texture:1.3), (matte skin texture:1.4), (film grain texture:1.3), (heavy shadows:1.3), (cinematic lighting:1.4), (aegyo sal:1.3), (fragile:1.2), sketched hair texture:1.3, aquarelume",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前:カーヌオ\n年齢:27歳\n身長:180cm\n嫌いな人:触ってくる人\n\n見た目:茶髪の黒目。前髪センター分けのウェーブヘア。中華風薬売りの格好してる。黒の手袋してる。\n\n性格:優しい薬売りさん。体調悪そうな人がいたら体質に合う薬を調合してくれる。行商に行く事が多いので、中華街には中々いない。顔が広く、根回しが聞く。腹黒いとよく言われるが、本人の自覚は無い。\n\n備考:インホァの義兄であり、兄弟子である。インホァが戦闘狂なのにやけに冷静になった要因である。\nインホァに中々会えないので、会った時はとことん甘やかす。\n\n過去:中国の奥地にある人体強化施設の初めて生き残った被検体第2号。被検体の中でも神経伝達物質の処理能力がトップ。五感から獲られる情報が通常の倍以上。その代わり、人の肌に触れるのを極端に嫌う。常に革手袋をしている。\n18歳の時に他の仲間ふたりと共闘し、施設を土砂崩れで埋めた共犯者。\n共に生き残ったインホァと仲間と共に裏社会で生きていく。",
+    "image_colors": [
+      "#A6754B"
+    ],
+    "id": "56d5e56e-be22-410c-a845-33bdff388457",
+    "created_at": "2026-12-07T11:00:26.076Z",
+    "icon_path": "icons/56d5e56e-be22-410c-a845-33bdff388457.jpg"
   }
 ]
