@@ -168,6 +168,7 @@ function viewChars(){
       <select id="gender"><option value="">性別：すべて</option>${genders.map(g => `<option value="${g}" ${charQuery.gender === g ? 'selected' : ''}>${g}</option>`).join('')}</select>
       <select id="sort">
         <option value="created" ${charQuery.sort === 'created' ? 'selected' : ''}>登録順</option>
+        <option value="new" ${charQuery.sort === 'new' ? 'selected' : ''}>新しい順</option>
         <option value="name" ${charQuery.sort === 'name' ? 'selected' : ''}>キャラ名順</option>
         <option value="owner" ${charQuery.sort === 'owner' ? 'selected' : ''}>作者名順</option>
       </select>
@@ -197,7 +198,8 @@ function renderCharGrid(){
     }
     return true;
   });
-  if(charQuery.sort === 'name') list.sort((a, b) => a.character_name.localeCompare(b.character_name, 'ja'));
+  if(charQuery.sort === 'new') list.sort((a, b) => (b.created_at || '').localeCompare(a.created_at || ''));
+  else if(charQuery.sort === 'name') list.sort((a, b) => a.character_name.localeCompare(b.character_name, 'ja'));
   else if(charQuery.sort === 'owner') list.sort((a, b) => a.owner_name.localeCompare(b.owner_name, 'ja') || a.character_name.localeCompare(b.character_name, 'ja'));
   else list.sort((a, b) => (a.created_at || '').localeCompare(b.created_at || ''));
   $('#charGrid').innerHTML = `<p class="sub">${list.length} 件</p>` +
