@@ -1028,5 +1028,13 @@
     "status": "confirmed",
     "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4b3888b8-1488-4e49-839c-ee536128eac5",
+    "character_name": "ロンヤオ",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
   }
 ]
