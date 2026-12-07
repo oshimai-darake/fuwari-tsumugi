@@ -156,7 +156,6 @@ let charQuery = { q: '', gender: '', sort: 'created', favOnly: false, color: '' 
 function viewChars(){
   setNav('chars');
   const genders = ['男性', '女性', 'その他', '無性', '不明', '非公開'];
-  const allColors = [...new Set(CHARS.flatMap(c => c.image_colors || []))];
   $('#app').innerHTML = `
     <h1>キャラから探す</h1>
     <p class="sub">ふわりキャラ図鑑 ― 全 ${CHARS.length} 件</p>
@@ -171,7 +170,6 @@ function viewChars(){
       <label class="sub"><input type="checkbox" id="favOnly" ${charQuery.favOnly ? 'checked' : ''}> ★のみ</label>
       <button class="btn" onclick="randomChar()">ランダム</button>
     </div>
-    ${allColors.length ? `<div class="sub">イメージカラーで探す</div><div class="swatches">${allColors.map(col => `<span class="sw ${charQuery.color === col ? 'on' : ''}" title="${esc(col)}" style="background:${esc(col)}" onclick="pickColor('${esc(col)}')"></span>`).join('')}</div>` : ''}
     <div id="charGrid"></div>`;
   const update = () => {
     charQuery.q = $('#q').value; charQuery.gender = $('#gender').value; charQuery.sort = $('#sort').value; charQuery.favOnly = $('#favOnly').checked;
@@ -182,10 +180,6 @@ function viewChars(){
   $('#sort').addEventListener('change', update);
   $('#favOnly').addEventListener('change', update);
   renderCharGrid();
-}
-function pickColor(col){
-  charQuery.color = charQuery.color === col ? '' : col;
-  viewChars();
 }
 function renderCharGrid(){
   let list = CHARS.filter(c => {
