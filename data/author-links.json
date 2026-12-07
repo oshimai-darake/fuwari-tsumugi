@@ -1036,5 +1036,13 @@
     "status": "confirmed",
     "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "56d5e56e-be22-410c-a845-33bdff388457",
+    "character_name": "カーヌオ",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
   }
 ]
