@@ -234,6 +234,11 @@ async function fetchText(path){
 }
 const lines = el => el.value.split(/\r\n?|\n/).map(s => s.trim()).filter(Boolean);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function iconSrc(c){
+  const p = c && typeof c.icon_path === 'string' ? c.icon_path : '';
+  if(!p) return '';
+  return p.includes('../') ? p.replace(/^(\.\.\/)+/, '') : p;
+}
 function showTab(which){
   for(const t of ['chars', 'profs', 'links', 'export']){
     $('pane-' + t).hidden = t !== which;
@@ -257,7 +262,7 @@ let curChar = null;
 function renderCharList(){
   const q = $('charSearch').value.toLowerCase();
   $('charList').innerHTML = CHARS.filter(c => !q || (c.character_name + c.owner_name).toLowerCase().includes(q)).map(c =>
-    `<button data-cid="${c.id}" class="${curChar && curChar.id === c.id ? 'on' : ''}"><img src="${esc('../' in c.icon_path ? c.icon_path : c.icon_path)}" alt=""><span>${esc(c.character_name)}</span><span style="color:var(--muted)">${esc(c.owner_name)}</span></button>`).join('');
+    `<button data-cid="${c.id}" class="${curChar && curChar.id === c.id ? 'on' : ''}"><img src="${esc(iconSrc(c))}" alt=""><span>${esc(c.character_name)}</span><span style="color:var(--muted)">${esc(c.owner_name)}</span></button>`).join('');
   [...$('charList').querySelectorAll('button')].forEach(b => b.onclick = () => openChar(b.dataset.cid));
 }
 $('charSearch').addEventListener('input', renderCharList);
