@@ -55,6 +55,10 @@
   .colors{ display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
   .cdot{ width:20px; height:20px; border-radius:50%; border:1px solid var(--line); display:inline-block; vertical-align:-4px; margin-right:4px; }
   .kv{ margin:8px 0; font-size:14px; }
+  .tocNames{ list-style:none; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 18px; }
+  .tocNames li{ padding:7px 2px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .tocNames li:last-child{ border-bottom:none; }
+  .tocNames li:hover{ color:var(--accent); }
   .kv .k{ color:var(--muted); font-size:12px; display:block; }
   .pre{ white-space:pre-wrap; word-break:break-word; }
   .toast{ position:fixed; left:50%; bottom:26px; transform:translateX(-50%); background:#33313e; color:#fff; padding:9px 20px; border-radius:999px; font-size:13px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:99; }
@@ -245,7 +249,8 @@ function viewAuthors(){
       <div class="chips" style="margin-top:6px">${(p.activities || []).slice(0, 4).map(a => `<span class="chip">${esc(a)}</span>`).join('')}</div>
     </div>`;
   }).join('');
-  $('#app').innerHTML = `<h1>作者から探す</h1><p class="sub">つむぎ作者図鑑 ― 全 ${PROFS.length} 件</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">${rows}</div>`;
+  const toc = [...PROFS].sort((a, b) => a.name.localeCompare(b.name, 'ja')).map(p => `<li onclick="go('#/author/${p.id}')">${esc(p.name)}</li>`).join('');
+  $('#app').innerHTML = `<h1>作者から探す</h1><p class="sub">つむぎ作者図鑑 ― 全 ${PROFS.length} 件</p><h2>目次（作者名）</h2><ul class="tocNames">${toc}</ul><h2>作者一覧</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">${rows}</div>`;
 }
 function linkList(title, urls){
   if(!urls || !urls.length) return '';
