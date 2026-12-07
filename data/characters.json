@@ -2168,5 +2168,22 @@
     "id": "04d845c2-3ccc-4084-849b-5c552cc0241d",
     "created_at": "2026-12-07T11:06:58.098Z",
     "icon_path": "icons/04d845c2-3ccc-4084-849b-5c552cc0241d.jpg"
+  },
+  {
+    "character_name": "雷霆白那",
+    "owner_name": "梓咲",
+    "gender": "女性",
+    "prompt_with_outfit": "cyan color palette, messy doodle aesthetic, graph paper background, masterpiece, best quality, modern anime art style, clean outlines, crisp color blocking, subtle eye highlights, fine eyeliner, soft under-eye shading, delicate eye contours, kawaii1girl, long deep brown hair, red eyes, beautiful woman,\n\ngold standard hoop earrings, red cropped tank top, no gloves, necklace with a single round red ruby gemstone, black jacket worn off shoulders, black trousers",
+    "prompt_without_outfit": "cyan color palette, messy doodle aesthetic, graph paper background, masterpiece, best quality, modern anime art style, clean outlines, crisp color blocking, subtle eye highlights, fine eyeliner, soft under-eye shading, delicate eye contours, kawaii, 1girl, long deep brown hair, red eyes, beautiful woman, gold standard hoop earrings, delicate necklace with a single round red ruby gemstone",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：雷霆　白那（らいてい　しろな）\n旧姓：白霧（しろきり）\n性別：女\n性格：基本的に優しい　諦めが悪い　ノリがいい\n年齢：23\n身長：175\n立場：黒瀬の妻　元教師　現在不明\n\n容姿：茶髪の長髪　赤色瞳　赤色のルビーのネックレス　黒のレザージャケット　赤色クロップ丈のタンクトップ　黒のハイウエストパンツ　美人\n一人称：私\n二人称：あんた　ちゃん付けか君付け\n三人称：あんた達\n口調：普通　たまに毒舌\n好き：黒瀬　毒　友達　姉　サラダ\n嫌い：親　兄　友達を傷つける人\n能力：神力　破壊\n\n備考：元神社の巫女見習いで近所でも美人と言われ惚れる人もいたとかとても仲間思い出自分より仲間のことを考える大体出会う男性は愛が重いので即別れる事があったとか無かったとかでも黒瀬が一番好き。たまには黒瀬の照れる所を観たいとか。\n\n過去：中3に能力暴走による殺人お呼び建造物破壊、放火。",
+    "image_colors": [
+      "#BF2226",
+      "#E0B612",
+      "#4D291F"
+    ],
+    "id": "95e552e3-029c-453b-a197-1e050a0d34d2",
+    "created_at": "2026-12-07T13:39:15.387Z",
+    "icon_path": "icons/95e552e3-029c-453b-a197-1e050a0d34d2.jpg"
   }
 ]
