@@ -2359,5 +2359,22 @@
     "id": "6564656b-bbad-4dab-8668-f69e58310c9e",
     "created_at": "2026-12-08T19:40:00+09:00",
     "icon_path": "icons/6564656b-bbad-4dab-8668-f69e58310c9e.jpg"
+  },
+  {
+    "character_name": "ノイ（Noi）",
+    "owner_name": "わん公",
+    "gender": "男性",
+    "prompt_with_outfit": "FACE: Fair skin, pale blue-gray eyes, cool sleepy half-lidded gaze, delicate and androgynous facial features. Natural human lips. When his mouth is open, the inside of his mouth and tongue are vivid electric blue. Blue color strictly limited to the inside of his mouth and tongue.\nHAIR: Pearlescent silver-white and platinum hair with irregular organic black patches. Fluffy, voluminous medium-short layered hairstyle, soft wavy strands, rounded silhouette, outward-flipped feathered ends, uneven choppy layers, asymmetrical curtain bangs, wispy bangs partially covering his eyes.\n\nHEAD EARS: Exactly two rounded fluffy ears on top of his head. His RIGHT ear (his own right side) is completely BLACK. His LEFT ear (his own left side) is completely WHITE. Both ears have identical rounded shapes, sizes, and fluffy textures. IMPORTANT: Right = BLACK. Left = WHITE. Never reverse these colors.\nTAIL: Exactly one moderately slender, long, extremely fluffy tail attached naturally to his lower back. Pearlescent silver-white base with the same irregular organic black patches as his hair. Airy, puffed-up fur, soft feathery strands, loose wispy tufts spreading outward, slightly wavy and irregular silhouette. Slender overall shape, not thick or ball-shaped.\n\nOUTFIT — FIXED CHARACTER DESIGN: He always wears the same distinctive monochrome streetwear outfit. An oversized white streetwear jacket decorated with irregular organic black spots, a plain black inner shirt, loose black wide-leg cargo pants, black belts, layered black straps, silver chains, and metallic hardware details. The jacket has a relaxed oversized silhouette. The cargo pants are loose and roomy, never tight-fitting. Preserve the exact outfit design, colors, and accessories.",
+    "prompt_without_outfit": "FACE: Fair skin, pale blue-gray eyes, cool sleepy half-lidded gaze, delicate and androgynous facial features. Natural human lips. When his mouth is open, the inside of his mouth and tongue are vivid electric blue. Blue color strictly limited to the inside of his mouth and tongue.\nHAIR: Pearlescent silver-white and platinum hair with irregular organic black patches. Fluffy, voluminous medium-short layered hairstyle, soft wavy strands, rounded silhouette, outward-flipped feathered ends, uneven choppy layers, asymmetrical curtain bangs, wispy bangs partially covering his eyes.\n\nHEAD EARS: Exactly two rounded fluffy ears on top of his head. His RIGHT ear (his own right side) is completely BLACK. His LEFT ear (his own left side) is completely WHITE. Both ears have identical rounded shapes, sizes, and fluffy textures. IMPORTANT: Right = BLACK. Left = WHITE. Never reverse these colors.\nTAIL: Exactly one moderately slender, long, extremely fluffy tail attached naturally to his lower back. Pearlescent silver-white base with the same irregular organic black patches as his hair. Airy, puffed-up fur, soft feathery strands, loose wispy tufts spreading outward, slightly wavy and irregular silhouette. Slender overall shape, not thick or ball-shaped.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前： ノイ（Noi）\n性別： 男性\n身長： 188cm\n種族： キメラ（詳細不明）\nモチーフ： ミルキーフロッグ、雪豹\n\n外見\nシルバーホワイトのくせ毛に、淡い青灰色の瞳。左右で白と黒の動物耳を持ち、身体にはミルキーフロッグ由来の黒い斑点模様がある。雪豹を思わせる大きくふわふわした尻尾が特徴。細身でしなやかな長身。\n\n性格\nダウナーで気怠げ、かなりの面倒くさがり。文句を言いながらも、頼まれればなんだかんだ付き合ってくれる。双子の弟がいることもあり、面倒見がよく、身内には甘い。\n\n生態・身体的特徴\n・夜行性。夜になると活発になる。朝が極端に苦手で、なかなか起きられない。\n・唾液・口腔内・血液に毒性を持つ。\n・血液は青色。\n・雪豹由来と思われる優れた跳躍力とバランス感覚を持つ。",
+    "image_colors": [
+      "#A7A9AC",
+      "#00BFFF",
+      "#000000"
+    ],
+    "id": "b414fc8f-1970-4f22-862c-2faa73da7467",
+    "created_at": "2026-12-08T19:46:00+09:00",
+    "icon_path": "icons/b414fc8f-1970-4f22-862c-2faa73da7467.jpg"
   }
 ]

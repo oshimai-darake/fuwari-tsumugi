@@ -1140,5 +1140,13 @@
     "status": "confirmed",
     "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b414fc8f-1970-4f22-862c-2faa73da7467",
+    "character_name": "ノイ（Noi）",
+    "owner_name": "わん公",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
