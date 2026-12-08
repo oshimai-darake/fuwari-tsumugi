@@ -188,7 +188,7 @@
   {
     "character_name": "家島 風飛",
     "owner_name": "さにむさん",
-    "gender": "女性",
+    "gender": "男性",
     "prompt_with_outfit": "masterpiece, best quality, amazing quality, anime illustration, highly detailed, sketch-like anime art style, muted colors, soft textured shading,\n\n1boy, solo, young adult male, beautiful boy, upper body, portrait,\n\npale skin, slender neck, delicate facial features,\n\nshort messy fluffy hair, short layered haircut, short tousled hair, fluffy voluminous hair, choppy layers, uneven short bangs, wispy bangs, forehead partially covered by bangs, hair reaching around the ears, short nape, slightly spiky hair ends, natural messy hairstyle, muted sage green hair, grayish sage green hair, desaturated green hair, uniform hair color, hair color #707D70,\n\nheterochromia, left eye gray, pale gray eye, right eye muted lavender purple, soft purple eye, half-lidded eyes, droopy eyes, prominent lower eyelashes, long lower eyelashes, thick lower lashes, individually defined lower lashes, delicate dark eyelashes beneath the eyes, thin eyebrows,\n\nslightly crooked smile, subtle mischievous smile, calm expression, slightly unsettling expression, small sweat drop on cheek,\n\nblack stud earrings, small black earrings,\n\nwhite suit jacket, tailored white blazer, formal white suit, black dress shirt, black collared shirt, black pointed collar, gray necktie, loosely tied necktie, elegant formal outfit, fitted suit jacket,\n\nholding a cigarette between fingers, hand raised near face, relaxed hand gesture, cigarette smoke, wisps of white smoke curling in the air,\n\nfront view, slightly tilted head, looking at viewer, shoulders visible, black background, minimal background, dramatic contrast, monochrome atmosphere",
     "prompt_without_outfit": "masterpiece, best quality, amazing quality, anime illustration, highly detailed, sketch-like anime art style, muted colors, soft textured shading,\n\n1boy, solo, young adult male, beautiful boy, upper body, portrait,\n\npale skin, slender neck, delicate facial features,\n\nshort messy fluffy hair, short layered haircut, short tousled hair, fluffy voluminous hair, choppy layers, uneven short bangs, wispy bangs, forehead partially covered by bangs, hair reaching around the ears, short nape, slightly spiky hair ends, natural messy hairstyle, muted sage green hair, grayish sage green hair, desaturated green hair, uniform hair color, hair color #707D70,\n\nheterochromia, left eye gray, pale gray eye, right eye muted lavender purple, soft purple eye, half-lidded eyes, droopy eyes, prominent lower eyelashes, long lower eyelashes, thick lower lashes, individually defined lower lashes, delicate dark eyelashes beneath the eyes, thin eyebrows,\n\nslightly crooked smile, subtle mischievous smile, calm expression, slightly unsettling expression",
     "pixai_hidden_prompt": "allowed",
@@ -202,7 +202,8 @@
     ],
     "id": "09c7b178-ccbb-438e-9b34-45147c47598d",
     "created_at": "2026-12-05T11:15:19.070Z",
-    "icon_path": "icons/09c7b178-ccbb-438e-9b34-45147c47598d.jpg"
+    "icon_path": "icons/09c7b178-ccbb-438e-9b34-45147c47598d.jpg",
+    "extra_blocks": []
   },
   {
     "character_name": "エルフィーナ",
