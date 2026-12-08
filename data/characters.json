@@ -2310,5 +2310,20 @@
     "id": "5b497360-b8ea-4f9a-8eb8-30c5592196e5",
     "created_at": "2026-12-08T17:44:00+09:00",
     "icon_path": "icons/5b497360-b8ea-4f9a-8eb8-30c5592196e5.jpg"
+  },
+  {
+    "character_name": "グルリ",
+    "owner_name": "ムー",
+    "gender": "男性",
+    "prompt_with_outfit": "1 boy, solo, petite, slender, deep navy-blue hair, short layered bob cut, straight hair， long tapered side locks framing both cheeks, short nape-length hair, the two outermost sections of his front bangs must extend clearly BELOW his chin, reaching noticeably past his jawline， dark gray eyes, right eye with a distinct gray concentric spiral iris, clearly visible spiral pattern, half-lidded eyes, faint blush, open-mouth smile,\n\noversized white lab coat, extremely long loose sleeves, dark navy collared shirt, red necktie, gray trousers, rainbow-colored digital glitch distortion from the knees down, iridescent pixelated lower legs, horizontal RGB glitch bands",
+    "prompt_without_outfit": "1 boy, solo, petite, slender, deep navy-blue hair, short layered bob cut, straight hair， long tapered side locks framing both cheeks, short nape-length hair, the two outermost sections of his front bangs must extend clearly BELOW his chin, reaching noticeably past his jawline， dark gray eyes, right eye with a distinct gray concentric spiral iris, clearly visible spiral pattern, half-lidded eyes, faint blush, open-mouth smile,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "まず：ASDFってなんやねん\nうちのゲーム世界のシリーズです。この子の他に、5人のキャラクターがいます。\n\n《キャラ設定》\n年齢：12歳\n身長：155cm程度\n好：甘い物\n嫌：特になし\nシリーズ：ASDF\n\n物語の案内役を務める少年キャラクター。\nゲームが行き詰まった時にヒントを出してくれる。\n12歳とは思えないほどの冷静さと語彙を持ち、誰に対しても丁寧に接する。子供扱いするとぷんすか怒る。",
+    "image_colors": [
+      "#000080"
+    ],
+    "id": "0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851",
+    "created_at": "2026-12-08T18:40:00+09:00",
+    "icon_path": "icons/0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851.jpg"
   }
 ]
