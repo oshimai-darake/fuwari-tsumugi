@@ -2408,5 +2408,24 @@
     "id": "7c4ea9e2-b7d8-4137-b919-25f97e7d87c4",
     "created_at": "2026-12-08T20:44:00+09:00",
     "icon_path": "icons/7c4ea9e2-b7d8-4137-b919-25f97e7d87c4.jpg"
+  },
+  {
+    "schema_version": "1.0",
+    "character_name": "コスミレティア･ソフィルシート",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "gender": "女性",
+    "prompt_with_outfit": "Pale porcelain skin, white wolf-cut hairstyle, rounded crown, soft and moderate hair volume, soft layered hair, long uneven bangs partially covering the eyes, face-framing side locks, outward-flipped layered hair ends, side hair covering the ears, pale cyan inner hair around the cheeks, blue inner hair behind the ears, vivid red inner hair at the nape, pure white outer hair, clearly separated inner hair colors without gradients, (single low braid:1.5), one thick extremely long three-strand braid tied at the center of the nape, white braid with red and cyan streaks woven into it, one white ribbon at the tip, soft hair texture, smooth hair flow, delicate hair outlines,\n\nPale gray eyes, translucent eyes, long black eyelashes, refined facial features, expressionless face, quiet and ethereal atmosphere,\n\nWhite futuristic astronaut suit, loose long sleeves, voluminous sleeves, ribbed cuffs, large black and silver circular neck coupling ring, two red stripes on the shoulder, shoulder harness with metallic buckles, rectangular chest-mounted life support control unit, small black display screens, red control panel, multiple control buttons, white corrugated breathing tubes connected to the abdomen, circular metallic connection ports, compact life support backpack, white shorts-style spacesuit, waist pockets, tight white inner leggings covering the thighs, reinforced knee pads, grayish-white long leg coverings, white lace-up boots, black soles, red ankle accents, black nail polish, helmetless, predominantly white and gray outfit with red and black accents, functional and stylish astronaut outfit,\n\nPitch-black outer space, geometric glowing white panels, red and cyan chromatic aberration around the edges of the illuminated panels, thin luminous orbital lines, cross-shaped sparkling stars, tiny stardust particles, ethereal cosmic atmosphere, futuristic setting,\n\nDelicate thin lineart, smooth outlines, flat-colored anime illustration, minimal shading, flat color rendering, high-contrast black and white color palette, red and light blue accent colors, muted pastel colors, subtle film grain, retro-futuristic aesthetic, sophisticated graphic design, music video illustration aesthetic, no text, no logo, masterpiece, best quality, high quality",
+    "prompt_without_outfit": "Pale porcelain skin, white wolf-cut hairstyle, rounded crown, soft and moderate hair volume, soft layered hair, long uneven bangs partially covering the eyes, face-framing side locks, outward-flipped layered hair ends, side hair covering the ears, pale cyan inner hair around the cheeks, blue inner hair behind the ears, vivid red inner hair at the nape, pure white outer hair, clearly separated inner hair colors without gradients, (single low braid:1.5), one thick extremely long three-strand braid tied at the center of the nape, white braid with red and cyan streaks woven into it, one white ribbon at the tip, soft hair texture, smooth hair flow, delicate hair outlines,\n\nPale gray eyes, translucent eyes, long black eyelashes, refined facial features, expressionless face, black nail polish, quiet and ethereal atmosphere,\n\nPitch-black outer space, geometric glowing white panels, red and cyan chromatic aberration around the edges of the illuminated panels, thin luminous orbital lines, cross-shaped sparkling stars, tiny stardust particles, ethereal cosmic atmosphere, futuristic setting,\n\nDelicate thin lineart, smooth outlines, flat-colored anime illustration, minimal shading, flat color rendering, high-contrast black and white color palette, red and light blue accent colors, muted pastel colors, subtle film grain, retro-futuristic aesthetic, sophisticated graphic design, music video illustration aesthetic, no text, no logo, masterpiece, best quality, high quality",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "性格 明るく何にでも好奇心を持って楽しく取り組むことができる。場面を上手く盛り上げることができるが、時々さっむいギャグを言うことがある。夜に学校の屋上に生徒たちと一緒に忍び込んで望遠鏡で星を眺めることがよくある。毎度ベーダ先生に見つかっては呆れられている。\n種族 天使族\n身長 148.2cm\n職業 2A担任\n世界観 珀生世界を代表し、絶まで研究範囲を広げる世界研究施設 ASTREL(アストレル)に所属していた宇宙学者の一員。とにかく宇宙が大好きで宇宙飛行士になりたかったが、身長の欄のみ引っかかってしまい断念。それから科学者として様々な研究を行ってきた。ベーダが辞めた後のアストレルに不安でいっぱいだったため、ベーダを追いかけるようにしてスティグマタカレッジに教師としてやってきた。\n経歴 アストレル宇宙学研究部門研究員→スティグマタカレッジ教員",
+    "image_colors": [
+      "#DBF2FF"
+    ],
+    "image_songs": [
+      "銀河電燈/ナユタン星人"
+    ],
+    "id": "33d80c82-7737-4357-9af8-9bfd7a21b042",
+    "created_at": "2026-12-08T21:05:00+09:00",
+    "icon_path": "icons/33d80c82-7737-4357-9af8-9bfd7a21b042.jpg"
   }
 ]
