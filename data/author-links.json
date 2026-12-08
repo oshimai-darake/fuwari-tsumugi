@@ -1092,5 +1092,21 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a31716f8-cbbe-4baa-b950-88ca5622ef52",
+    "character_name": "ローズ",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "fe96822c-0b9f-4ef7-ba19-4108c587bb09",
+    "character_name": "リリィ・バートリ",
+    "owner_name": "西陣織",
+    "status": "confirmed",
+    "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
+    "candidate_profile_ids": []
   }
 ]

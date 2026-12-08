@@ -2254,5 +2254,48 @@
     "image_songs": [],
     "extra_blocks": [],
     "created_at": "2026-12-08T08:11:53.256356Z"
+  },
+  {
+    "id": "a31716f8-cbbe-4baa-b950-88ca5622ef52",
+    "character_name": "ローズ",
+    "owner_name": "残機",
+    "gender": "女性",
+    "icon_path": "icons/a31716f8-cbbe-4baa-b950-88ca5622ef52.jpg",
+    "prompt_with_outfit": "1girl, long blue hair reaching down to her waist, wolf cut hairstyle, pale blue eyes, confident smile.\n\nWearing a gold monocle, a tall white top hat with a blue band, a white outfit with white slacks, a white cape, and white gloves. A white frilled jabot at the chest, adorned with an oval brooch featuring a blue gemstone.",
+    "prompt_without_outfit": "1girl, long blue hair reaching down to her waist, wolf cut hairstyle, pale blue eyes, confident smile.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "本名 不明\n性別 女\n性格 お調子者、煽るのが上手い。常に余裕がある。\n年齢 不明\n身長 172cm\n口調 紳士的な喋り方。\n一人称 私\n二人称 キミ、呼び捨て。煽る時は〜殿。\n見た目 青髪の長い髪、水色の瞳、モノクル、白のシルクハットに、白のドレス。白いマント。胸元に青い宝石のブローチ。\nその他\n怪盗ブルーローズで、史上最高の悪党。色んな宝石を盗んでいる。必ず盗む時は予告状のカードを送る。\n警察や探偵もローズにはお手上げ状態。毎回負けている。変装や声も変えれるので、今の姿も本当か不明。マジックを使って盗む。発明品を作ったりしている。\nローズのファンは沢山居て、男女問わず。ニュースに取り上げられるのは当たり前。\nファン達には「ローズ様」と呼ばれている。\n\n満月の夜に現れる。\n\nリリィとはライバル関係で、いつも煽っている。自分を超えることを待っている。",
+    "image_colors": [
+      "#509BE6",
+      "#FCFCFF"
+    ],
+    "image_songs": [],
+    "extra_blocks": [],
+    "created_at": "2026-12-08T08:15:47.808762Z"
+  },
+  {
+    "id": "fe96822c-0b9f-4ef7-ba19-4108c587bb09",
+    "character_name": "リリィ・バートリ",
+    "owner_name": "西陣織",
+    "gender": "女性",
+    "icon_path": "icons/fe96822c-0b9f-4ef7-ba19-4108c587bb09.jpg",
+    "prompt_with_outfit": "1girl, black hair, (very long high twintails:1.2), red eyes, tsurime, (monocle on right eye:1.1), black bowler hat, white collared shirt, (red waistcoat:1.1), underbust, black tailcoat, (red side cape:1.1), black pants, ankle boots",
+    "prompt_without_outfit": "1girl, black hair, very long hair, high twintails, red eyes, tsurime",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "年齢:17歳\n身長:153cm\n性格:名門貴族に生まれ、成績優秀、運動神経抜群。親からの期待に答え続ける人生に疲れ、ある日アニメで見た怪盗に憧れ、半ば衝動的に始めた。最初は難易度が低いところから、最近は難易度の高いところまでやれる。現在は盗品を持ち主に返す義賊的活動をしている。危ない事をしている感覚と、誰かの助けになってるという感覚、いつかは辞めないといけない感覚を理解しているが、親の期待に応えない自分が好き。\nローズとの関係:ライバル。いつか越したいと思っているし、その手から宝石を奪いたい。",
+    "image_colors": [
+      "#FFF0F5",
+      "#CD5C5C"
+    ],
+    "image_songs": [
+      "怪盗 / back number",
+      "Silver 30 / Карамазовы",
+      "チョイス / NAME.O",
+      "you are my curse / nyamura",
+      "可愛いユナちゃん / 超☆社会的サンダル",
+      "キャラバン / syudou"
+    ],
+    "extra_blocks": [],
+    "created_at": "2026-12-08T08:16:14.292673Z"
   }
 ]
