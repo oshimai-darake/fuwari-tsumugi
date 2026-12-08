@@ -2325,5 +2325,39 @@
     "id": "0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851",
     "created_at": "2026-12-08T18:40:00+09:00",
     "icon_path": "icons/0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851.jpg"
+  },
+  {
+    "character_name": "酒呑 穂月",
+    "owner_name": "幽眠",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, male, black hair, long straight hair, asymmetrical bangs, slightly half-up hairstyle, slightly droopy eyes, red eyes, open neckline, black kimono, gold thread embroidery, moon and Japanese pampas grass embroidery, elegant appearance, refined features, traditional Japanese aesthetics, sophisticated, delicate facial features, flowing fabric, intricate golden embroidery",
+    "prompt_without_outfit": "1boy, male, black hair, long straight hair, asymmetrical bangs, slightly half-up hairstyle, slightly droopy eyes, red eyes, elegant appearance, refined features, traditional Japanese aesthetics, sophisticated, delicate facial features,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：酒呑 穂月（ささの ほづき）\n年齢：275歳\n性別：男性\n身長：184cm\n好き：酒\n一人称：俺\n二人称：あんた／名前呼び捨て\n桜灯に対して：桜灯\n\n才能：天文学\n\n容姿：\n黒髪の長髪をゆるく結い上げ、左右非対称の前髪を流した端正な男。赤い垂れ目が特徴的で、月とすすきの金糸刺繍が施された、胸元の開いた黒着物を纏う。\n\n性格：\n静かで神秘的な雰囲気を持つ、穏やかで友好的な人物。感情の起伏は少なく、他者を否定せず、あらゆるものを静かに受け入れる。どこか浮世離れしており、人や物事に執着することも少ない。\n\n弟の桜灯を深く愛しており、彼の幸せと無事を何よりも願っている。\n\n特技：\n天文学に精通し、星々を読み解くように人の本質や隠された感情を見抜く洞察力を持つ。ただし、それを暴こうとはせず、誰にも見せたくない一面があることを理解し、静かに受け入れている。",
+    "image_colors": [
+      "#FFEF78",
+      "#6D0000",
+      "#000000"
+    ],
+    "id": "3bfc9f7d-a604-4649-976a-f2e30244de1c",
+    "created_at": "2026-12-08T19:39:00+09:00",
+    "icon_path": "icons/3bfc9f7d-a604-4649-976a-f2e30244de1c.jpg"
+  },
+  {
+    "character_name": "酒呑 桜灯",
+    "owner_name": "幽眠",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, androgynous male, feminine facial features, delicate face, short stature, petite build, pale lavender hair, very short hair, short wolf cut, short bob haircut, ear-length hair, nape-length hair, compact hairstyle, short back hair, short side locks, blunt straight bangs, heavy straight bangs, short hime cut, neatly trimmed sidelocks, red eyes, droopy eyes, purple kimono with cherry blossom patterns, black haori, traditional Japanese clothing, white veil covering the head, white cloth draped over the head, red eyeshadow, Japanese traditional makeup, elegant appearance",
+    "prompt_without_outfit": "1boy, solo, androgynous male, feminine facial features, delicate face, short stature, petite build, pale lavender hair, very short hair, short wolf cut, short bob haircut, ear-length hair, nape-length hair, compact hairstyle, short back hair, short side locks, blunt straight bangs, heavy straight bangs, short hime cut, neatly trimmed sidelocks, red eyes, droopy eyes, gentle expression, white veil covering the head, white cloth draped over the head, red eyeshadow, Japanese traditional makeup",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "酒呑 桜灯（さきの おうひ）\n\n年齢：250歳\n性別：男性\n身長：155cm\n才能：舞\n一人称：僕\n二人称：お前／名前呼び捨て\n穂月への呼び方：兄様\n\n性格・人物像：\n「舞」の才能を持つ、中性的な青年。整いすぎるほど静かな美貌と、感情の読めない柔らかな表情が特徴。穏やかでおおらかだが、他者とは一定の距離を保ち、自身の本質を幕の内側に隠している。優雅で洗練された所作を持ち、儚く静かな美しさを纏う。\n\n口調：\n「〜なのだよ」という特徴的な語尾を使う。穂月に対してのみ敬語となる。\n\n穂月との関係：\n兄の過剰な弟愛に振り回されており、髪を触られたり距離を詰められたりすると露骨に嫌がる。「触らないでください……」と敬語で拒むものの、本気で拒絶しているわけではなく、結局は好きにさせている。",
+    "image_colors": [
+      "#DBBAF8",
+      "#981B1B",
+      "#1B1B1B"
+    ],
+    "id": "6564656b-bbad-4dab-8668-f69e58310c9e",
+    "created_at": "2026-12-08T19:40:00+09:00",
+    "icon_path": "icons/6564656b-bbad-4dab-8668-f69e58310c9e.jpg"
   }
 ]

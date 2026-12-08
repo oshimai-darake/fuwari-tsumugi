@@ -1124,5 +1124,21 @@
     "status": "confirmed",
     "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3bfc9f7d-a604-4649-976a-f2e30244de1c",
+    "character_name": "酒呑 穂月",
+    "owner_name": "幽眠",
+    "status": "confirmed",
+    "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "6564656b-bbad-4dab-8668-f69e58310c9e",
+    "character_name": "酒呑 桜灯",
+    "owner_name": "幽眠",
+    "status": "confirmed",
+    "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
+    "candidate_profile_ids": []
   }
 ]
