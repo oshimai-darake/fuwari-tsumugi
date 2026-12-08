@@ -2297,5 +2297,18 @@
     ],
     "extra_blocks": [],
     "created_at": "2026-12-08T08:16:14.292673Z"
+  },
+  {
+    "character_name": "夢喰 れむ　(ゆめく れむ)",
+    "owner_name": "花粉症",
+    "gender": "女性",
+    "prompt_with_outfit": "highly detailed illustration, beautiful anime character design, soft delicate anime art, 1girl, solo, petite girl, short stature, soft rounded face, round cheeks, small mouth, delicate facial features, sleepy half-lidded eyes, droopy eyes, muted lavender gray eyes, subtle blush, gentle expression,\n\nsilvery lavender hair, pale ash lavender hair, long fluffy wavy hair, soft loose curls, voluminous airy hair, fluffy layered hair, wispy bangs, rounded bangs, long face-framing locks, delicate loose strands, small black ribbon hair accessories, silver cross-shaped hairpins,\n\n((white and pale lavender gothic lolita dress)), elaborate layered frills, delicate white lace, frilled bonnet, black ribbon bows on both sides of head, large dusty lavender ribbon at collar, high-neck blouse, layered shoulder capelet, oversized long puff sleeves, extra long sleeves covering hands, ribbon decorations on sleeves, three-tier ruffled skirt, asymmetrical flowing fabric, delicate cross ornaments, white lace petticoat, white tights, fluffy white leg warmers, ribbon lace-up details, black platform mary jane shoes,\n\nholding a white floppy-eared rabbit plushie with both hands, slightly tilted head, relaxed standing pose, full body, front view, entire character visible,\n\nvery pale pastel color palette, muted lavender and ivory color scheme, low saturation, soft diffused lighting, soft shading, dreamy atmosphere, fluffy and adorable aesthetic, elegant gothic details, plain white background",
+    "prompt_without_outfit": "1girl, solo, petite girl, short stature, soft rounded face, round cheeks, small mouth, delicate facial features,\n\n(muted lavender gray eyes:1.4), sleepy half-lidded eyes, droopy eyes, gentle expression, subtle blush,\n\n(silvery lavender hair:1.5), (pale ash lavender hair:1.4), long fluffy wavy hair, soft loose curls, voluminous airy hair, fluffy layered hair, wispy bangs, rounded bangs, long face-framing locks, delicate loose strands, soft silky hair texture",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：夢喰 れむ　(ゆめく れむ)\n年齢：15歳\n身長：142cm\n性別：女\n一人称：れむ\n\n白と紫とふわふわしたものが大好きな女の子。羅兎のことが世界で一番好き。\n意外とお節介な一面もあるが大抵の場合は寝ているか食べている場面が多い。\n眠いときに話しかけられるとむっとして不機嫌になる。\nナイトメアシンドローム(悪夢障害)を持っている。",
+    "image_colors": [],
+    "id": "5b497360-b8ea-4f9a-8eb8-30c5592196e5",
+    "created_at": "2026-12-08T17:44:00+09:00",
+    "icon_path": "icons/5b497360-b8ea-4f9a-8eb8-30c5592196e5.jpg"
   }
 ]

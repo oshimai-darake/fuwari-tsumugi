@@ -1108,5 +1108,13 @@
     "status": "confirmed",
     "profile_id": "c6127378-6599-4802-b1af-4762f52dfc7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5b497360-b8ea-4f9a-8eb8-30c5592196e5",
+    "character_name": "夢喰 れむ　(ゆめく れむ)",
+    "owner_name": "花粉症",
+    "status": "confirmed",
+    "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
+    "candidate_profile_ids": []
   }
 ]
