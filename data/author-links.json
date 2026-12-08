@@ -1076,5 +1076,21 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "21f0ee26-d09c-4b75-9208-c1161b493200",
+    "character_name": "オグリレイ",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "face0e9f-e610-48e4-8739-df97124cb977",
+    "character_name": "アズラ・グレイ",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]

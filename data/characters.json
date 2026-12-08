@@ -2216,5 +2216,43 @@
     "id": "a6b40132-1dcd-41af-ac30-bc700b092c0a",
     "created_at": "2026-12-07T14:22:06.249Z",
     "icon_path": "icons/a6b40132-1dcd-41af-ac30-bc700b092c0a.jpg"
+  },
+  {
+    "id": "21f0ee26-d09c-4b75-9208-c1161b493200",
+    "character_name": "オグリレイ",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "icon_path": "icons/21f0ee26-d09c-4b75-9208-c1161b493200.jpg",
+    "prompt_with_outfit": "masterpiece, best quality, semi-realistic anime illustration, clean sharp lineart, rich shading, bright balanced lighting, matching the exact outfit design, physique, and color palette of the reference image.\n1boy, solo, handsome young man with a fit, lean athletic build, tanned brown skin.\nHe has a neat, crisp jaw-length blunt bob haircut (okappa) in a silky platinum-blonde shade, featuring sharp, straight-across blunt-cut bangs and cleanly cut, even straight hair ends framing his jaw. He wears large golden hoop earrings.\n\n[Paper Mask - Closed-Mouth Minimalist Red Face]:\nCompletely covering his entire face from forehead down past his chin is a clean white vertical rectangular paper mask pasted over his face, hiding 100% of his real face and jaw (no visible chin or mouth below the paper). Drawn across this white paper in thin, clean crimson-red marker lines is a minimalist 3-stroke face with NO nose at all:\n- Eyes: Two thin, elongated straight vertical red lines spaced widely apart on the left and right sides of the upper-middle section (pure vertical lines only, isolated on the white paper).\n- Mouth: Positioned below the eyes is ONLY a single, thin, gently upward-curved red stroke (a simple 1-line closed-mouth arc like a subtle calm expression—strictly a single thin line, NOT an open D-shaped mouth, NOT a wide open grin, NO teeth, NO tongue), with completely blank white space in the center between the eyes and mouth (strictly NO nose, NO eyebrows, NO extra marks).\nHis straight-across blunt platinum-blonde bangs rest cleanly over the top edge of the paper.\n\n[Outfit - Exact Match to the Reference Image]:\nHe wears a vibrant golden-yellow (amber-yellow) oversized draped haori kimono jacket with subtle tonal wave/floral texture along the wide sleeves, worn open over a fitted, high-neck dark navy-blue sleeveless turtleneck top. Paired with deep navy-blue pleated hakama-style wide trousers belted at the waist with a braided gold-and-black cord, fingerless black leather gloves, and sleek black boots.",
+    "prompt_without_outfit": "masterpiece, best quality, semi-realistic anime illustration, clean sharp lineart, rich shading, bright balanced lighting.\n1boy, solo, handsome young man with a fit, lean athletic build, tanned brown skin.\nHe has a neat, crisp jaw-length blunt bob haircut (okappa) in a silky platinum-blonde shade, featuring sharp, straight-across blunt-cut bangs and cleanly cut, even straight hair ends framing his jaw. He wears large golden hoop earrings.\n\n[Paper Mask - Closed-Mouth Minimalist Red Face]:\nCompletely covering his entire face from forehead down past his chin is a clean white vertical rectangular paper mask pasted over his face, hiding 100% of his real face and jaw (no visible chin or mouth below the paper). Drawn across this white paper in thin, clean crimson-red marker lines is a minimalist 3-stroke face with NO nose at all:\n- Eyes: Two thin, elongated straight vertical red lines spaced widely apart on the left and right sides of the upper-middle section (pure vertical lines only, isolated on the white paper).\n- Mouth: Positioned below the eyes is ONLY a single, thin, gently upward-curved red stroke (a simple 1-line closed-mouth arc like a subtle calm expression—strictly a single thin line, NOT an open D-shaped mouth, NOT a wide open grin, NO teeth, NO tongue), with completely blank white space in the center between the eyes and mouth (strictly NO nose, NO eyebrows, NO extra marks).\nHis straight-across blunt platinum-blonde bangs rest cleanly over the top edge of the paper.\n\nHe wears fingerless black leather gloves.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：オグリレイ\n\n年齢：？？歳\n\n性別：男\n\n性格：大雑把、狡猾\n\n身長：180cm\n\n一人称：僕\n\n容姿：シルバーブロンドパッツンおかっぱ\n　　　顔に笑顔が描かれた紙\n　　　和装\n\n口調：落ち着いていて、飄々としてる\n　　　『〜だな』『〜なんだろ』\n　　　『〜かもしれない』『〜だろうな』\n\n\n\n『詳細』\nオグリレイ、難しい男だ\n\n話すと少しだけ時間がかかってしまうけれど、まぁ物好きな君ならば見てくれるだろう　？\n\n彼は由緒正しい…と、言っても中々物騒だが、良いところの産まれでね\n\n古い一族の影として、一族に仇なす者や裏切り者を秘密裏に処理する暗殺者、いわば処刑人として育てられてたんだってさ\n\n幼い頃から刺激を受け厳しい訓練を受けていたが実は彼は一度もそれを酷だと思ったことは無いらしい\n\nむしろ、ピリピリして楽しかったんだとさ\n\nま、天性の適任って事だね\n彼は産まれた場所に感謝をするだろう\n\n和洋折衷の服装の理由だね\n\n山吹色の羽織や袴は、一族の伝統衣装であり死神の装束のようなもの\n\nしかし、現代の暗殺業務において動きやすさと機能性を重視した結果、インナーにタイトなタートルネックと革手袋を合わせるようにしたらしい\n彼の自己流だね\n\n幼少期から人の命を奪うことを日常の掃除と同じ感覚で教え込まれたからさ、罪悪感や躊躇という概念が無いんだってね\n\n…あ、もしかして気になる？\n\n彼の紙の事\n\nこっそり話してあげるから、彼にバレないようにしなね\n\n案外単純な理由だよ\n\nかつて自分が初めて絞め殺した人物が、死ぬ間際に浮かべたあの歪な笑顔\n\nそれが忘れられなくて、毎日その顔を思い出しながら赤いペンで紙に描き写して顔に貼っているんだってさ\n\n毎朝、鏡の前で新しい紙に赤いペンで笑顔を描き、顔に貼るのが日課でね\n\nあ、でも日によって目の長さや口の角度が微妙に違うらしいよ\n\nちょっと不器用なんだね\n\n顔を隠す必要ないんじゃないの？って思われるだろうけど、彼は自分の顔が嫌いだ\n\nなんでだったかなぁ\nあ、そうだ、彼の瞳って左右で色が違うんだって\n\nお父さんはその瞳が大好きだったんだけど、お母さんは嫌いだったんだって\n\nまぁ屋敷の中でも、好き嫌いは分かれたそうな\n\n綺麗だと右が言ったと思えば気味が悪いと左が言う\n\nそれが嫌で、お父さんは左のほうを全員消したんだって\nあ、勿論お母さんもね？\n\n自分の瞳が争いの種になると知って、後味悪くて隠しちゃった\n\nお父さんは、どんなオグリレイも好きらしいけど\n\nあーあ、歪んでんの\n\nそんな彼にも友達はいるよ？\n\n名前は言えないんだけれどもね\n何人か居るらしい\n\nま、きっと君が知ってる子だよ\n\nなんでも彼の一族は絆を大事にしているらしくて、友達や親しい人、世話になった人の事はオグリレイは心底大切にするらしい\n\n無闇に人を殺しもしないんだって\n\n始末屋のくせに、立派な信念はあるんだってさ\n\nほんと\n\n気味の悪い男だね",
+    "image_colors": [
+      "#E5D4BE",
+      "#C48C22",
+      "#1A2234"
+    ],
+    "image_songs": [],
+    "extra_blocks": [],
+    "created_at": "2026-12-08T08:11:53.212700Z"
+  },
+  {
+    "id": "face0e9f-e610-48e4-8739-df97124cb977",
+    "character_name": "アズラ・グレイ",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "icon_path": "icons/face0e9f-e610-48e4-8739-df97124cb977.jpg",
+    "prompt_with_outfit": "1boy, solo, adult man, tall slender toned build, fair skin.\nHe wears a traditional Korean black wide-brimmed cylindrical hat (gat / heukrip) with a translucent dark mesh crown and wide flat brim resting on his head, casting a subtle shadow over his forehead.\nHe has long, silky deep navy-blue hair with vibrant green gradient hair tips, styled in a hime-cut with sharp straight-across blunt bangs and blunt cheek-length sidelocks framing his face. He has sharp yellow eyes.\nHis upper body is bare except for white cloth bandages (sarashi) wrapped tightly around his chest, leaving his shoulders, collarbones, and abdomen exposed. A flowing, sheer translucent white celestial scarf (hagoromo) drapes gracefully around his shoulders and arms. For his lower body, he wears dark charcoal-black pleated hakama trousers adorned with subtle silver traditional Japanese mist patterns (kasumi motif) and a patterned silk obi sash tied at his waist.",
+    "prompt_without_outfit": "1boy, solo, adult man, tall slender toned build, fair skin.\nHe wears a traditional Korean black wide-brimmed cylindrical hat (gat / heukrip) with a translucent dark mesh crown and wide flat brim resting on his head, casting a subtle shadow over his forehead.\nHe has long, silky deep navy-blue hair with vibrant green gradient hair tips, styled in a hime-cut with sharp straight-across blunt bangs and blunt cheek-length sidelocks framing his face. He has sharp yellow eyes.\nA flowing, sheer translucent white celestial scarf (hagoromo) drapes gracefully around his shoulders and arms.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：アズラ・グレイ\n\n年齢：3500歳\n\n性別：男\n\n性格：寡黙、冷徹\n\n身長：200cm\n\n一人称：俺\n\n容姿：紺色の姫カット長髪\n　　　黄色い瞳、胸部にのみサラシ\n　　　デカい帽子\n\n口調：静かであり、威圧的\n　　　『〜だろう』『〜だな』\n　　　『〜かもな』『〜だろ』\n\n\n\n『詳細』\nアズラ・グレイね…あー…これまた難しい男\n\nまぁま、ほんの少しだけ話しに付き合っておくれよ\n\n死や境界…つまり生と死の狭間を司っていた古い神、あるいは土地の祟り神・死神に近い存在である\n\n時代が変わり、退屈していたところに、オグリレイと出会ってしまったんだ\n\n•普通の人間は、死を前にすると泣き叫んだり、殺す側も恐怖や罪悪感に塗れたりするだろう？\n\nだけど、オグリレイは落書きの笑顔を顔に貼り、全くの無感情で淡々と人の首を絞めるという、人間でありながら人間らしさが完全に欠落した存在だった\n\nアズラはそんな彼人間という生き物のバグ、異物のようで最高に面白い見世物と気に入って、勝手に背後霊ならぬ背後神として憑りつくようになったんだとさ\n\nアズラは手出しはしない観客が基本ですが、オグリレイが死ぬと退屈な日常に戻ってしまうため、彼が本当に絶体絶命の時だけは気まぐれに力を貸すんだってさぁ\n\nオグリレイにはアズラの姿が見えており、会話もできるらしい\n\nただ、オグリレイ自身も精神が歪んでいるため、背後に恐ろしい神がいても全く動じず、『ああ、今日も見てんの』と軽く気にする程度らしい\n\n人間をちっぽけで滑稽な生き物と見下してるんだけど、オグリレイの予測不能な行動や、時折見せる異常なこだわりだけは飽きずに眺めています\n\n人間界にはそんなに深く詳しくないから、面白いもの見つけると飛び付くらしいよ\n\n面白いものっつってもアイスとかね\n\nいやー面倒なカミサマだね",
+    "image_colors": [
+      "#162C42",
+      "#C7A636",
+      "#18191B"
+    ],
+    "image_songs": [],
+    "extra_blocks": [],
+    "created_at": "2026-12-08T08:11:53.256356Z"
   }
 ]
