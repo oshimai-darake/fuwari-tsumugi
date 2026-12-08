@@ -1156,5 +1156,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "7c4ea9e2-b7d8-4137-b919-25f97e7d87c4",
+    "character_name": "横木 苅或(ヨコギ ガイア)",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
