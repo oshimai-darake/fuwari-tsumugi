@@ -1116,5 +1116,13 @@
     "status": "confirmed",
     "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851",
+    "character_name": "グルリ",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
   }
 ]
