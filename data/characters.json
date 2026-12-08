@@ -2376,5 +2376,22 @@
     "id": "b414fc8f-1970-4f22-862c-2faa73da7467",
     "created_at": "2026-12-08T19:46:00+09:00",
     "icon_path": "icons/b414fc8f-1970-4f22-862c-2faa73da7467.jpg"
+  },
+  {
+    "character_name": "ミエル",
+    "owner_name": "わん公",
+    "gender": "男性",
+    "prompt_with_outfit": "boy, cute and distinctive appearance, elegant little prince aesthetic,\nBODY PROPORTIONS:\nstandard anime character proportions, non-chibi proportions, natural body proportions, moderately sized head, balanced torso and limbs, natural arm and leg length, youthful childlike facial features, age-appropriate appearance, NOT super deformed,\nHAIR:\nfluffy short bob haircut, soft rounded silhouette, straight blunt-cut bangs, slightly outward-flipped hair ends, small fluffy hair tufts, pearlescent milky white hair, subtle pastel rainbow gradient at the hair tips, soft pink, pale yellow, mint green, baby blue and lavender accents,\nEYES:\nheterochromia, right eye bright vivid yellow, left eye vivid lavender purple, large expressive eyes, round natural pupils, clearly visible five-pointed star-shaped highlights inside both irises, distinct star-shaped reflections, stars are highlights NOT star-shaped pupils,\nCAT FEATURES:\ntwo fluffy white cat ears on top of the head, pale lavender inner ears, one long fluffy white cat tail, pastel rainbow gradient at the tail tip,\nCROWN:\nornate small silver royal crown positioned between the cat ears, elegant silver filigree, purple and pale yellow gemstones, central five-pointed star jewel, delicate pearl decorations,\nOUTFIT:\nwhite gothic royal prince outfit, elegant little king fashion, white high-collar frilled blouse, puffed sleeves, ornate white royal jacket with delicate gold embroidery, oversized lavender-purple neck ribbon, loose roomy white short pants, above-knee shorts, wide leg openings, slightly puffed silhouette, comfortable loose fit, delicate lace trim, gold embroidery, white knee-high socks, elegant white royal shoes, long flowing white cape with decorative star-shaped clasps, pearl buttons, purple ribbon collar with a small silver bell,",
+    "prompt_without_outfit": "boy, cute and distinctive appearance, elegant little prince aesthetic,\nBODY PROPORTIONS:\nstandard anime character proportions, non-chibi proportions, natural body proportions, moderately sized head, balanced torso and limbs, natural arm and leg length, youthful childlike facial features, age-appropriate appearance, NOT super deformed,\nHAIR:\nfluffy short bob haircut, soft rounded silhouette, straight blunt-cut bangs, slightly outward-flipped hair ends, small fluffy hair tufts, pearlescent milky white hair, subtle pastel rainbow gradient at the hair tips, soft pink, pale yellow, mint green, baby blue and lavender accents,\nEYES:\nheterochromia, right eye bright vivid yellow, left eye vivid lavender purple, large expressive eyes, round natural pupils, clearly visible five-pointed star-shaped highlights inside both irises, distinct star-shaped reflections, stars are highlights NOT star-shaped pupils,\nCAT FEATURES:\ntwo fluffy white cat ears on top of the head, pale lavender inner ears, one long fluffy white cat tail, pastel rainbow gradient at the tail tip,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "性別： 男の子\n年齢： 6歳\n身長： 110cm\n種族： 白猫の獣人\n立場： 王子\n\n容姿： 真珠のような白髪のふわふわしたボブ。毛先は淡いパステルレインボー。右目は鮮やかな黄色、左目はラベンダー色のオッドアイで、瞳には星形のハイライトが入る。白い猫耳と尻尾を持ち、小さな銀の王冠を身につけている。\n\n性格： 賢く真面目で、礼儀正しいしっかり者。王子としての自覚が強く、立派に振る舞うことを当然だと思っている。一方、世話係の前ではわがままで甘えん坊な、やんちゃな子供。褒められるとすぐ調子に乗る。勉強は嫌い。",
+    "image_colors": [
+      "#FFFDF7",
+      "#C9B8F3",
+      "#F5D85B"
+    ],
+    "id": "99e13195-e1e2-4767-8db5-45863c134b76",
+    "created_at": "2026-12-08T19:51:00+09:00",
+    "icon_path": "icons/99e13195-e1e2-4767-8db5-45863c134b76.jpg"
   }
 ]

@@ -1148,5 +1148,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "99e13195-e1e2-4767-8db5-45863c134b76",
+    "character_name": "ミエル",
+    "owner_name": "わん公",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
