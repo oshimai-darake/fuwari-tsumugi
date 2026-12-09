@@ -1172,5 +1172,21 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8f20ea98-b585-4671-8379-32d80c67b382",
+    "character_name": "セルヴ",
+    "owner_name": "かたつむり",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "2ecbd30f-8dea-481a-9a2e-b12d2dc42e5f",
+    "character_name": "ヴェノ",
+    "owner_name": "かたつむり",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
