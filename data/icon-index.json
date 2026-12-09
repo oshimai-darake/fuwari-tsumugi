@@ -766,5 +766,17 @@
     "character_name": "りな",
     "path": "icons/80d0fe83-1365-44c4-aeca-49de71230cc9.webp",
     "sha256": "87823a30d1f74e4bad71acdc47aadc34a9ddbe7e6bcee7ed6e91ea0332d29cb0"
+  },
+  {
+    "character_id": "8f20ea98-b585-4671-8379-32d80c67b382",
+    "character_name": "セルヴ",
+    "path": "icons/8f20ea98-b585-4671-8379-32d80c67b382.jpg",
+    "sha256": "e9d2b27fd5149d8bffbb8376b881fe95aa225b9deccf126706ab5831d3233e4b"
+  },
+  {
+    "character_id": "2ecbd30f-8dea-481a-9a2e-b12d2dc42e5f",
+    "character_name": "ヴェノ",
+    "path": "icons/2ecbd30f-8dea-481a-9a2e-b12d2dc42e5f.jpg",
+    "sha256": "e96f3d67ef5533268ef57f095635152c2a0fe018b0423b07f41ee5c7f07c9435"
   }
 ]
