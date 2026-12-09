@@ -1212,5 +1212,13 @@
     "status": "confirmed",
     "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "1bb55c30-493d-4af1-ab0c-cabaeeef5a2b",
+    "character_name": "冥賀 寧音(メイガ ネオン)",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
