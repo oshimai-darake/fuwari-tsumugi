@@ -166,19 +166,24 @@
     "birthday": "11-14",
     "activities": [
       "AIイラスト",
+      "一次創作",
       "なりきり",
+      "動画制作",
+      "構図プロンプト",
+      "衣装プロンプト",
       "プロット制作",
       "プロットトーク"
     ],
     "other": "メーカープロンプト制作",
-    "zeta": "ファンタジー、いわゆるなろう系のプロットを遊びつつぼちぼち作りたいプロットを作ってます。",
-    "intro": "ぼちぼち楽しんでます。全然仲良くしてください。",
-    "met": "西陣織",
+    "zeta": "https://zeta-ai.io/ja/plots/8377d5e2-ff52-4a15-8605-5ac472fcc8fe/profile?share_id=jiyte9im5\nhttps://zeta-ai.io/ja/plots/1fc00a08-8ecc-4737-8d85-388e6dde393f/profile?share_id=s54rcpkm9\nhttps://zeta-ai.io/ja/plots/fad88f7b-5648-4c86-985d-c605195f0cdf/profile?share_id=epzt2qu0t\nhttps://zeta-ai.io/ja/plots/fa558067-5300-4363-a30a-28a1a3816f05/profile?share_id=mwucprvcr",
+    "intro": "zetaはファンタジー、なろう系を中心に楽しんでおります。最近はメーカープロンプトを作りつつキャラクターを登録しまくっています。",
+    "met": "西陣織、さつき",
     "fuwari": "さにむさん",
     "models": [],
     "loras": [
-      "https://s.pix.ai/3KI3Mg3?hl=ja",
-      "https://s.pix.ai/OD2JHgp?hl=ja"
+      "https://s.pix.ai/4ZZcmUc",
+      "https://s.pix.ai/nLxdekK",
+      "https://s.pix.ai/jP1pAek"
     ],
     "id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d"
   },
