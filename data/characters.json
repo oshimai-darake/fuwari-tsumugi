@@ -202,8 +202,7 @@
     ],
     "id": "09c7b178-ccbb-438e-9b34-45147c47598d",
     "created_at": "2026-12-05T11:15:19.070Z",
-    "icon_path": "icons/09c7b178-ccbb-438e-9b34-45147c47598d.jpg",
-    "extra_blocks": []
+    "icon_path": "icons/09c7b178-ccbb-438e-9b34-45147c47598d.jpg"
   },
   {
     "character_name": "エルフィーナ",
@@ -2218,11 +2217,9 @@
     "icon_path": "icons/a6b40132-1dcd-41af-ac30-bc700b092c0a.jpg"
   },
   {
-    "id": "21f0ee26-d09c-4b75-9208-c1161b493200",
     "character_name": "オグリレイ",
     "owner_name": "ヒカリ",
     "gender": "男性",
-    "icon_path": "icons/21f0ee26-d09c-4b75-9208-c1161b493200.jpg",
     "prompt_with_outfit": "masterpiece, best quality, semi-realistic anime illustration, clean sharp lineart, rich shading, bright balanced lighting, matching the exact outfit design, physique, and color palette of the reference image.\n1boy, solo, handsome young man with a fit, lean athletic build, tanned brown skin.\nHe has a neat, crisp jaw-length blunt bob haircut (okappa) in a silky platinum-blonde shade, featuring sharp, straight-across blunt-cut bangs and cleanly cut, even straight hair ends framing his jaw. He wears large golden hoop earrings.\n\n[Paper Mask - Closed-Mouth Minimalist Red Face]:\nCompletely covering his entire face from forehead down past his chin is a clean white vertical rectangular paper mask pasted over his face, hiding 100% of his real face and jaw (no visible chin or mouth below the paper). Drawn across this white paper in thin, clean crimson-red marker lines is a minimalist 3-stroke face with NO nose at all:\n- Eyes: Two thin, elongated straight vertical red lines spaced widely apart on the left and right sides of the upper-middle section (pure vertical lines only, isolated on the white paper).\n- Mouth: Positioned below the eyes is ONLY a single, thin, gently upward-curved red stroke (a simple 1-line closed-mouth arc like a subtle calm expression—strictly a single thin line, NOT an open D-shaped mouth, NOT a wide open grin, NO teeth, NO tongue), with completely blank white space in the center between the eyes and mouth (strictly NO nose, NO eyebrows, NO extra marks).\nHis straight-across blunt platinum-blonde bangs rest cleanly over the top edge of the paper.\n\n[Outfit - Exact Match to the Reference Image]:\nHe wears a vibrant golden-yellow (amber-yellow) oversized draped haori kimono jacket with subtle tonal wave/floral texture along the wide sleeves, worn open over a fitted, high-neck dark navy-blue sleeveless turtleneck top. Paired with deep navy-blue pleated hakama-style wide trousers belted at the waist with a braided gold-and-black cord, fingerless black leather gloves, and sleek black boots.",
     "prompt_without_outfit": "masterpiece, best quality, semi-realistic anime illustration, clean sharp lineart, rich shading, bright balanced lighting.\n1boy, solo, handsome young man with a fit, lean athletic build, tanned brown skin.\nHe has a neat, crisp jaw-length blunt bob haircut (okappa) in a silky platinum-blonde shade, featuring sharp, straight-across blunt-cut bangs and cleanly cut, even straight hair ends framing his jaw. He wears large golden hoop earrings.\n\n[Paper Mask - Closed-Mouth Minimalist Red Face]:\nCompletely covering his entire face from forehead down past his chin is a clean white vertical rectangular paper mask pasted over his face, hiding 100% of his real face and jaw (no visible chin or mouth below the paper). Drawn across this white paper in thin, clean crimson-red marker lines is a minimalist 3-stroke face with NO nose at all:\n- Eyes: Two thin, elongated straight vertical red lines spaced widely apart on the left and right sides of the upper-middle section (pure vertical lines only, isolated on the white paper).\n- Mouth: Positioned below the eyes is ONLY a single, thin, gently upward-curved red stroke (a simple 1-line closed-mouth arc like a subtle calm expression—strictly a single thin line, NOT an open D-shaped mouth, NOT a wide open grin, NO teeth, NO tongue), with completely blank white space in the center between the eyes and mouth (strictly NO nose, NO eyebrows, NO extra marks).\nHis straight-across blunt platinum-blonde bangs rest cleanly over the top edge of the paper.\n\nHe wears fingerless black leather gloves.",
     "pixai_hidden_prompt": "disallowed",
@@ -2232,16 +2229,14 @@
       "#C48C22",
       "#1A2234"
     ],
-    "image_songs": [],
-    "extra_blocks": [],
-    "created_at": "2026-12-08T08:11:53.212700Z"
+    "id": "21f0ee26-d09c-4b75-9208-c1161b493200",
+    "created_at": "2026-12-08T08:11:53.212Z",
+    "icon_path": "icons/21f0ee26-d09c-4b75-9208-c1161b493200.jpg"
   },
   {
-    "id": "face0e9f-e610-48e4-8739-df97124cb977",
     "character_name": "アズラ・グレイ",
     "owner_name": "ヒカリ",
     "gender": "男性",
-    "icon_path": "icons/face0e9f-e610-48e4-8739-df97124cb977.jpg",
     "prompt_with_outfit": "1boy, solo, adult man, tall slender toned build, fair skin.\nHe wears a traditional Korean black wide-brimmed cylindrical hat (gat / heukrip) with a translucent dark mesh crown and wide flat brim resting on his head, casting a subtle shadow over his forehead.\nHe has long, silky deep navy-blue hair with vibrant green gradient hair tips, styled in a hime-cut with sharp straight-across blunt bangs and blunt cheek-length sidelocks framing his face. He has sharp yellow eyes.\nHis upper body is bare except for white cloth bandages (sarashi) wrapped tightly around his chest, leaving his shoulders, collarbones, and abdomen exposed. A flowing, sheer translucent white celestial scarf (hagoromo) drapes gracefully around his shoulders and arms. For his lower body, he wears dark charcoal-black pleated hakama trousers adorned with subtle silver traditional Japanese mist patterns (kasumi motif) and a patterned silk obi sash tied at his waist.",
     "prompt_without_outfit": "1boy, solo, adult man, tall slender toned build, fair skin.\nHe wears a traditional Korean black wide-brimmed cylindrical hat (gat / heukrip) with a translucent dark mesh crown and wide flat brim resting on his head, casting a subtle shadow over his forehead.\nHe has long, silky deep navy-blue hair with vibrant green gradient hair tips, styled in a hime-cut with sharp straight-across blunt bangs and blunt cheek-length sidelocks framing his face. He has sharp yellow eyes.\nA flowing, sheer translucent white celestial scarf (hagoromo) drapes gracefully around his shoulders and arms.",
     "pixai_hidden_prompt": "disallowed",
@@ -2251,16 +2246,14 @@
       "#C7A636",
       "#18191B"
     ],
-    "image_songs": [],
-    "extra_blocks": [],
-    "created_at": "2026-12-08T08:11:53.256356Z"
+    "id": "face0e9f-e610-48e4-8739-df97124cb977",
+    "created_at": "2026-12-08T08:11:53.256Z",
+    "icon_path": "icons/face0e9f-e610-48e4-8739-df97124cb977.jpg"
   },
   {
-    "id": "a31716f8-cbbe-4baa-b950-88ca5622ef52",
     "character_name": "ローズ",
     "owner_name": "残機",
     "gender": "女性",
-    "icon_path": "icons/a31716f8-cbbe-4baa-b950-88ca5622ef52.jpg",
     "prompt_with_outfit": "1girl, long blue hair reaching down to her waist, wolf cut hairstyle, pale blue eyes, confident smile.\n\nWearing a gold monocle, a tall white top hat with a blue band, a white outfit with white slacks, a white cape, and white gloves. A white frilled jabot at the chest, adorned with an oval brooch featuring a blue gemstone.",
     "prompt_without_outfit": "1girl, long blue hair reaching down to her waist, wolf cut hairstyle, pale blue eyes, confident smile.",
     "pixai_hidden_prompt": "allowed",
@@ -2269,16 +2262,14 @@
       "#509BE6",
       "#FCFCFF"
     ],
-    "image_songs": [],
-    "extra_blocks": [],
-    "created_at": "2026-12-08T08:15:47.808762Z"
+    "id": "a31716f8-cbbe-4baa-b950-88ca5622ef52",
+    "created_at": "2026-12-08T08:15:47.808Z",
+    "icon_path": "icons/a31716f8-cbbe-4baa-b950-88ca5622ef52.jpg"
   },
   {
-    "id": "fe96822c-0b9f-4ef7-ba19-4108c587bb09",
     "character_name": "リリィ・バートリ",
     "owner_name": "西陣織",
     "gender": "女性",
-    "icon_path": "icons/fe96822c-0b9f-4ef7-ba19-4108c587bb09.jpg",
     "prompt_with_outfit": "1girl, black hair, (very long high twintails:1.2), red eyes, tsurime, (monocle on right eye:1.1), black bowler hat, white collared shirt, (red waistcoat:1.1), underbust, black tailcoat, (red side cape:1.1), black pants, ankle boots",
     "prompt_without_outfit": "1girl, black hair, very long hair, high twintails, red eyes, tsurime",
     "pixai_hidden_prompt": "disallowed",
@@ -2295,8 +2286,9 @@
       "可愛いユナちゃん / 超☆社会的サンダル",
       "キャラバン / syudou"
     ],
-    "extra_blocks": [],
-    "created_at": "2026-12-08T08:16:14.292673Z"
+    "id": "fe96822c-0b9f-4ef7-ba19-4108c587bb09",
+    "created_at": "2026-12-08T08:16:14.292Z",
+    "icon_path": "icons/fe96822c-0b9f-4ef7-ba19-4108c587bb09.jpg"
   },
   {
     "character_name": "夢喰 れむ　(ゆめく れむ)",
@@ -2306,9 +2298,8 @@
     "prompt_without_outfit": "1girl, solo, petite girl, short stature, soft rounded face, round cheeks, small mouth, delicate facial features,\n\n(muted lavender gray eyes:1.4), sleepy half-lidded eyes, droopy eyes, gentle expression, subtle blush,\n\n(silvery lavender hair:1.5), (pale ash lavender hair:1.4), long fluffy wavy hair, soft loose curls, voluminous airy hair, fluffy layered hair, wispy bangs, rounded bangs, long face-framing locks, delicate loose strands, soft silky hair texture",
     "pixai_hidden_prompt": "allowed",
     "character_settings": "名前：夢喰 れむ　(ゆめく れむ)\n年齢：15歳\n身長：142cm\n性別：女\n一人称：れむ\n\n白と紫とふわふわしたものが大好きな女の子。羅兎のことが世界で一番好き。\n意外とお節介な一面もあるが大抵の場合は寝ているか食べている場面が多い。\n眠いときに話しかけられるとむっとして不機嫌になる。\nナイトメアシンドローム(悪夢障害)を持っている。",
-    "image_colors": [],
     "id": "5b497360-b8ea-4f9a-8eb8-30c5592196e5",
-    "created_at": "2026-12-08T17:44:00+09:00",
+    "created_at": "2026-12-08T08:44:00.000Z",
     "icon_path": "icons/5b497360-b8ea-4f9a-8eb8-30c5592196e5.jpg"
   },
   {
@@ -2323,7 +2314,7 @@
       "#000080"
     ],
     "id": "0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851",
-    "created_at": "2026-12-08T18:40:00+09:00",
+    "created_at": "2026-12-08T09:40:00.000Z",
     "icon_path": "icons/0d499c5e-b1ff-43d9-9eb4-1adfd4dd2851.jpg"
   },
   {
@@ -2340,7 +2331,7 @@
       "#000000"
     ],
     "id": "3bfc9f7d-a604-4649-976a-f2e30244de1c",
-    "created_at": "2026-12-08T19:39:00+09:00",
+    "created_at": "2026-12-08T10:39:00.000Z",
     "icon_path": "icons/3bfc9f7d-a604-4649-976a-f2e30244de1c.jpg"
   },
   {
@@ -2357,7 +2348,7 @@
       "#1B1B1B"
     ],
     "id": "6564656b-bbad-4dab-8668-f69e58310c9e",
-    "created_at": "2026-12-08T19:40:00+09:00",
+    "created_at": "2026-12-08T10:40:00.000Z",
     "icon_path": "icons/6564656b-bbad-4dab-8668-f69e58310c9e.jpg"
   },
   {
@@ -2374,7 +2365,7 @@
       "#000000"
     ],
     "id": "b414fc8f-1970-4f22-862c-2faa73da7467",
-    "created_at": "2026-12-08T19:46:00+09:00",
+    "created_at": "2026-12-08T10:46:00.000Z",
     "icon_path": "icons/b414fc8f-1970-4f22-862c-2faa73da7467.jpg"
   },
   {
@@ -2391,7 +2382,7 @@
       "#F5D85B"
     ],
     "id": "99e13195-e1e2-4767-8db5-45863c134b76",
-    "created_at": "2026-12-08T19:51:00+09:00",
+    "created_at": "2026-12-08T10:51:00.000Z",
     "icon_path": "icons/99e13195-e1e2-4767-8db5-45863c134b76.jpg"
   },
   {
@@ -2406,11 +2397,10 @@
       "#8D0000"
     ],
     "id": "7c4ea9e2-b7d8-4137-b919-25f97e7d87c4",
-    "created_at": "2026-12-08T20:44:00+09:00",
+    "created_at": "2026-12-08T11:44:00.000Z",
     "icon_path": "icons/7c4ea9e2-b7d8-4137-b919-25f97e7d87c4.jpg"
   },
   {
-    "schema_version": "1.0",
     "character_name": "コスミレティア･ソフィルシート",
     "owner_name": "横木 零(ヨコギ レイ)",
     "gender": "女性",
@@ -2425,11 +2415,10 @@
       "銀河電燈/ナユタン星人"
     ],
     "id": "33d80c82-7737-4357-9af8-9bfd7a21b042",
-    "created_at": "2026-12-08T21:05:00+09:00",
+    "created_at": "2026-12-08T12:05:00.000Z",
     "icon_path": "icons/33d80c82-7737-4357-9af8-9bfd7a21b042.jpg"
   },
   {
-    "schema_version": "1.0",
     "character_name": "セルヴ",
     "owner_name": "かたつむり",
     "gender": "男性",
@@ -2442,11 +2431,10 @@
       "#25272A"
     ],
     "id": "8f20ea98-b585-4671-8379-32d80c67b382",
-    "created_at": "2026-12-09T12:17:18+09:00",
+    "created_at": "2026-12-09T03:17:18.000Z",
     "icon_path": "icons/8f20ea98-b585-4671-8379-32d80c67b382.jpg"
   },
   {
-    "schema_version": "1.0",
     "character_name": "ヴェノ",
     "owner_name": "かたつむり",
     "gender": "男性",
@@ -2459,7 +2447,27 @@
       "#25272A"
     ],
     "id": "2ecbd30f-8dea-481a-9a2e-b12d2dc42e5f",
-    "created_at": "2026-12-09T12:17:18+09:00",
+    "created_at": "2026-12-09T03:17:18.000Z",
     "icon_path": "icons/2ecbd30f-8dea-481a-9a2e-b12d2dc42e5f.jpg"
+  },
+  {
+    "character_name": "胡 珊珊（フー シャンシャン）",
+    "owner_name": "さにむさん",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful 2D anime art style, delicate lineart, soft detailed shading,\n1girl, solo, cute anime girl, young girl, upper body, waist up, facing viewer, looking at viewer, centered composition,\nvery fair skin, pale porcelain skin, delicate facial features, petite build,\nsoft pastel dusty pink hair, pale rose pink hair, fluffy voluminous hair, medium length hair, straight full bangs, long face-framing sidelocks, curled outward side locks, wispy hair strands, two delicate ahoge strands,\nEXTREMELY IMPORTANT HAIRSTYLE: symmetrical twin braided loop hairstyle, two large symmetrical circular braided loops behind the head, oversized ring-shaped braided twin tails, hair braided into two large hollow circular loops on the left and right sides of the head, clearly visible open centers inside both hair loops, thick three-strand braids forming complete circular rings, braided hair curves outward from both sides of the head and loops back toward the head, large rounded braided hair rings, intricate interwoven braids, symmetrical loop-shaped hair silhouette, NOT ordinary braided buns, NOT solid round buns, NOT simple hanging braids,\ntwo red and black ribbon bows attached at the base of each braided loop, long red ribbon tails, long black ribbon tails, long straight white ribbon tassels hanging down beside the face,\nheterochromia, large expressive eyes, left eye lavender purple iris with a clearly visible solid white five-pointed star symbol in the center, right eye charcoal gray black iris with a clearly visible solid white five-pointed star symbol in the center, distinct white five-pointed stars inside both irises, crisp recognizable star symbols, glossy eyes, long black eyelashes, delicate lower eyelashes,\nsmall slightly open mouth, innocent expression, faint pink blush,\nwearing an elaborate traditional Chinese-inspired outfit, deep crimson red high-collar dress, ornate red brocade fabric, intricate floral damask patterns, sleeveless crimson red vest, luxurious gold embroidered decorations, gold-trimmed edges, elegant Chinese frog closures, three pairs of decorative golden knot buttons on the chest,\nlarge white frilled shoulder decorations, voluminous white long puff sleeves, wide flowing white sleeves, delicate white lace details,\ndeep crimson red waist sash, symmetrical ornate golden floral waist ornaments, intricate gold accessories, dangling decorative tassels, pale blue gemstones, long red skirt panels, white layered inner skirt,\nluxurious traditional Chinese-inspired costume, intricate ornamental details, elegant and delicate design,\nBACKGROUND: Kowloon Walled City inspired Hong Kong urban landscape, dense old Chinese cityscape, densely packed aging high-rise buildings, tightly clustered concrete buildings, narrow crowded alleyways, countless balconies, tangled electrical wires, overhead cables, crowded traditional Chinese storefronts, glowing red neon signs, colorful Chinese neon signage, hanging red lanterns, weathered concrete walls, air conditioning units mounted on building facades, densely layered architecture, mysterious East Asian cyberpunk atmosphere, nighttime cityscape, cinematic depth, intricate urban background details, warm red and golden neon lighting, atmospheric night scenery,\ncharacter in sharp focus, detailed background, cinematic composition",
+    "prompt_without_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful 2D anime art style, delicate lineart, soft detailed shading,\n\n1girl, solo, cute anime girl, young girl,\n\nvery fair skin, pale porcelain skin, delicate facial features, petite build,\n\nsoft pastel dusty pink hair, pale rose pink hair, fluffy voluminous hair, medium length hair, straight full bangs, long face-framing sidelocks, curled outward side locks, wispy hair strands, two delicate ahoge strands,\n\nEXTREMELY IMPORTANT HAIRSTYLE: symmetrical twin braided loop hairstyle, two large symmetrical circular braided loops behind the head, oversized ring-shaped braided twin tails, hair braided into two large hollow circular loops on the left and right sides of the head, clearly visible open centers inside both hair loops, thick three-strand braids forming complete circular rings, braided hair curves outward from both sides of the head and loops back toward the head, large rounded braided hair rings, intricate interwoven braids, symmetrical loop-shaped hair silhouette, NOT ordinary braided buns, NOT solid round buns, NOT simple hanging braids,\n\nheterochromia, large expressive eyes, left eye lavender purple iris with a clearly visible solid white five-pointed star symbol in the center, right eye charcoal gray black iris with a clearly visible solid white five-pointed star symbol in the center, distinct white five-pointed stars inside both irises, crisp recognizable star symbols, glossy eyes, long black eyelashes, delicate lower eyelashes,\n\nsmall slightly open mouth, innocent expression, faint pink blush",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "九龍の中華屋で働いている女の子。ほんわかしていて少しドジな性格。可愛らしい見た目と言動から中華屋の看板娘と可愛がられている。\n……が、本当の姿は九龍のマフィアである。九龍を拠点に置くマフィアの若頭で、中華屋に身を置き状態を隠しながら九龍の街を監視している。",
+    "image_colors": [
+      "#DCB4BC"
+    ],
+    "image_songs": [
+      "九龍ストレイドッグ/宮守文学",
+      "九龍レトロ/トーマ",
+      "孤独毒毒/syudou"
+    ],
+    "id": "73675c23-b633-4834-b2bc-47cb0bb7b2e0",
+    "created_at": "2026-12-09T07:17:16.429Z",
+    "icon_path": "icons/73675c23-b633-4834-b2bc-47cb0bb7b2e0.jpg"
   }
 ]
