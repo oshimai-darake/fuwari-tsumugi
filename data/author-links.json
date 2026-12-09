@@ -299,8 +299,8 @@
     "character_id": "c2c989c5-013d-4304-8016-a75b9c8a4df7",
     "character_name": "ノア・アルゼイン",
     "owner_name": "花粉症",
-    "status": "review",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
     "candidate_profile_ids": [
       "9ef56fd0-998d-40a9-9d43-acfd91844f84"
     ]
@@ -373,8 +373,8 @@
     "character_id": "00efe095-7191-41fc-829a-dc040829999f",
     "character_name": "黒峰 友都",
     "owner_name": "花粉症",
-    "status": "review",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
     "candidate_profile_ids": [
       "9ef56fd0-998d-40a9-9d43-acfd91844f84"
     ]
@@ -543,8 +543,8 @@
     "character_id": "515e49d1-3563-4015-b277-f89cce49510d",
     "character_name": "灰音(はいね)ねう",
     "owner_name": "花粉症",
-    "status": "review",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
     "candidate_profile_ids": [
       "9ef56fd0-998d-40a9-9d43-acfd91844f84"
     ]
