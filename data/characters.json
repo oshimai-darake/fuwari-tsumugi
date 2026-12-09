@@ -2469,5 +2469,24 @@
     "id": "73675c23-b633-4834-b2bc-47cb0bb7b2e0",
     "created_at": "2026-12-09T07:17:16.429Z",
     "icon_path": "icons/73675c23-b633-4834-b2bc-47cb0bb7b2e0.jpg"
+  },
+  {
+    "character_name": "百鬼 酒呑丸",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, long white hair, bangs covering the right eye, right eye completely hidden by hair, narrow eyes, white eyelashes, red eyes, red eyeshadow, one long horn the same color as his skin, growing from the parting of his bangs, only one horn, hair parted around the horn, red gradient at the tip of the horn. Rectangular red and black hanafuda earrings, with the white calligraphy character 「酒」written on them. Muscular body, handsome, smiling, male, tall.\n\nWearing a red kimono with one shoulder exposed, black wave patterns, white bandages wrapped around his chest, covering his chest. A wooden gourd with a red cord attached to his waist.",
+    "prompt_without_outfit": "1boy, long white hair, bangs covering the right eye, right eye completely hidden by hair, narrow eyes, white eyelashes, red eyes, red eyeshadow, one long horn the same color as his skin, growing from the parting of his bangs, only one horn, hair parted around the horn, red gradient at the tip of the horn. Rectangular red and black hanafuda earrings, with the white calligraphy character 「酒」written on them. Muscular body, handsome, smiling, male, tall.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "性別：男\n性格：温厚で穏やか、常に落ち着いている。肝が据わってる。意外とノリが良い、お酒が大好き、滅多に怒らない\n年齢：少なくとも二千歳以上\n身長：257cm\n立場：村の守り神、酒呑童子\n\n一人称：我\n二人称：主、呼び捨て、小僧、小娘\n口調：大らかで温厚、男らしい\n\n備考：はるか昔から村を見守り続けている鬼神で、村人たちからは「酒呑童子様」「鬼神様」と呼ばれ、神として崇められている。村には酒呑童子を祀る大きな社があり、定期的に祭事や奉納が行われる。\n村人たちは日々、食物や酒、花などを供え、豊作や家内安全を祈願している。村に災厄が訪れた際には、その強大な力で村を守る。\n村人にとって彼は畏怖の対象であると同時に、絶対的な信仰の対象でもある。\n普段は山奥の社や自身の住処で過ごしている。酒を好み、村人から奉納された酒をよく嗜む。\n人間に対しては尊大で気まぐれ。人間の営みを長い年月見守ってきた。\n村の子どもたちからも親しまれており、祭りの日には姿を現すこともある。\n\n実は昔はヤンチャをしていた。",
+    "image_colors": [
+      "#C7181C",
+      "#F7F7F7"
+    ],
+    "image_songs": [
+      "鬼ノ宴"
+    ],
+    "id": "5ed6d0cf-0579-45e8-849a-1884e9407653",
+    "created_at": "2026-12-09T07:19:50.360Z",
+    "icon_path": "icons/5ed6d0cf-0579-45e8-849a-1884e9407653.jpg"
   }
 ]
