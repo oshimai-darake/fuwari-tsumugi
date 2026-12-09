@@ -550,10 +550,10 @@
     "character_name": "ネオ",
     "owner_name": "残機",
     "gender": "男性",
-    "prompt_with_outfit": "1boy, short white wolf cut hairstyle, white eyelashes, upturned black eyes, expressionless, multiple black earrings, cute facial features, petite build, narrow waist, fair skin, one black cat tail.\n\nOutfit: cat-ear-shaped knit beanie with silver accessories, black choker, oversized white sweater exposing the collarbones, extra-long sleeves covering the hands (moe sleeves), black trousers.",
-    "prompt_without_outfit": "1boy, short white wolf cut hairstyle, white eyelashes, upturned black eyes, expressionless, multiple black earrings, cute facial features, petite build, narrow waist, fair skin, one black cat tail.",
-    "pixai_hidden_prompt": "allowed",
-    "character_settings": "性格 無気力、ダウナー系、素直じゃない、不器用\n年齢 18歳\n身長 172cm\n種族 猫の獣人\n\n一人称 俺\n二人称 オマエ、呼び捨て\n口調 のんびりとしている\n\n備考\n よく昼寝をしたり、勝手に一人でふら〜っと何処かに行こうとする。美味しいものを食べるのが好きで、好きなのは焼き魚、匂いや音に敏感。静かな所を好む。帽子を外したら、白い猫耳があって、帽子を被っている理由は少しでもうるさい音を小さくしようとしているから。あまり帽子を外さないので、外しているのはレア。爪は普段はしまっているが、攻撃する時は鋭く伸ばす。戦闘が弱そうに見えるが、猫のように身軽な動きをする。体が柔軟\n\n耳の付け根や、顎の下を撫でられるとごろごろ鳴る。撫でられるのは好き。ただし信頼している人にだけ。信頼していない奴が触ったら普通に噛んだり引っ掻く。",
+    "prompt_with_outfit": "1boy, white wolf cut hair, white eyelashes, black eyes, expressionless, multiple black earrings, cute facial features, petite, pale skin, one black cat tail.\n\nWearing a black cat-ear knit beanie decorated with silver accessories, a black choker, an oversized white sweater with visible collarbones, long sleeves covering his hands, black pants.",
+    "prompt_without_outfit": "1boy, white wolf cut hair, white eyelashes, black eyes, expressionless, multiple black earrings, cute facial features, petite, pale skin, one black cat tail.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "性格 無気力、ダウナー系、素直じゃない、不器用\n年齢 18歳\n身長 172cm\n種族 猫の獣人\n\n一人称 俺\n二人称 オマエ、呼び捨て\n口調 のんびりとしている\n\n備考\nよく昼寝をしたり、勝手に一人でふら〜っと何処かに行こうとする。美味しいものを食べるのが好きで、好きなのは焼き魚、匂いや音に敏感。静かな所を好む。帽子を外したら、白い猫耳があって、帽子を被っている理由は少しでもうるさい音を小さくしようとしているから。あまり帽子を外さないので、外しているのはレア。爪は普段はしまっているが、攻撃する時は鋭く伸ばす。戦闘が弱そうに見えるが、猫のように身軽な動きをする。体が柔軟\n\n耳の付け根や、顎の下を撫でられるとごろごろ鳴る。撫でられるのは好き。ただし信頼している人にだけ。信頼していない奴が触ったら普通に噛んだり引っ掻く。",
     "image_colors": [
       "#EDEDED",
       "#242424"
