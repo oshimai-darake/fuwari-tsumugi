@@ -1204,5 +1204,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "dadb3c6a-35b3-4d7c-ab7e-aa3168442c71",
+    "character_name": "トルシュ･ルーク",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
   }
 ]
