@@ -1196,5 +1196,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5ed6d0cf-0579-45e8-849a-1884e9407653",
+    "character_name": "百鬼 酒呑丸",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
