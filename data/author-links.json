@@ -1188,5 +1188,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "73675c23-b633-4834-b2bc-47cb0bb7b2e0",
+    "character_name": "胡 珊珊（フー シャンシャン）",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
   }
 ]
