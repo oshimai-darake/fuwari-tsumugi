@@ -2522,5 +2522,23 @@
     "id": "1bb55c30-493d-4af1-ab0c-cabaeeef5a2b",
     "created_at": "2026-12-09T11:09:16.735Z",
     "icon_path": "icons/1bb55c30-493d-4af1-ab0c-cabaeeef5a2b.jpg"
+  },
+  {
+    "character_name": "夜凪（よなぎ）",
+    "owner_name": "さにむさん",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful 2D anime art style, delicate lineart, detailed shading, dark fantasy, gothic atmosphere,\n\n1boy, solo, adult male, handsome young man, beautiful bishounen, 25 years old appearance, full body character illustration, entire body visible from head to toe, standing, upright posture, natural relaxed standing pose, facing viewer, looking at viewer, centered composition,\n\ntall slender physique, graceful long limbs, narrow shoulders, elegant body proportions,\n\ntranslucent pale icy blue-white skin, short messy dark indigo blue hair, tousled short hair, fluffy uneven hair strands,\n\nlarge pointed hound ears, dark indigo blue canine ears, short fluffy fur, triangular dog ears on top of head, clearly visible canine ears,\n\ndeep dark navy blue eyes, narrow vertical slit pupils, crescent-shaped narrowed eyes, sinister cheerful expression, wide mischievous grin, sharp teeth, manic smile, predatory gaze,\n\nwearing a long black coat, black high-neck turtleneck, dark fitted trousers, black boots, elegant dark clothing, long coat hanging naturally,\n\nlong elegant fingers, unusually long sharp black claws, subtle inhuman anatomy, hands relaxed at his sides, eerie supernatural presence,\n\nfaint blue-black mist, angular shadows, unsettling atmosphere, dark minimalist background, cinematic lighting, highly detailed character design",
+    "prompt_without_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful 2D anime art style, delicate lineart, detailed shading, dark fantasy, gothic atmosphere,\n\n1boy, solo, adult male, handsome young man, beautiful bishounen, 25 years old appearance,\n\ntall slender physique, graceful long limbs, narrow shoulders, elegant body proportions,\n\ntranslucent pale icy blue-white skin, short messy dark indigo blue hair, tousled short hair, fluffy uneven hair strands,\n\nlarge pointed hound ears, dark indigo blue canine ears, short fluffy fur, triangular dog ears on top of head, clearly visible canine ears,\n\ndeep dark navy blue eyes, narrow vertical slit pupils, crescent-shaped narrowed eyes, sinister cheerful expression, wide mischievous grin, sharp teeth, manic smile, predatory gaze,\n\nlong elegant fingers, unusually long sharp black claws, subtle inhuman anatomy, eerie supernatural presence",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "- 名前：夜凪（よなぎ）\n- 性別：男性\n- 外見年齢：25歳前後\n- 身長：約185cm\n- モチーフ：ティンダロスの猟犬\n- 種族：人ならざる超常の存在\n\n## 外見\n- 体格：長身で細身。手足が長く、しなやかで優雅な体つき。\n- 肌：透き通るような青白い肌。\n- 髪：暗い藍色の短髪。無造作で、少し跳ねたくせ毛。\n- 瞳：深い濃紺。瞳孔は細長い縦型。\n- 表情：目を三日月形に細め、楽しそうに口元を大きく歪めて笑う。鋭い歯が覗く、捕食者のような笑み。\n- 耳：頭頂部に生えた大きな三角形の犬耳。暗い藍色で、短い毛に覆われている。\n- 手：指が長く、指先には鋭く黒い爪が生えている。\n\n## 服装\n- 黒いロングコート\n- 黒いハイネックのタートルネック\n- 暗色の細身のズボン\n- 黒いブーツ\n\n全体的に装飾を抑えた、シンプルで暗い印象の服装。\n\n## 性格\n- 狂気的で執着心が強い。\n- 皮肉屋で、人間をからかうことが大好き。\n- 人間を獲物として認識している。\n- 相手が怯えたり、逃げ惑ったりする様子を楽しむ。\n- 追い詰めることそのものを娯楽としている。\n- 獲物に対して同情や躊躇を抱かない。\n- 常に楽しそうに笑いながら、人を挑発する。",
+    "image_colors": [
+      "#20243F"
+    ],
+    "image_songs": [
+      "# 林檎と柘榴 / 栗山夕璃"
+    ],
+    "id": "e2d71544-0844-4b51-9314-b7a81156a585",
+    "created_at": "2026-12-10T04:00:44.105Z",
+    "icon_path": "icons/e2d71544-0844-4b51-9314-b7a81156a585.jpg"
   }
 ]
