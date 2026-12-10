@@ -1252,5 +1252,13 @@
     "status": "confirmed",
     "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "cc8821b3-d5e3-42f8-a95b-940986ab9f03",
+    "character_name": "ルナ",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
   }
 ]
