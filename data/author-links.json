@@ -1220,5 +1220,13 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e2d71544-0844-4b51-9314-b7a81156a585",
+    "character_name": "夜凪（よなぎ）",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
   }
 ]
