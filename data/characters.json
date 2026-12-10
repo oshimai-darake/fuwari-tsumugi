@@ -2567,7 +2567,12 @@
     "prompt_with_outfit": "1boy, long blue hair, high ponytail, tightly tied with a white cloth, center-parted bangs covering the left eye, black left eye, pale blue right eye, heterochromia, expressionless, one black mole under the right eye, handsome, cool appearance.\n\nThe lower half of his face is covered with a black cloth mask. Wearing a black ninja outfit, black tattsuke-hakama pants, black arm guards. A black scabbard at his waist.",
     "prompt_without_outfit": "1boy, long blue hair, high ponytail, tightly tied with a white cloth, center-parted bangs covering the left eye, black left eye, pale blue right eye, heterochromia, expressionless, one black mole under the right eye, handsome, cool appearance.",
     "pixai_hidden_prompt": "allowed",
-    "character_settings": "",
+    "character_settings": "仕事の時は切り替えるように真面目でクール、淡々としているが、オフの時はめんどくさがり屋でのらりくらりとしており、ノリが良く、同期に向かってピースをしたりする。\n\n優秀な忍者。毒や催眠も出来て、一番得意な武器は刀。基本的に自分のことは使い捨ての駒と思って生きており、自分の命を軽視する傾向がある。死生観と倫理観が欠落している。好きな食べ物は三色団子",
+    "image_colors": [
+      "#2242BD",
+      "#D5F1F5",
+      "#1A1A1A"
+    ],
     "id": "50848ae4-d335-4ef2-b696-c677afb0643d",
     "created_at": "2026-12-10T04:57:32.441Z",
     "icon_path": "icons/50848ae4-d335-4ef2-b696-c677afb0643d.jpg"
