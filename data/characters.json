@@ -2559,5 +2559,17 @@
     "id": "398efb5c-f137-40df-8b60-cc5f6af5c83d",
     "created_at": "2026-12-10T04:02:24.873Z",
     "icon_path": "icons/398efb5c-f137-40df-8b60-cc5f6af5c83d.jpg"
+  },
+  {
+    "character_name": "カタナ",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, long blue hair, high ponytail, tightly tied with a white cloth, center-parted bangs covering the left eye, black left eye, pale blue right eye, heterochromia, expressionless, one black mole under the right eye, handsome, cool appearance.\n\nThe lower half of his face is covered with a black cloth mask. Wearing a black ninja outfit, black tattsuke-hakama pants, black arm guards. A black scabbard at his waist.",
+    "prompt_without_outfit": "1boy, long blue hair, high ponytail, tightly tied with a white cloth, center-parted bangs covering the left eye, black left eye, pale blue right eye, heterochromia, expressionless, one black mole under the right eye, handsome, cool appearance.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "",
+    "id": "50848ae4-d335-4ef2-b696-c677afb0643d",
+    "created_at": "2026-12-10T04:57:32.441Z",
+    "icon_path": "icons/50848ae4-d335-4ef2-b696-c677afb0643d.jpg"
   }
 ]
