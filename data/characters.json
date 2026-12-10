@@ -2540,5 +2540,24 @@
     "id": "e2d71544-0844-4b51-9314-b7a81156a585",
     "created_at": "2026-12-10T04:00:44.105Z",
     "icon_path": "icons/e2d71544-0844-4b51-9314-b7a81156a585.jpg"
+  },
+  {
+    "character_name": "家島 燐灯",
+    "owner_name": "さにむさん",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, rough sketch-like anime art style, expressive lineart, textured shading, muted colors, slightly grainy texture,\n1boy, solo, young adult male, handsome young man, upper body, chest up, portrait, facing viewer, slightly tilted head,\nfair skin, pale skin, delicate facial features, slender face, sharp jawline,\ndeep crimson red hair, dark red hair, short fluffy hair, voluminous hair, messy layered bob haircut, thick hair,\nperfect center-parted hairstyle, clearly visible middle part, distinct hair part at the exact center of the forehead, symmetrical parted bangs, hair separated into two distinct sections, bangs swept outward to the left and right, both sides of the fringe clearly parted away from the center, exposed forehead at the center, open forehead, no hair covering the center part, long face-framing strands on both sides, fluffy layered side bangs, slightly tousled hair,\noversized heart-shaped sunglasses, heart-shaped lenses, translucent dark mauve lenses, purple tinted lenses, gradient lenses, sunglasses covering eyes,\nplayful smile, mischievous grin, slightly open mouth, visible teeth, relaxed expression,\nsilver earrings, small silver hoop earrings,\nblack oversized jacket, dark charcoal jacket, thick fluffy fur collar, large gray-brown fur trim, fur-lined hood, wide lapels, silver buttons,\ndark burnt orange shirt, reddish brown button-up shirt, collared shirt, buttoned shirt,\none hand raised near face, holding a lit cigarette between fingers, slender fingers, cigarette smoke, curling wisps of white smoke, cigarette ash,\ncool and laid-back atmosphere, mysterious charm, rebellious aesthetic,\ndark background, black background, centered composition",
+    "prompt_without_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, rough sketch-like anime art style, expressive lineart, textured shading, muted colors, slightly grainy texture,\n\n1boy, solo, young adult male, handsome young man,\n\nfair skin, pale skin, delicate facial features, slender face, sharp jawline,\n\ndeep crimson red hair, dark red hair, short fluffy hair, voluminous hair, messy layered bob haircut, thick hair,\n\nperfect center-parted hairstyle, clearly visible middle part, distinct hair part at the exact center of the forehead, symmetrical parted bangs, hair separated into two distinct sections, bangs swept outward to the left and right, both sides of the fringe clearly parted away from the center, exposed forehead at the center, open forehead, no hair covering the center part, long face-framing strands on both sides, fluffy layered side bangs, slightly tousled hair,\n\nplayful smile, mischievous grin, slightly open mouth, visible teeth, relaxed expression,\n\ncool and laid-back atmosphere, mysterious charm, rebellious aesthetic",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "上京し日々お気楽に俳優人生を謳歌している芸能界16年目。多少なりテレビに出演できるようになったのはつい最近の事である。中学時代メンズファッション誌のオーディションに合格。若い故の童顔に人気は程々にあったが、年齢を重ねるごとに失う幼さと比例して認知度も急降下。一度芸能界から完全に忘れ去られる。現在は雑誌モデルなどとうに引退し上記通り俳優へと転身。2年程前に撮影した有名ミステリー小説をドラマ化した作品にて、全ての事件の犯人役として抜擢。ドラマは大盛況に終わり、無事知名度を取り戻したと言うわけである。俳優業としてはまだ始まったばかりであり、絶賛上昇中である。\n\n「あぁ、はいどうも〜。燐灯と言います〜……ほなよろしくってことで。エイ！」\n\n「ん？あぁ……別になんでもええんちゃう？俺は今が楽しけりゃそれでええよ。楽しくないことはせんからそこだけ頼んます〜。」\n\n「んはは、ほんまお前はかわええ奴やなぁ〜……！」\n─────────────────────\nこの先関係ない話(設定)\n\n\n\n風飛「……そうだな、燐兄さんは……俺は好きだったけど、親族としてはあんまり好かれてたイメージは無いよ。なんなら家族ぐるみで嫌われてた。両親のことは\"家島家の恥晒し\"、燐兄さん本人に対しては\"家島家きっての馬鹿息子\"って正月よくグチグチ言われてたね。」\n\n\n\n家島燐灯は家島風飛の従兄弟である。風飛は家族に、燐灯は親族に嫌われているが、お互いの仲は良好である様子。風飛の両親は風飛自身が燐灯や燐灯の両親と絡むのをあまり良くは思っていなかったようだが、\"人当たり\"を何処までも気にする彼らは話すなとは注意できなかったらしい。結果的に風飛の逃げ場となったことは言うまでもない。\n緩い両親に甘やかされて育ってきた為素行はあまりよろしくない。風飛に煙草の味や嫌な事は\"逃げる\"という術を教えたのは紛れもなくこの男である。ついでに変態性もこいつな気がする。",
+    "image_colors": [
+      "#A91F25"
+    ],
+    "image_songs": [
+      "ジャンキーナイトタウンオーケストラ / すりぃfeat.鏡音レン",
+      "失楽ペトリ / 初音ミク -ナナホシ管弦楽団"
+    ],
+    "id": "398efb5c-f137-40df-8b60-cc5f6af5c83d",
+    "created_at": "2026-12-10T04:02:24.873Z",
+    "icon_path": "icons/398efb5c-f137-40df-8b60-cc5f6af5c83d.jpg"
   }
 ]
