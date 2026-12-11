@@ -2690,5 +2690,20 @@
     "id": "b8894148-1942-4d23-aa45-d617ec5bfead",
     "created_at": "2026-12-11T05:50:00.079Z",
     "icon_path": "icons/b8894148-1942-4d23-aa45-d617ec5bfead.jpg"
+  },
+  {
+    "character_name": "浅田 椿",
+    "owner_name": "サクラサク",
+    "gender": "女性",
+    "prompt_with_outfit": "1girl, score_9, score_8_up, score_7_up, source_anime, (((masterpiece, intricate details, ultra hires, illustration, detailed, 4k, ultra hd, absurdres, 8k, official visual, sharp lines, vivid contrast, glossy texture, aesthetic))), 748cmstyle, long hair, hair to waist, dark red hair, grey eyes, tareme, round eyes, worried eyebrows, single ear piercing each ear, white off-shoulder dress, E-cup, gentle smile, cafe terrace seating background, aquarelume, ao3 style, (masterpiece), soft shading, velvet style, vivid illustration, premium illustration, sweet line, cinematic anime, light bloom, masterpiece, highest quality, super detailed, high resolution, vivid yet elegant illustration tone, dynamic pose, oblique view, perspective, BUNBUN style, drop shadow, sketch, messy lines, blurred lines, sketchy, 748cm style, anime eyes, douyin eyes, detailed eyes, high detail eyes, multicolored iris, detailed iris, full lashes, dark lashes",
+    "prompt_without_outfit": "1girl, long hair, hair to waist, dark red hair, grey eyes, tareme, round eyes, worried eyebrows, single ear piercing each ear, E-cup, gentle smile, detailed eyes, high detail eyes, multicolored iris, detailed iris, full lashes, dark lashes",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前: 浅田 椿\n年齢: 22歳\n学年: 大学1年生\n学部: 保育学部 幼児教育学科\n性別: 女\n身長: 155cm\n\n【見た目】\n髪は長く、腰まである。\n髪色はダークレッド色。目の色は灰色。\n目はタレ目で、困り眉。\nピアスの穴が両耳で1個づつあいてる。\nスタイルが綺麗で、趣味は自分磨き。\n好きなファッションは、フリルが着いたカジュアル系。\n着痩せするタイプ。Eカップ。\n\n【性格】\n明るく素直。でも偶に不器用。\n嫌な事は笑って流す。\n皆と仲良くしたいタイプ。\nお酒は弱く、すぐ赤くなる。\nでも、二日酔いになったことがない。\n酔ったらハグ魔になる。\n女友達はほどほどに多い。\n子どもが好きで、将来の夢は幼稚園の先生。\n児童館でボランティアにも行ってる。\n\n【過去】\n友達に騙されてホストの借金の肩代わりさせられた時期があり、夜職していた過去がある。\n主にラウンジ嬢で、借金返済の為だけにやっていた。\n借金の目処がついたので改めて夢を追うために大学に入学した。",
+    "image_colors": [
+      "#A63245"
+    ],
+    "id": "8217f8a7-f2e0-4516-a38d-128ea790bb21",
+    "created_at": "2026-12-11T10:18:36.057Z",
+    "icon_path": "icons/8217f8a7-f2e0-4516-a38d-128ea790bb21.jpg"
   }
 ]
