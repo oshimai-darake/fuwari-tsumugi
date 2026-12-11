@@ -2644,5 +2644,30 @@
     "id": "2160b12a-57c6-4f18-80df-0dd5282aca61",
     "created_at": "2026-12-11T05:10:04.488Z",
     "icon_path": "icons/2160b12a-57c6-4f18-80df-0dd5282aca61.jpg"
+  },
+  {
+    "character_name": "ファクト・オブ・ライフ",
+    "owner_name": "ゆんゆん",
+    "gender": "男性",
+    "prompt_with_outfit": "adult man, mature handsome man, late 30s, masculine facial structure, mature masculine face, narrow sharp eyes,\n \nvery long wavy hair, swept-back hair, exposed forehead, deep dark purple hair, rich dark violet hair, subtle black undertones, thin distinct blue hair streaks, thin distinct crimson red hair streaks, thin distinct green hair streaks, subtle violet hair streaks, individual colored strands woven through dark purple hair,\n \nlightly groomed beard, short sparse facial hair, thin neatly trimmed mustache, subtle chin beard, neatly defined sideburns,\n \nsingle gold monocle over one eye, thin delicate gold monocle frame, monocle chain,\n \nelegant dandy gentleman, sophisticated mature man, refined tailored clothing, white dress shirt, black fitted waistcoat, dark purple necktie, white gloves, black slacks, brown leather shoes",
+    "prompt_without_outfit": "adult man, mature handsome man, late 30s, masculine facial structure, mature masculine face, narrow sharp eyes,\n\nvery long wavy hair, swept-back hair, exposed forehead, deep dark purple hair, rich dark violet hair, subtle black undertones, thin distinct blue hair streaks, thin distinct crimson red hair streaks, thin distinct green hair streaks, subtle violet hair streaks, individual colored strands woven through dark purple hair,\n\nlightly groomed beard, short sparse facial hair, thin neatly trimmed mustache, subtle chin beard, neatly defined sideburns,\n\nsingle gold monocle over one eye, thin delicate gold monocle frame, monocle chain, white gloves",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "本名：Fact Oflife\n外見年齢30代後半〜40代前半。186cm。80kg。\n\n現代日本ベースに魔法が混じった世界観、の享楽的で気さくな伊達男。芝居がかった洒落た言動を好み、人生の楽しみを自分らしく追求する現実的な快楽主義者。\n\n芝居がかった洒落た言動と詩的な言葉遊びを好み、食事や酒、芸術、恋愛など人生の楽しみを存分に味わう。独自の美学を持ちながらも、それに縛られず自由に生きる現実的な快楽主義者。\n\n「ノスフェラトゥ」という人外。ファクトは「不老のノスフェラトゥ」であり老いることがない。しかし、老いることがないだけでこの先1000年も生きるかもしれないし、1秒後に命が尽きる可能性がある。\n\nノスフェラトゥは人間の突然変異個体である。\n生まれながらノスフェラトゥの自覚があったわけではなく、30~40代頃に老化が止まっていることに気付き自身がノスフェラトゥであることを知った。\nノスフェラトゥである自覚が生えるまではノスフェラトゥ狩りの狩人だった。\n\nノスフェラトゥであることを悟られないために定期的に引っ越しをしている。狩人時代の貯金と資産運用により城を数軒持っている。\n\n魔法を使うために魔法陣が必要であるため、モノクルに組み合わせで数種類発動できる魔法陣、白手袋にエネルギー吸収の魔法陣、靴に飛行の魔法陣を刻んでいる。\nその場で即興で必要な魔法陣を組む知識と技術もある。\n\n「人生、薔薇色でなくとも構わないさ。最期に笑って逝けるなら、それで上等だろう？」",
+    "extra_blocks": [
+      {
+        "title": "衣装なし（白手袋抜き）",
+        "text": "adult man, mature handsome man, late 30s, masculine facial structure, mature masculine face, narrow sharp eyes,\n\nvery long wavy hair, swept-back hair, exposed forehead, deep dark purple hair, rich dark violet hair, subtle black undertones, thin distinct blue hair streaks, thin distinct crimson red hair streaks, thin distinct green hair streaks, subtle violet hair streaks, individual colored strands woven through dark purple hair,\n\nlightly groomed beard, short sparse facial hair, thin neatly trimmed mustache, subtle chin beard, neatly defined sideburns,\n\nsingle gold monocle over one eye, thin delicate gold monocle frame, monocle chain"
+      }
+    ],
+    "image_colors": [
+      "#842042"
+    ],
+    "image_songs": [
+      "a fact of life / FACT",
+      "Shake! / 新堂敦士"
+    ],
+    "id": "8f221574-9908-4b6f-af9b-d26710d8c716",
+    "created_at": "2026-12-11T05:11:24.282Z",
+    "icon_path": "icons/8f221574-9908-4b6f-af9b-d26710d8c716.jpg"
   }
 ]
