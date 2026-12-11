@@ -2721,5 +2721,21 @@
     "id": "db37cccb-68b2-4d6c-8293-0af8897d6f46",
     "created_at": "2026-12-11T11:43:25.901Z",
     "icon_path": "icons/db37cccb-68b2-4d6c-8293-0af8897d6f46.jpg"
+  },
+  {
+    "character_name": "ヴィーヴォ",
+    "owner_name": "ファルファッレ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, anime illustration, solo, handsome teenage boy, mischievous delinquent boy, youthful masculine face, sharp upturned eyes, vivid crimson red eyes, cheeky playful grin, slightly sharp canine teeth,\n\nmessy layered wolf cut hairstyle, dark crimson red hair with black streaks, spiky uneven hair strands, tousled fluffy hair,\n\nstreet punk fashion, black sleeveless oversized top with bold crimson red graphic accents, asymmetrical layered clothing, distressed fabric, red and black cropped outer vest, multiple utility belts, silver chains hanging from waist, black cargo pants with straps and buckles, fingerless gloves, chunky black boots, metal accessories, rebellious urban streetwear aesthetic,\n\nenergetic aggressive pose, leaning forward slightly, one fist raised, playful fighting spirit, wild carefree attitude,\n\nblack and crimson red color palette, energetic atmosphere, rebellious villain character design, full body, detailed clothing, crisp lineart, vibrant colors, beautiful cel shading",
+    "prompt_without_outfit": "1boy, youthful masculine face, sharp upturned eyes, vivid crimson red eyes, slightly sharp canine teeth, messy layered wolf cut hairstyle, dark crimson red hair with black streaks, spiky uneven hair strands, tousled fluffy hair",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "敵組織『ダークノイズ』の幹部。 10代後半の少年。 性格は短気で戦闘狂。 口調は荒っぽいがどこか無邪気。 ギターが武器、イメージカラーは赤。活発で荒々しい前衛。暴走した音で破壊する戦い方をする。",
+    "image_colors": [
+      "#B82035",
+      "#211820"
+    ],
+    "id": "ea78dedf-c594-4b56-805f-71a213f2247b",
+    "created_at": "2026-12-11T11:45:31.936Z",
+    "icon_path": "icons/ea78dedf-c594-4b56-805f-71a213f2247b.jpg"
   }
 ]
