@@ -2615,5 +2615,34 @@
     "id": "cc8821b3-d5e3-42f8-a95b-940986ab9f03",
     "created_at": "2026-12-10T07:03:52.437Z",
     "icon_path": "icons/cc8821b3-d5e3-42f8-a95b-940986ab9f03.jpg"
+  },
+  {
+    "character_name": "タフ",
+    "owner_name": "ゆんゆん",
+    "gender": "男性",
+    "prompt_with_outfit": "rugged handsome mature man, masculine mature face, strong jawline, thick eyebrows, deep-set dark eyes, intense piercing gaze, stern expression,\n \ntan skin, dark brown shoulder-length hair, medium-long shaggy layered haircut, long face-framing bangs reaching the jawline, jaw-length front hair strands, long wispy bangs framing the face, naturally wavy hair, loose irregular waves, natural coarse hair texture, outward-flaring layers, wide triangular hair silhouette, voluminous sides, messy tousled hair, uneven layered ends, loose strands, messy fringe,\n \nfull thick dark beard, rugged stubble, facial scars, scar across forehead, scar on cheek,\n \nmuscular broad shoulders, muscular arms,\n \nblack leather biker jacket with full-length sleeves covering both arms, open black leather jacket, black shirt underneath, clearly visible shirt collar and neckline, fully covered chest and torso, worn black leather, silver zippers, metal buckles,\n \nblack leather pants, black leather shoes,\n \nsilver rings, layered silver necklaces,\n \nheavily tattooed man, dense intricate blackwork tattoos, dark ornamental tattoos, tribal patterns, gothic filigree, permanent realistic black ink tattoos covering both arms, hands, fingers, neck, chest, shoulders, collarbones, torso, abdomen and back, detailed tattoo designs following muscle contours, tattooed skin except face,\n \nmature masculine appearance, rugged intimidating presence",
+    "prompt_without_outfit": "rugged handsome mature man, masculine mature face, strong jawline, thick eyebrows, deep-set dark eyes, intense piercing gaze, stern expression,\n \ntan skin, dark brown shoulder-length hair, medium-long shaggy layered haircut, long face-framing bangs reaching the jawline, jaw-length front hair strands, long wispy bangs framing the face, naturally wavy hair, loose irregular waves, natural coarse hair texture, outward-flaring layers, wide triangular hair silhouette, voluminous sides, messy tousled hair, uneven layered ends, loose strands, messy fringe,\n \nfull thick dark beard, rugged stubble, facial scars, scar across forehead, scar on cheek,\n \nmuscular broad shoulders, muscular arms,\n \nheavily tattooed man, dense intricate blackwork tattoos, dark ornamental tattoos, tribal patterns, gothic filigree, permanent realistic black ink tattoos covering both arms, hands, fingers, neck, chest, shoulders, collarbones, torso, abdomen and back, detailed tattoo designs following muscle contours, tattooed skin except face,\n \nmature masculine appearance, rugged intimidating presence",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "本名：常磐 剛(ときわ つよし)\n38歳。190cm。120kg。粗野で豪快な雰囲気を漂わせる不器用な人。\n現代ベースにヒーローを入れた世界観、のヒーロー紛いのヴィジランテ。\n尽きない精神力でどれだけ殴られても立ち上がるのが名前の由来。屈強な体格と無数の傷跡を持ち、全身をカバータトゥーが覆う。\n\nチェーンスモーカー。カッコつけてスキットルでウィスキーを飲んでいるが下戸。\n考え事をする時にZippoの蓋を開閉する癖がある。",
+    "extra_blocks": [
+      {
+        "title": "XL用プロンプト",
+        "text": "rugged handsome mature man, distinctly middle-aged man, late 30s to early 40s, masculine facial features, broad masculine face, horizontally balanced facial proportions, square jawline, broad chin, full cheeks, prominent cheekbones, heavy brow ridge, deep-set dark eyes, thick eyebrows, broad nose, intense piercing gaze, slightly hooded eyes,\n \ndeep forehead creases, pronounced nasolabial folds, weathered leathery skin, visible age-related skin texture, tan skin,\n \ndark brown fluffy short men's hairstyle, thick dense hair, voluminous rounded silhouette, naturally wavy hair, loose soft curls, airy tousled texture, fluffy uneven fringe, short sides and back, hair ending above the collar, rounded fluffy layers, irregular outward flicks,\n \nfull thick dark beard, rugged stubble, facial scars, scar across forehead, scar on cheek,\n \nmuscular broad shoulders, thick neck, muscular arms, powerful masculine physique, solid muscular build,\n \nblack long-sleeved leather biker jacket, structured leather jacket, wide notched lapels, full-length leather sleeves, worn black leather, silver zippers, metal buckles, black fitted crew-neck shirt underneath, visible black shirt collar, shirt covering chest and abdomen, layered clothing, partially unzipped jacket,\n \nblack leather pants, black leather shoes,\n \nsilver rings, layered silver necklaces,\n \nheavily tattooed man, dense intricate blackwork tattoos, dark ornamental tattoos, tribal patterns, gothic filigree, realistic healed black ink tattoos covering both arms, hands, fingers, neck, chest, shoulders, collarbones, torso, abdomen and back, intricate tattoo designs following muscle contours, tattoos covering all visible skin except face, scars beneath tattoos, tattoos covering old scars"
+      },
+      {
+        "title": "衣装なしXL用プロンプト",
+        "text": "rugged handsome mature man, distinctly middle-aged man, late 30s to early 40s, masculine facial features, broad masculine face, horizontally balanced facial proportions, square jawline, broad chin, full cheeks, prominent cheekbones, heavy brow ridge, deep-set dark eyes, thick eyebrows, broad nose, intense piercing gaze, slightly hooded eyes,\n \ndeep forehead creases, pronounced nasolabial folds, weathered leathery skin, visible age-related skin texture, tan skin,\n \ndark brown fluffy short men's hairstyle, thick dense hair, voluminous rounded silhouette, naturally wavy hair, loose soft curls, airy tousled texture, fluffy uneven fringe, short sides and back, hair ending above the collar, rounded fluffy layers, irregular outward flicks,\n \nfull thick dark beard, rugged stubble, facial scars, scar across forehead, scar on cheek,\n \nmuscular broad shoulders, thick neck, muscular arms, powerful masculine physique, solid muscular build,\n \nheavily tattooed man, dense intricate blackwork tattoos, dark ornamental tattoos, tribal patterns, gothic filigree, realistic healed black ink tattoos covering both arms, hands, fingers, neck, chest, shoulders, collarbones, torso, abdomen and back, intricate tattoo designs following muscle contours, tattoos covering all visible skin except face, scars beneath tattoos, tattoos covering old scars"
+      }
+    ],
+    "image_colors": [
+      "#000000",
+      "#432F2F"
+    ],
+    "image_songs": [
+      "Another One Bites the Dust / Queen (邦題：地獄へ道づれ)"
+    ],
+    "id": "2160b12a-57c6-4f18-80df-0dd5282aca61",
+    "created_at": "2026-12-11T05:10:04.488Z",
+    "icon_path": "icons/2160b12a-57c6-4f18-80df-0dd5282aca61.jpg"
   }
 ]
