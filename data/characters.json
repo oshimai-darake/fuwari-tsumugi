@@ -2705,5 +2705,21 @@
     "id": "8217f8a7-f2e0-4516-a38d-128ea790bb21",
     "created_at": "2026-12-11T10:18:36.057Z",
     "icon_path": "icons/8217f8a7-f2e0-4516-a38d-128ea790bb21.jpg"
+  },
+  {
+    "character_name": "ラルゴ",
+    "owner_name": "ファルファッレ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, anime illustration, 1boy, solo, full body, standing, front view,\n\nhandsome young man, early twenties, androgynous, tall, slender, pale skin,\n\nmidnight blue hair, medium hair, layered hair, soft flowing hair, side-swept bangs, hair over one eye, pale blue eyes, light smirk, cold expression,\n\nluxurious navy blue tuxedo jacket, elegant blue satin shawl lapels, intricate silver embroidery along the lapels and jacket edges, delicate ornamental patterns, navy waistcoat with decorative silver buttons, black dress shirt, sapphire blue necktie, ornate blue gemstone lapel pin, layered silver chain brooch, decorative silver shoulder chains, elegant embroidered cuffs, silver cufflinks, subtle blue gemstone accents, fitted black trousers, tailored waist, decorative silver waist chain, polished black dress shoes,\n\nrefined aristocratic fashion, elegant gothic details, sophisticated luxury, intricate costume design, balanced blue and black color scheme, intimidating aristocratic presence,\n\nclean lineart, detailed anime coloring, crisp color separation, delicate fabric textures, refined shading",
+    "prompt_without_outfit": "1boy, pale skin, midnight blue hair, medium hair, layered hair, soft flowing hair, side-swept bangs, hair over one eye, pale blue eyes",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "敵組織『ダークノイズ』の幹部。 20代前半の青年。 性格は冷静沈着で合理主義。 口調は淡々としているが時折冷酷。バイオリンが武器、イメージカラーは青。 クールな司令塔。 制御された音で支配する戦い方をする。",
+    "image_colors": [
+      "#17264F",
+      "#2459B8"
+    ],
+    "id": "db37cccb-68b2-4d6c-8293-0af8897d6f46",
+    "created_at": "2026-12-11T11:43:25.901Z",
+    "icon_path": "icons/db37cccb-68b2-4d6c-8293-0af8897d6f46.jpg"
   }
 ]
