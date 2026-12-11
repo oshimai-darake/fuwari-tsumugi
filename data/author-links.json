@@ -1284,5 +1284,13 @@
     "status": "confirmed",
     "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8217f8a7-f2e0-4516-a38d-128ea790bb21",
+    "character_name": "浅田 椿",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
   }
 ]
