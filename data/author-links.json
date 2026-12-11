@@ -1300,5 +1300,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ea78dedf-c594-4b56-805f-71a213f2247b",
+    "character_name": "ヴィーヴォ",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
