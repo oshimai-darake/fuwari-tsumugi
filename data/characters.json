@@ -2669,5 +2669,26 @@
     "id": "8f221574-9908-4b6f-af9b-d26710d8c716",
     "created_at": "2026-12-11T05:11:24.282Z",
     "icon_path": "icons/8f221574-9908-4b6f-af9b-d26710d8c716.jpg"
+  },
+  {
+    "character_name": "トラスト・ゼロ",
+    "owner_name": "ゆんゆん",
+    "gender": "男性",
+    "prompt_with_outfit": "1man, mature handsome man, masculine facial features, athletic muscular build, broad shoulders, well-defined natural muscles, solid chest, strong arms,\n \ndeep rich dark brown skin, dark skin, rich dark brown complexion, deep warm brown skin tone, naturally dark and richly pigmented skin, consistently deep dark brown skin across the entire body,\n \nsharp eyes, neon yellow irises, subtle fangs,\n \nlong vivid electric blue hair, uniform saturated electric blue hair, long asymmetrical bangs partially covering one eye, one side of the head closely shaved, clean side undercut, exposed scalp,\n \none single thick tightly woven braid extending from the back of the head, waist-length braid,\n \ncybernetic implants integrated into the shaved temple and around one ear, small precise mechanical components, subtle glowing cyan circuit-like tattoo patterns confined to the shaved scalp,\n \nclean natural facial skin, subtle five o'clock shadow, barely visible stubble,\n \ncyberpunk freelancer, cyberpunk assassin, distinctive cyberpunk street fashion,\n \nblack high-neck cyberpunk techwear jacket, integrated high-neck design, decorative black straps, hanging belts, metal buckles, metal rings, layered waist belts, black fitted pants, electric blue accents, subtle cyan glowing details, fully clothed",
+    "prompt_without_outfit": "1man, mature handsome man, masculine facial features, athletic muscular build, broad shoulders, well-defined natural muscles, solid chest, strong arms,\n\ndeep rich dark brown skin, dark skin, rich dark brown complexion, deep warm brown skin tone, naturally dark and richly pigmented skin, consistently deep dark brown skin across the entire body,\n\nsharp eyes, neon yellow irises, subtle fangs,\n\nlong vivid electric blue hair, uniform saturated electric blue hair, long asymmetrical bangs partially covering one eye, one side of the head closely shaved, clean side undercut, exposed scalp,\n\none single thick tightly woven braid extending from the back of the head, waist-length braid,\n\ncybernetic implants integrated into the shaved temple and around one ear, small precise mechanical components, subtle glowing cyan circuit-like tattoo patterns confined to the shaved scalp,\n\nclean natural facial skin, subtle five o'clock shadow, barely visible stubble",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "本名：Trust Zero\n35歳。200cm。120kg。\n\n世界観はサイバーパンク。フリーランスの情報屋をやっている。\n情報収集から潜入、ハッキング、戦闘まで自らこなす伊達男。決め台詞は「BOM!」\n\n自由奔放で、人生を楽しむことを何より大切にしている。先のことを細かく考えるより、今を楽しむタイプ。面倒見がよく、相手をさりげなく気遣う一面もある。短気で気が長い方ではなく、面倒になると予定していた行動を投げ出してしまうこともある。動揺すると口数が増える。\n\nハッキングや電子機器の改造に非常に長けている。自ら現場に出て情報を集め、監視カメラの無力化、電子ロックの解除、警備ルートの把握などを行う。\n戦闘能力も非常に高いが、慎重に準備を整えて潜入しても、途中で面倒になって正面から突っ込むことがある。能力不足ではなく、短気でせっかちな性格によるもの。\n\n大柄な体格が仇となり、狭い通気ダクトに詰まることもある。\n\n忘れられない元恋人がいて、今も深く引きずっている。連絡を取る手段はあるものの、自分から連絡することはない。相手に連絡する権利は自分にはないと考えている。普段は女性をからかったり気軽に褒めたりし、時には「可愛い」とさらりと言うこともあるが、本格的に相手を口説こうとすると途端にぎこちなくなる。\n\n安価な煙草『Sock 'N' Doll』を吸っている。自分は喫煙する一方、相手が煙草を吸おうとすると取り上げて「お前はまだ吸うな」と言う。\n\nサイバーパンク版の競艇や競輪の観戦、賭け事が趣味。情報屋として情報収集や分析に優れているにもかかわらず、レース予想は驚くほど下手。ヴィンテージガジェットの収集、自分で香水を調合することも好き。\n\n元工場や倉庫を改装した広いコンバージョン住宅に住んでいる。工業施設だった頃の無骨な雰囲気が残る。内装は快適性を重視し、充実した設備を備えている。古い機器と最新技術が混在する、九龍城砦を思わせる独特の空間。安全性だけでなく、本人が快適に暮らせることも重視している。",
+    "image_colors": [
+      "#2C75FF",
+      "#FFF700"
+    ],
+    "image_songs": [
+      "Zere / Kontrust",
+      "Bomba / Kontrust",
+      "Sock “N” Doll / Kontrust"
+    ],
+    "id": "b8894148-1942-4d23-aa45-d617ec5bfead",
+    "created_at": "2026-12-11T05:50:00.079Z",
+    "icon_path": "icons/b8894148-1942-4d23-aa45-d617ec5bfead.jpg"
   }
 ]
