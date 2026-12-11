@@ -1292,5 +1292,13 @@
     "status": "confirmed",
     "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "db37cccb-68b2-4d6c-8293-0af8897d6f46",
+    "character_name": "ラルゴ",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
