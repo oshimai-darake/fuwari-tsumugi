@@ -1308,5 +1308,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "27e4d443-bdf1-4c49-84a1-53f3ece5e03a",
+    "character_name": "グラーヴェ",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
