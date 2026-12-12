@@ -2753,5 +2753,23 @@
     "id": "27e4d443-bdf1-4c49-84a1-53f3ece5e03a",
     "created_at": "2026-12-11T11:47:17.318Z",
     "icon_path": "icons/27e4d443-bdf1-4c49-84a1-53f3ece5e03a.jpg"
+  },
+  {
+    "character_name": "相楽 龍司",
+    "owner_name": "さにむさん",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration,\n1boy, solo, male focus, handsome androgynous young man, upper body, chest up, portrait,\nfair skin, smooth pale complexion, delicate facial features, slender face, small nose, soft jawline,\n(short layered bob haircut:1.3), (messy fluffy hair:1.2), voluminous hair, naturally tousled hair, uneven layered bangs, long side-swept bangs, bangs partially covering eyes, hair framing face, slightly outward flipped hair ends, nape-length hair,\n(hair color #7B8D42:1.4), (olive green hair:1.3), muted yellowish green hair, rich moss green undertones,\n(vivid burgundy red hair streaks:1.4), (multiple red hair streaks:1.3), (prominent wine red highlights:1.3), numerous thin burgundy streaks distributed throughout the bangs and side hair, visible red inner highlights, red accent strands framing the face, contrasting red streaks throughout the olive green hair,\n(bright turquoise blue eyes:1.3), cyan irises, half-lidded eyes, relaxed gaze, delicate eyelashes,\nsmall subtle smile, slightly parted lips, gentle mischievous expression,\nblack earrings, small black hoop earrings, multiple ear piercings,\nwearing a black short-sleeved collared shirt, dark charcoal brown pointed collar, black sleeves, light lavender gray tailored vest, fitted waistcoat, single black button, formal elegant outfit,\none hand raised near chin, relaxed fingers, fingertips lightly touching near collar, elegant hand pose, slightly tilted head, relaxed posture,\nsoft smooth shading, delicate lineart, muted color palette, subtle highlights, clean anime art style, plain white background",
+    "prompt_without_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration,\n\n1boy, solo, male focus, handsome androgynous young man,\n\nfair skin, smooth pale complexion, delicate facial features, slender face, small nose, soft jawline,\n\n(short layered bob haircut:1.3), (messy fluffy hair:1.2), voluminous hair, naturally tousled hair, uneven layered bangs, long side-swept bangs, bangs partially covering eyes, hair framing face, slightly outward flipped hair ends, nape-length hair,\n\n(hair color #7B8D42:1.4), (olive green hair:1.3), muted yellowish green hair, rich moss green undertones,\n\n(vivid burgundy red hair streaks:1.4), (multiple red hair streaks:1.3), (prominent wine red highlights:1.3), numerous thin burgundy streaks distributed throughout the bangs and side hair, visible red inner highlights, red accent strands framing the face, contrasting red streaks throughout the olive green hair,\n\n(bright turquoise blue eyes:1.3), cyan irises, half-lidded eyes, relaxed gaze, delicate eyelashes,\n\nsmall subtle smile, slightly parted lips, gentle mischievous expression,\n\nsoft smooth shading, delicate lineart, muted color palette, subtle highlights, clean anime art style",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：相楽 龍司（さがら りゅうじ）\n性別：男性\n年齢：26\n職業：ホスト\n\n万年2位のイマイチ伸び悩む残念なホスト。どうにか一位に成り上がろうと同伴、営業、枕となんでもござれだが、なかなか成り上がらない。ほぼ常に色んな姫と連絡をとっており、名前を間違えたり予定をダブルブッキングしたりと怒らせることも多い。また、店や姫の前では優しくいい男として振る舞っているが、素は粗暴で非常に短気。マナーも欠けており、新幹線で前の席に足を置いたりバスや電車の中で電車したりとやりたい放題である。ちなみに源氏名は「翠川 翼(TSUBASA)」。",
+    "image_colors": [
+      "#7B8D42"
+    ],
+    "image_songs": [
+      "# ベノム／かいりきベア feat.flower"
+    ],
+    "id": "98293e6b-81e1-4e17-a98e-f91ca8b622f0",
+    "created_at": "2026-12-12T22:47:10.825Z",
+    "icon_path": "icons/98293e6b-81e1-4e17-a98e-f91ca8b622f0.jpg"
   }
 ]
