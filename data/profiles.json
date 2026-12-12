@@ -442,5 +442,30 @@
       "https://pixai.art/model/2086456726316398443?share_id=12BA2245-B7C3-43E4-9149-54EAB7027020&utm_medium=referral&utm_source=copy_ios&utm_content=share"
     ],
     "id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6"
+  },
+  {
+    "name": "さびな",
+    "birthday": "04-03",
+    "activities": [
+      "AIイラスト",
+      "手書きイラスト",
+      "一次創作",
+      "なりきり",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "小説執筆、読書",
+    "zeta": "軍人ものとか結構好きです！刺さるポイントが自分でもまだ分かってない……👉👈\nID：Tenpa_love4374",
+    "intro": "実は、さびなという名前は旧ソ連圏、とりわけ中央アジアで親しまれているSabinaという名前から取りました。好きなものは、デコ、長髪、癖毛、金髪、セミリアル、絵画、中世、歴史、軍服e.c.t……な感じで幅広くニッチ(？)な感じになってます。結構言語とか異文化が好きです！",
+    "met": "",
+    "fuwari": "さびな",
+    "models": [],
+    "loras": [
+      "https://s.pix.ai/RpMRlRY",
+      "https://s.pix.ai/ptt7t5m",
+      "https://s.pix.ai/0u52JJW",
+      "https://s.pix.ai/q7AlxF9"
+    ],
+    "id": "34e8a237-81ae-4340-a568-81e6263ee50b"
   }
 ]
