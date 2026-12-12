@@ -1316,5 +1316,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "98293e6b-81e1-4e17-a98e-f91ca8b622f0",
+    "character_name": "相楽 龍司",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
   }
 ]
