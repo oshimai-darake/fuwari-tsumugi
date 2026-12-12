@@ -1324,5 +1324,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3331e20a-1c26-4cef-948f-db292204c45f",
+    "character_name": "エリファス・ユルハ",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
   }
 ]
