@@ -1340,5 +1340,13 @@
     "status": "confirmed",
     "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ece84a64-a604-4125-a875-2e5e6c72a1f8",
+    "character_name": "リエル",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
   }
 ]
