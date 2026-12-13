@@ -1332,5 +1332,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "34282d5a-5bda-42b3-a3b1-573efa6b658e",
+    "character_name": "ヴェルミーネ",
+    "owner_name": "ムー",
+    "status": "confirmed",
+    "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
+    "candidate_profile_ids": []
   }
 ]
