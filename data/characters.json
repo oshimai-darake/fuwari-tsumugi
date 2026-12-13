@@ -2786,5 +2786,26 @@
     "id": "3331e20a-1c26-4cef-948f-db292204c45f",
     "created_at": "2026-12-12T23:03:39.268Z",
     "icon_path": "icons/3331e20a-1c26-4cef-948f-db292204c45f.jpg"
+  },
+  {
+    "character_name": "ヴェルミーネ",
+    "owner_name": "ムー",
+    "gender": "無性",
+    "prompt_with_outfit": "1 girl, solo, tall, slender, pale skin, long deep-red hair, low twin tails, thick messy bangs, loose face-framing strands, vivid rainbow-colored irises, multicolored eyes, narrow half-lidded eyes, sharp eyelashes, wide mischievous grin, open mouth, prominent sharp jagged teeth, pointed teeth, colorful traditional Japanese fox mask resting on head, white glossy straitjacket, oversized sleeves, black leather straps, black buckles, red neck ribbon, metallic accessories,",
+    "prompt_without_outfit": "1 girl, solo, tall, slender, pale skin, long deep-red hair, low twin tails, thick messy bangs, loose face-framing strands, vivid rainbow-colored irises, multicolored eyes, narrow half-lidded eyes, sharp eyelashes, wide mischievous grin, open mouth, prominent sharp jagged teeth, pointed teeth",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "身長：247cm\n\n正体不明の人型の人外。いつ生まれたかも、何者なのかも、自分ですらわかっていないし、別に分かろうともしていない。\n\nカタカナや異国語混じりの少し不思議な話し方をする。\n\n「Nice to meet you！オレはヴェルミーネ！ヴェルって呼んでナ！」\n\n人間が好きで、よく笑い、気まぐれに世界を歩き回っている。初対面だろうが人間じゃなかろうが生き物に出会えばまるで昔からの友人のように気軽に話しかけ、遊びに誘ってくる。\n\n「Hello！元気してた!?オレはチョーゼツgeutサ！えェ!?ハジメマシテだった!?そうだったかなァー??」\n\n人間の常識や感情、善悪や真偽といった概念はあまり理解していない。\n\n「ウーン、sad？scared？キミの言ってることはよく分からないナ？」\n\n明らかに人間離れした身体能力をもつ。だが、本人はそれが凄いということを理解しておらず、全員ができるものだと思っている。\n\n「What's up？これは誰にでもできるもんじゃないのかい??」\n\n記憶力は人間並だが、興味がないもののことはすぐに忘れる。また、好きなものや嫌いなものはその日の気分によって変わる。昨日までは人間の観察に夢中だったと思えば、次の日にはもうそこら辺の石っころに興味津々なこともある。\n\n人間のことは好きだが、別れなどは特別視せず、また会えるかも特に気にしていない。なんなら次の日会った頃にはもう忘れられている時もある。人間関係に名前をつけることや、定義することにまったく興味がない。\n\n「トモダチ…??聞いたことがない言葉だな??che cosa??」\n\n食事や睡眠は必要がないが、気分次第で何かを食べたり寝たりする。また、外見だけでは寝ているか起きているか判別がつかない時がある。",
+    "extra_blocks": [
+      {
+        "title": "別衣装プロンプト",
+        "text": "avant-garde harlequin circus costume, oversized asymmetrical cropped tailcoat, dramatically mismatched sleeves, one sleeve made of glossy cherry red satin, the other sleeve made of iridescent rainbow metallic fabric, exaggerated pointed collar, oversized champagne gold ribbon bow, elaborate gold star and teardrop charms, intricate metallic decorative chains, extremely wide balloon trousers, asymmetrical rainbow and cherry red color blocking, diamond-shaped padded knee panels, irregular split trouser hems, champagne gold inner fabric, glossy holographic material, miniature crown-inspired jester headpiece, extravagant dreamlike circus couture, chaotic luxurious ornamentation, playful yet unsettling aesthetic, vivid prismatic reflectionsbest quality"
+      }
+    ],
+    "image_colors": [
+      "#EA5532"
+    ],
+    "id": "34282d5a-5bda-42b3-a3b1-573efa6b658e",
+    "created_at": "2026-12-13T04:27:32.533Z",
+    "icon_path": "icons/34282d5a-5bda-42b3-a3b1-573efa6b658e.jpg"
   }
 ]
