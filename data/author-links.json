@@ -1364,5 +1364,13 @@
     "status": "confirmed",
     "profile_id": "34e8a237-81ae-4340-a568-81e6263ee50b",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "37fb9ba8-eaea-4758-9174-6c68b8bc153b",
+    "character_name": "五十嵐 龍騎",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
