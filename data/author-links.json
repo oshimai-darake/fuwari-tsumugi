@@ -1356,5 +1356,13 @@
     "status": "confirmed",
     "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4c87a4dd-824a-402d-beb5-0e6f10363d2d",
+    "character_name": "София Николаевна Орлова（ソフィア・ニコラエヴナ・オルロワ）",
+    "owner_name": "さびな",
+    "status": "confirmed",
+    "profile_id": "34e8a237-81ae-4340-a568-81e6263ee50b",
+    "candidate_profile_ids": []
   }
 ]
