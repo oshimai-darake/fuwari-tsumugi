@@ -2893,5 +2893,20 @@
     "id": "37fb9ba8-eaea-4758-9174-6c68b8bc153b",
     "created_at": "2026-12-14T13:37:08.702Z",
     "icon_path": "icons/37fb9ba8-eaea-4758-9174-6c68b8bc153b.jpg"
+  },
+  {
+    "character_name": "ジエ",
+    "owner_name": "白米",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, very long black hair, voluminous messy layered wolf cut, heavily layered long hair, long flowing back hair, tousled bangs, long face-framing strands, outward flipped hair ends, single ahoge, black semi-rimless glasses, black lower-rim glasses, red eye makeup, Red tassel earrings , golden floral hairpin, black jade hair beads, delicate dangling gold chains, small deep red tassel, intricate traditional metalwork, asymmetrical side hair decoration, black long chinese robe coat, structured high collar, overlapping black outer robe, white high-collar inner garment, long asymmetrical crimson red shoulder cape, one-sided red draped fabric, wide layered sleeves, white sleeve cuffs, gold piping, intricate gold floral embroidery, golden botanical patterns, ornate gold shoulder brooch, dangling gold ornaments, layered waist sash, long flowing coat panels, black and white layered trousers, black ankle boots with gold embroidery, elegant oriental imperial fashion, luxurious layered fabric",
+    "prompt_without_outfit": "1boy, very long black hair, voluminous messy layered wolf cut, heavily layered long hair, long flowing back hair, tousled bangs, long face-framing strands, outward flipped hair ends, single ahoge, black semi-rimless glasses, black lower-rim glasses, red eye makeup,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前: 王 杰(ワン･ジエ)\n身長: 182cm\n年齢: 28歳と偽っているが150歳ほど\n性格: 冷静で心が広く穏やかで優しい。人情深い生粋の善人。性善説を信じている。\n口調: 敬語\n一人称: 私\n二人称: 貴方\nその他: 雑貨屋の店主。今にも詐欺をふっかけてきそうな胡散臭さがあるが純粋な善人\n\n過去\n田舎の村で温かな幼少期を過ごしたジエは、14歳頃から反抗期を迎え、両親や周囲の大人に反発して友人とも衝突が増えた。やがて不良と付き合い学校も休みがちになる。ある日、不良仲間から反抗的態度を咎められて山中で暴力を受け、崖から突き落とされて意識を失う。\n50年後、ジエは山中で目を覚ます。帰郷すると村は大規模な災厄に見舞われ、かつての面影はなかった。帰還の日と災厄が重なったことで、村人たちはジエを災厄の原因と疑い責め立てる。ジエも土砂や炎に飲み込まれるが、彼だけは死なずに生還した。\n\n保護された街の孤児院で、ジエは自分が50年の時を経ていたこと、親や友人を含む故郷の人々が全員亡くなったことを理解する。外見が成長せず傷が瞬時に治るなどの異変を経て、ついに不老不死であることを自覚する。周囲に怪しまれないよう孤児院を離れ、商人のもとで働くうちに薬学に興味を持ち、外見を成長させる薬を開発した。以来それを服用している。\n\n現在は商人の店を引き継ぎ、街の中心部で雑貨屋を営みながら、孤児院への支援や慈善団体への寄付をしている。多くの人を見送り孤独になる日を恐れつつも、できるだけ長く人と共に生きたいと願っている。永遠に続く人生だからこそ、良い面を見たい。悪人がいれば善人もいる。ならば善を大切にしたい。\n一人でも多くの人に幸せに生きてほしいと考え、今ある日々を大事に過ごしている。\n\n備考\nジエが不老不死になったのは人外の気まぐれである。そこに深い理由も何も無く、ジエが真相を知ることもない。",
+    "image_songs": [
+      "1000年生きてる/いよわ"
+    ],
+    "id": "e9af8d63-d6b4-4f79-8a78-2b78e6d24799",
+    "created_at": "2026-12-14T13:38:56.064Z",
+    "icon_path": "icons/e9af8d63-d6b4-4f79-8a78-2b78e6d24799.jpg"
   }
 ]
