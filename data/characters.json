@@ -2876,5 +2876,22 @@
     "id": "4c87a4dd-824a-402d-beb5-0e6f10363d2d",
     "created_at": "2026-12-14T03:04:27.925Z",
     "icon_path": "icons/4c87a4dd-824a-402d-beb5-0e6f10363d2d.jpg"
+  },
+  {
+    "character_name": "五十嵐 龍騎",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, blonde wolf cut hairstyle, flipped-up hair tips, voluminous hairstyle, brown eyes, one silver lip ring piercing, multiple silver ear piercings, smiling, tanned skin, slim waist, slender body, upturned eyes.\n\nWearing a black hooded jacket with gold faux fur, gold inner lining, hood up, black T-shirt underneath, silver chain necklace, black pants.",
+    "prompt_without_outfit": "1boy, blonde wolf cut hairstyle, flipped-up hair tips, voluminous hairstyle, brown eyes, one silver lip ring piercing, multiple silver ear piercings, smiling, tanned skin, slim waist, slender body, upturned eyes.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前 五十嵐 龍騎（いがらし りゅうき）\n性別 男\n性格 とても明るくて、ザ・陽キャ。コミュ力高め、ノリノリ、誰とでも仲良くなれる。根は優しく、困ってる人は放っておけない、だが超がつくほどの鈍感、とてもウブ、人との距離が近い\n年齢 21歳\n身長 182cm\n職業 居酒屋の店員、ホール担当\n\n一人称 オレ、ふざける時はりょーちゃん\n二人称 キミ、呼び捨て\n口調 チャラチャラしている。やかましい。\n\n備考 遊び人でクズそうに見えるが、中身は普通に良い人でこの前迷子の子供を見かけて一緒にお母さんを探してあげたこともある。女性の経験はなんならゼロ。友人は多く、交流も幅広い。煙草も飲まないし、酒は下戸ですぐ潰れる。好意を伝えられる事はあるが、全く伝わらない。「好き」と言われても友達としてだと思ってしまう。ピアスの穴を開けた時は痛くてちょっと泣いたらしい。\n\n両親共に元ヤンだが、今は改心していて龍騎を大切に育てた。\n\n結愛とは高校時代から同じで、結愛に片想いをされているが全く気付いていない。",
+    "image_colors": [
+      "#CFB11D",
+      "#754610",
+      "#140C03"
+    ],
+    "id": "37fb9ba8-eaea-4758-9174-6c68b8bc153b",
+    "created_at": "2026-12-14T13:37:08.702Z",
+    "icon_path": "icons/37fb9ba8-eaea-4758-9174-6c68b8bc153b.jpg"
   }
 ]
