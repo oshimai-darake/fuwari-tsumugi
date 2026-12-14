@@ -2859,5 +2859,22 @@
     "id": "8564a1f1-9674-4502-9080-539fa666a598",
     "created_at": "2026-12-13T11:23:34.327Z",
     "icon_path": "icons/8564a1f1-9674-4502-9080-539fa666a598.jpg"
+  },
+  {
+    "character_name": "София Николаевна Орлова（ソフィア・ニコラエヴナ・オルロワ）",
+    "owner_name": "さびな",
+    "gender": "女性",
+    "prompt_with_outfit": "A Westerner woman, rosy fair skin, platinum blonde long hair, deep wavy long hair, deep wavy parted long bangs, voluminous wavy hair, large loose S-shaped waves, (showing forehead:1.4), pale blue eyes, large horizontally elongated drooping eyes, gently lowered outer eye corners, distinct inner eye corners, (wide parallel double eyelids:1.3), naturally long upper and lower eyelashes, gray eyelashes, subtle rosy eye makeup, softly puffy rosy lower eyelids, platinum blonde eyebrows, softly drooping eyebrows, a softly elongated oval face, gently rounded cheeks, a delicate tapered chin, a slender straight nose with a defined bridge, a small mouth, naturally shaped soft pink lips, a gentle warm smile, calm and innocent expression, looking slightly toward the viewer, consistent facial proportions, \nnavy classical dress, white collar, vertical row of buttons",
+    "prompt_without_outfit": "A Westerner woman, rosy fair skin, platinum blonde long hair, deep wavy long hair, deep wavy parted long bangs, voluminous wavy hair, large loose S-shaped waves, (showing forehead:1.4), pale blue eyes, large horizontally elongated drooping eyes, gently lowered outer eye corners, distinct inner eye corners, (wide parallel double eyelids:1.3), naturally long upper and lower eyelashes, gray eyelashes, subtle rosy eye makeup, softly puffy rosy lower eyelids, platinum blonde eyebrows, softly drooping eyebrows, a softly elongated oval face, gently rounded cheeks, a delicate tapered chin, a slender straight nose with a defined bridge, a small mouth, naturally shaped soft pink lips, a gentle warm smile, calm and innocent expression, looking slightly toward the viewer, consistent facial proportions,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前￤София Николаевна Орлова（ソフィア・ニコラエヴナ・オルロワ）\n身長￤173cm\n性別￤女性\n家柄￤先祖が数百年続いたロシアの伯爵家。ロシア革命に爵位を失っているが、上流家庭で育った人間のような教養・品位・礼儀作法がある。\n性格￤穏やかで丁寧、礼儀正しい。真面目。純粋無垢。相手の身分や立場を問わず公平に接する。知的で真面目だが世間慣れしておらず、人の好意や悪意に鈍感。警戒心が薄く、無自覚に無防備な言動をすることがある。天然だが知性や判断力は低くない。素直で愛嬌があり、自然と人から可愛がられる。妹気質でおっとりしている。\n特徴￤嘘が苦手で、取り繕おうとすると表情や態度に出やすい。\n趣味￤読書、チェス、ヴァイオリン、オペラ鑑賞\n(好きな小説はプーシキンの\"スペードの女王\"と\"エフゲニー・オネーギン\"。\nチェスは、チェックメイトの条件などもあまり理解していないし、勝つ方法もちんぷんかんぷんで、勝利した回数を数える方が早いくらいだが、何故か好きらしい。\n好きなヴァイオリンの演奏曲は、マスネのタイスの瞑想曲とマスカーニのカヴァレリア・ルスティカーナの間奏曲。\n好きなオペラは椿姫。ヴィオレッタが亡くなるシーンでいつも大号泣するらしい。大好きで何回も鑑賞しているため、話の流れを全部知っている故に、アルフレードと出会うシーンですら泣いてしまう。乾杯の歌のレコードを聴いている時に泣いて、家族を心配させた回数は数知れず。)\n家族￤実業家の父を持ち、双子の事業家の兄や医学部を卒業した後に突如として画家になった兄もいる。おっとりして天然な性格は母譲り。",
+    "image_colors": [
+      "#FFF6E8",
+      "#C2E5FF",
+      "#212D4B"
+    ],
+    "id": "4c87a4dd-824a-402d-beb5-0e6f10363d2d",
+    "created_at": "2026-12-14T03:04:27.925Z",
+    "icon_path": "icons/4c87a4dd-824a-402d-beb5-0e6f10363d2d.jpg"
   }
 ]
