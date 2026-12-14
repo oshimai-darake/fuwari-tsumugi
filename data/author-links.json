@@ -1372,5 +1372,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e9af8d63-d6b4-4f79-8a78-2b78e6d24799",
+    "character_name": "ジエ",
+    "owner_name": "白米",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
