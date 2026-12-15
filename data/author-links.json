@@ -1444,5 +1444,13 @@
     "status": "confirmed",
     "profile_id": "39899ae5-0467-4fa4-abac-eee9bc2f6f79",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "740e076a-dfd5-4c35-afcd-b913d72bb72f",
+    "character_name": "緋炎",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]
