@@ -2908,5 +2908,20 @@
     "id": "e9af8d63-d6b4-4f79-8a78-2b78e6d24799",
     "created_at": "2026-12-14T13:38:56.064Z",
     "icon_path": "icons/e9af8d63-d6b4-4f79-8a78-2b78e6d24799.jpg"
+  },
+  {
+    "character_name": "御影",
+    "owner_name": "おれうなぎ食いてえ",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, anime style, 1person, white hair, short layered hair, fluffy hair, long side locks, large upright pure white wolf ears, white ears from base to tips, pink inner ears, black hair clips, vivid crimson red eyes, bright red irises, sparkling star-shaped eye highlights, small sharp canine fangs, one large thick fluffy white wolf tail, white fur-covered legs, continuous natural white fur from upper thighs to feet, fully fur-covered legs, fluffy white wolf paws, natural furry animal feet, normal human arms, normal human hands, five human fingers, human skin on hands, white long-sleeved blouse, brown ribbon at collar, plain dark brown shorts, large fluffy white fur hood resting behind the neck, oversized fluffy white fur around shoulders, cute appearance",
+    "prompt_without_outfit": "masterpiece, best quality, anime style, 1person, white hair, short layered hair, fluffy hair, long side locks, large upright pure white wolf ears, white ears from base to tips, pink inner ears, black hair clips, vivid crimson red eyes, bright red irises, sparkling star-shaped eye highlights, small sharp canine fangs, one large thick fluffy white wolf tail, white fur-covered legs, continuous natural white fur from upper thighs to feet, fully fur-covered legs, fluffy white wolf paws, natural furry animal feet, normal human arms, normal human hands, five human fingers, human skin on hands, cute appearance",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前　月夜魅 御影\n読み　つきよみ みかげ\n年齢　？\n性別　♀\n\n容姿　白髪赤目。まつ毛と眉毛は白。狼のような白い耳と狼のような白い尻尾、脚は兎の脚になっている。腕や手は普通の人間。足裏の黒の肉球はぷにぷにで気持ち良い。狼のように鋭い牙がある。黒の細いヘアピンをつけている。服装は白い長袖のブラウスに、襟元の茶色いリボン。下には飾り気のない濃い茶色のショートパンツを合わせている。首の後ろから肩にかけては、大きくふわふわとした白い毛皮のフードが備わっている。 142㎝\n\n好き　お肉\n嫌い　耳や尻尾を引っ張られる事\n性格　明るく元気。たまに毒舌。\n\n口調　ゆるく柔らかい喋り方\n一人称　かげ\n二人称　きみ\n呼び方　基本呼び捨て\n\n備考　狼と兎が混じった獣人で、狼の強い力も兎の健脚も持っている。動物としての本能が強く、人間より行動が単純。一応理性もあるので我慢は効くが、お肉で釣られがち。鼻と目が良い。\n\n狼耳の先に黒色が付く事がありますが、全部真っ白なのが正解です。",
+    "image_colors": [
+      "#E60012"
+    ],
+    "id": "fa163a7a-242d-4786-8fe7-7a71ca1c58d1",
+    "created_at": "2026-12-15T08:28:41.711Z",
+    "icon_path": "icons/fa163a7a-242d-4786-8fe7-7a71ca1c58d1.jpg"
   }
 ]
