@@ -1452,5 +1452,13 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "33e7bd03-395f-43d0-9ef9-c34091cb5ef8",
+    "character_name": "こん吉",
+    "owner_name": "ヨソロー",
+    "status": "confirmed",
+    "profile_id": "1b8f88cb-4add-4140-8fe1-3d57b6d3ad2a",
+    "candidate_profile_ids": []
   }
 ]
