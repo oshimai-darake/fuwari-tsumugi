@@ -2997,5 +2997,21 @@
     "id": "81c0ab85-3e3e-45f4-bc4d-484bdb562d9b",
     "created_at": "2026-12-15T12:28:29.754Z",
     "icon_path": "icons/81c0ab85-3e3e-45f4-bc4d-484bdb562d9b.jpg"
+  },
+  {
+    "character_name": "泉まり",
+    "owner_name": "maria",
+    "gender": "男性",
+    "prompt_with_outfit": "1man, solo, man in his mid twenties,\n180cm tall, tall slender figure,\nlean male body, narrow shoulders,\ndelicate handsome face, pale skin,\nblack eyes, long eyelashes,\n(long layered wolf cut:1.5),\nlong nape hair reaching the shoulders,\n(heavy blunt straight bangs:1.5),\n(black to deep purple gradient hair:1.8),\npure black roots and upper hair,\nblack bangs, black crown,\ngradually transitioning from black to deep purple toward the ends,\ndark purple hair ends, purple hair tips only,\nsmooth natural color gradient,\n(glossy black nail polish on all fingernails:1.7),\nno earrings, no ear piercings, no facial piercings,\n\n(extremely elaborate Japanese punk fashion:1.8),\n(maximalist black and deep purple punk outfit:1.7),\n(heavily customized DIY punk clothing:1.8),\n2000s Japanese visual kei street fashion,\nunderground Harajuku punk fashion,\n\noversized distressed black zip-up hoodie,\ndeconstructed asymmetrical jacket design,\ndeep purple tartan plaid fabric patches,\nirregular patchwork construction,\nexposed stitching, contrasting purple stitches,\nraw fabric edges, frayed hems,\nripped fabric details,\nnumerous silver safety pins connecting fabric panels,\ndecorative safety pins arranged across the sleeves and chest,\nasymmetrical decorative zippers,\nsilver pyramid studs, metal eyelets, D-rings,\nblack and purple striped inner shirt,\nasymmetrical layered sleeves,\nblack and purple striped sleeve extensions,\n\nthick studded black leather choker,\nmultiple layered silver necklaces,\nlarge silver cross pendant,\nheavy dangling silver chains,\nmultiple silver rings,\nstudded leather wrist cuffs,\ndecorative punk badges,\nblack leather harness straps,\nmultiple silver buckles,\n\nloose distressed black cargo trousers,\nasymmetrical deep purple plaid trouser panels,\nhand-sewn fabric patches,\nfrayed seams, exposed stitching,\nmultiple decorative leather belts,\nnumerous safety pins attached to the trousers,\ndangling silver wallet chains,\ndecorative thigh straps,\nmetal buckles and zippers,\n\nchunky black platform combat boots,\nthick black platform soles,\nmultiple leather buckle straps,\nlarge silver buckles,\ndecorative silver chains,\nblack and deep purple fabric accents,\n\nheavily layered punk styling,\nhand-customized clothing,\nreconstructed garments,\ndeconstructed fashion,\ndense metallic decorations,\nrebellious underground aesthetic,\nelaborate masculine punk fashion,\ncohesive black, deep purple and silver color palette",
+    "prompt_without_outfit": "1man, solo, man in his mid twenties, tall slender figure,\nlean male body, narrow shoulders,\ndelicate handsome face, pale skin,\nblack eyes, long eyelashes,\n(long layered wolf cut:1.5),\nlong nape hair reaching the shoulders,\n(heavy blunt straight bangs:1.5),\n(black to deep purple gradient hair:1.8),\npure black roots and upper hair,\nblack bangs, black crown,\ngradually transitioning from black to deep purple toward the ends,\ndark purple hair ends, purple hair tips only,\nsmooth natural color gradient,\n(glossy black nail polish on all fingernails:1.7),\nno earrings, no ear piercings, no facial piercings",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "21歳/180cm\nまりあと双子\nパンク系ファンション、古着屋巡り、洋服リメイクが好き",
+    "image_colors": [
+      "#000000",
+      "#6918BA"
+    ],
+    "id": "0a2dae29-fd1f-4ab1-98d6-898c0787f1cb",
+    "created_at": "2026-12-15T12:32:13.937Z",
+    "icon_path": "icons/0a2dae29-fd1f-4ab1-98d6-898c0787f1cb.jpg"
   }
 ]
