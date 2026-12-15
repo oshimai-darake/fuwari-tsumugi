@@ -2989,7 +2989,7 @@
     "prompt_with_outfit": "1girl, solo, petite slender woman,\n160cm tall, delicate feminine figure,\npale porcelain-like skin,\ndelicate cute doll-like face,\n(long straight jet black hair reaching below the chest:1.5),\n(heavy blunt straight bangs:1.5),\n(pure jet black hair from roots to tips:1.8),\nuniform jet black hair color,\nblack eyes, long delicate eyelashes,\nsmall pale pink lips,\nsoft delicate facial features,\nnatural unpainted fingernails,\nno earrings, no ear piercings,\n\nsimple elegant pure white long-sleeved one-piece dress,\nmodest round neckline,\nlarge black satin ribbon bow at the chest,\nslightly puffed shoulders,\ndelicate white lace trim at the sleeve cuffs,\ngently fitted waist,\nsoftly flared knee-length skirt,\ndelicate layered white frills along the skirt hem,\nsoft white cotton fabric,\nelegant natural fabric folds,\nwhite ankle socks with delicate frilled edges,\nwhite Mary Jane strap shoes,\nrounded toes, delicate strap buckles,\nsweet and understated feminine fashion,\ncohesive pure white outfit with a black ribbon accent",
     "prompt_without_outfit": "1girl, solo, petite slender woman, pale skin, delicate cute doll-like face, (long straight jet black hair reaching below the chest:1.5), (heavy blunt straight bangs:1.5), (pure jet black hair from roots to tips:1.6), black eyes, long eyelashes, soft delicate facial features",
     "pixai_hidden_prompt": "allowed",
-    "character_settings": "21歳\nまりと双子",
+    "character_settings": "21歳/160cm\nまりと双子\nぬいぐるみ、甘いものが好き",
     "image_colors": [
       "#FFFFFF",
       "#FFA6D4"
