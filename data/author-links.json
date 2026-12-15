@@ -1412,5 +1412,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a947691e-bcd2-4a6d-945d-e216b3ffb81b",
+    "character_name": "リリス",
+    "owner_name": "まにゃ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
