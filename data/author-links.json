@@ -1436,5 +1436,13 @@
     "status": "confirmed",
     "profile_id": "d1b7adb6-7cda-45e2-8578-1c881fa3ed1e",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "fdfc2e33-8d6b-4c20-91e0-40f0f351546b",
+    "character_name": "墨(スミ)",
+    "owner_name": "burium",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
