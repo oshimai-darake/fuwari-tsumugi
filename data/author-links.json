@@ -1409,16 +1409,16 @@
     "character_id": "1078777e-de91-43d9-80c6-bd695ca89ded",
     "character_name": "蓮水翠",
     "owner_name": "まにゃ",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "9622f7b9-c6d2-4fc7-807e-0730aa5724bc",
     "candidate_profile_ids": []
   },
   {
     "character_id": "a947691e-bcd2-4a6d-945d-e216b3ffb81b",
     "character_name": "リリス",
     "owner_name": "まにゃ",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "9622f7b9-c6d2-4fc7-807e-0730aa5724bc",
     "candidate_profile_ids": []
   },
   {
