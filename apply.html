@@ -35,7 +35,7 @@
 <main>
   <p class="sub"><a href="index.html">← 図鑑へ戻る</a></p>
   <h1>登録申請</h1>
-  <p class="sub">申請JSONを作成し、コピーしてGitHubのIssueに貼り付けてください。管理者が内容を確認し、図鑑へ反映します（申請と公開反映の権限は分かれています）。</p>
+  <p class="sub">申請JSONを作成し、コピーして正方形のアイコンとセットでOCメイントークにて貼り付け、おしまいだらけにメンションしてください。</p>
   <div class="tabs">
     <button id="tab-char" class="on" onclick="showTab('char')">キャラ申請（ふわり）</button>
     <button id="tab-prof" onclick="showTab('prof')">作者プロフィール申請（つむぎ）</button>
@@ -43,9 +43,7 @@
 
   <section id="pane-char">
     <div class="card">
-      <h2 style="margin-top:0">1. フォームで入力する／申請JSONを貼って編集する</h2>
-      <label class="field">既存の申請JSON（あれば貼り付けて「読み込む」）<textarea id="source" class="tall" placeholder='{"schema_version":"1.0", ...}'></textarea></label>
-      <div class="row"><button class="btn" id="loadBtn">読み込む</button></div>
+      <h2 style="margin-top:0">1. フォームで入力する</h2>
       <label class="field">キャラ名<input id="f_character_name" maxlength="160"></label>
       <label class="field">作者名<input id="f_owner_name" maxlength="160"></label>
       <label class="field">性別<select id="f_gender"></select></label>
@@ -69,9 +67,8 @@
         <label class="field">申請JSON<textarea id="result" class="tall"></textarea></label>
         <div class="row">
           <button class="btn primary" id="copyBtn">コピー</button>
-          <button class="btn" id="issueBtn">GitHub Issueで申請する</button>
         </div>
-        <p class="sub" style="margin-top:8px">Issueが開いたら、コピーした申請JSONを本文に貼り付けて送信してください。</p>
+        <p class="sub" style="margin-top:8px">コピーできたら正方形のアイコンを添えてオプ内で貼り付けしおしまいだらけを呼んでください！切り抜きは自動なので縦長横長持ってきて顔が見切れても知らんからな！</p>
       </div>
     </div>
   </section>
@@ -95,9 +92,8 @@
         <label class="field">申請JSON<textarea id="result2" class="tall"></textarea></label>
         <div class="row">
           <button class="btn primary" id="copyBtn2">コピー</button>
-          <button class="btn" id="issueBtn2">GitHub Issueで申請する</button>
         </div>
-        <p class="sub" style="margin-top:8px">Issueが開いたら、コピーした申請JSONを本文に貼り付けて送信してください。</p>
+        <p class="sub" style="margin-top:8px">コピーできたら正方形のアイコンを添えてオプ内で貼り付けしおしまいだらけを呼んでください！切り抜きは自動なので縦長横長持ってきて顔が見切れても知らんからな！</p>
       </div>
     </div>
   </section>
@@ -105,7 +101,6 @@
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
-const REPO = 'oshimai-darake/fuwari-tsumugi';
 /* ===== ふわり validation.js の移植 ===== */
 const genders = ['男性', '女性', 'その他', '無性', '不明', '非公開'];
 const permissions = { allowed: '許可', disallowed: '不許可', undecided: '未定' };
@@ -218,29 +213,6 @@ function formCharacter(){
     image_colors: lines($('f_image_colors')), image_songs: lines($('f_image_songs')), extra_blocks: getExtras(),
   };
 }
-function fillCharacter(c){
-  $('f_character_name').value = c.character_name || ''; $('f_owner_name').value = c.owner_name || '';
-  $('f_gender').value = c.gender || '不明';
-  $('f_prompt_with_outfit').value = c.prompt_with_outfit || ''; $('f_prompt_without_outfit').value = c.prompt_without_outfit || '';
-  $('f_pixai_hidden_prompt').value = c.pixai_hidden_prompt || 'undecided';
-  $('f_character_settings').value = c.character_settings || '';
-  $('f_image_colors').value = (c.image_colors || []).join('\n');
-  $('f_image_songs').value = (c.image_songs || []).join('\n');
-  $('extraList').innerHTML = '';
-  (c.extra_blocks || []).forEach(addExtraRow);
-}
-$('loadBtn').onclick = () => {
-  try {
-    const raw = $('source').value.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
-    const parsed = JSON.parse(raw);
-    fillCharacter(validateCharacter(parsed));
-    $('status1').textContent = '申請JSONを読み込みました。';
-    $('status1').className = 'status';
-  } catch(e){
-    $('status1').textContent = e instanceof SyntaxError ? 'キャラクターの申請JSONを貼り付けてください。' : e.message;
-    $('status1').className = 'status err';
-  }
-};
 $('genBtn').onclick = () => {
   try {
     const data = validateCharacter(formCharacter());
@@ -257,12 +229,6 @@ async function copyFrom(el, statusEl){
 }
 $('copyBtn').onclick = () => copyFrom($('result'), $('status1'));
 $('copyBtn2').onclick = () => copyFrom($('result2'), $('status2'));
-function openIssue(title){
-  const body = '申請JSONを以下に貼り付けてください。\n\n```json\n\n```';
-  window.open('https://github.com/' + REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank');
-}
-$('issueBtn').onclick = () => openIssue('キャラ登録申請：' + ($('f_character_name').value || '（キャラ名）'));
-$('issueBtn2').onclick = () => openIssue('作者プロフィール申請：' + ($('p_name').value || '（表示名）'));
 $('genProfBtn').onclick = () => {
   try {
     const input = {

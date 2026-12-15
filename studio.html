@@ -149,8 +149,9 @@
       <div class="row"><button class="btn" id="checkBtn">公開データと照合する</button></div>
       <p class="status" id="checkStatus"></p>
       <h2>GitHubに直接保存</h2>
-      <p class="sub">このリポジトリに書き込めるGitHubトークンを入れると、書き出しを経由せず、そのままサイトのデータへ保存できます。トークンはこのブラウザのセッション内だけに保持されます。保存すると数分でサイトに反映されます。</p>
+      <p class="sub">このリポジトリに書き込めるGitHubトークンを入れると、書き出しを経由せず、そのままサイトのデータへ保存できます。保存すると数分でサイトに反映されます。</p>
       <label class="field">GitHubトークン<input type="password" id="ghToken" autocomplete="off" placeholder="github_pat_..."></label>
+      <p class="sub" id="tokenState"></p>
       <div class="row"><button class="btn primary" id="ghSaveBtn">検証してGitHubに保存する</button></div>
       <p class="status" id="ghStatus"></p>
       <h2>書き出し</h2>
@@ -569,9 +570,28 @@ $('c_icon_file').addEventListener('change', () => {
   };
   reader.readAsDataURL(f);
 });
-const savedToken = sessionStorage.getItem('ft-gh-token');
-if(savedToken) $('ghToken').value = savedToken;
-$('ghToken').addEventListener('input', () => sessionStorage.setItem('ft-gh-token', $('ghToken').value.trim()));
+const TOKEN_KEY = 'fuwari-gh-token';
+function tokenStore(){ try { return window.localStorage; } catch(e) { return null; } }
+function savedTokenValue(){
+  const store = tokenStore();
+  let v = store ? store.getItem(TOKEN_KEY) : null;
+  if(!v){ try { v = sessionStorage.getItem('ft-gh-token'); } catch(e) {} }
+  if(v && store) store.setItem(TOKEN_KEY, v);
+  return v || '';
+}
+function showTokenState(){
+  const el = $('tokenState');
+  if(el) el.textContent = $('ghToken').value.trim() ? 'このブラウザに保存済みです。次回から自動で入力されます（かんり／スタジオ共通）。消したい時は欄を空にしてください。' : '一度貼るとこのブラウザに保存され、次回から自動で入力されます（かんり／スタジオ共通）。';
+}
+const initialToken = savedTokenValue();
+if(initialToken) $('ghToken').value = initialToken;
+showTokenState();
+$('ghToken').addEventListener('input', () => {
+  const v = $('ghToken').value.trim();
+  const store = tokenStore();
+  if(store){ if(v) store.setItem(TOKEN_KEY, v); else store.removeItem(TOKEN_KEY); }
+  showTokenState();
+});
 function b64Text(text){
   const bytes = new TextEncoder().encode(text);
   let bin = '';
