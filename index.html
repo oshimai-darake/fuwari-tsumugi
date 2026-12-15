@@ -156,7 +156,7 @@ function randomChar(){
   const c = CHARS[Math.floor(Math.random() * CHARS.length)];
   if(c) go('#/char/' + c.id);
 }
-let charQuery = { q: '', gender: '', sort: 'created', favOnly: false, color: '' };
+let charQuery = { q: '', gender: '', sort: 'created', favOnly: false, color: '', owner: '' };
 function viewChars(){
   setNav('chars');
   const genders = ['男性', '女性', 'その他', '無性', '不明', '非公開'];
@@ -177,7 +177,7 @@ function viewChars(){
     </div>
     <div id="charGrid"></div>`;
   const update = () => {
-    charQuery.q = $('#q').value; charQuery.gender = $('#gender').value; charQuery.sort = $('#sort').value; charQuery.favOnly = $('#favOnly').checked;
+    charQuery.q = $('#q').value; charQuery.gender = $('#gender').value; charQuery.sort = $('#sort').value; charQuery.favOnly = $('#favOnly').checked; charQuery.owner = '';
     renderCharGrid();
   };
   $('#q').addEventListener('input', update);
@@ -188,6 +188,7 @@ function viewChars(){
 }
 function renderCharGrid(){
   let list = CHARS.filter(c => {
+    if(charQuery.owner && (c.owner_name || '').trim() !== charQuery.owner) return false;
     if(charQuery.gender && c.gender !== charQuery.gender) return false;
     if(charQuery.favOnly && !isFav(c.id)) return false;
     if(charQuery.color && !(c.image_colors || []).includes(charQuery.color)) return false;
@@ -241,8 +242,23 @@ function viewChar(id){
       ${(c.extra_blocks || []).map(b => `<h2>${esc(b.title)}</h2><p class="pre">${esc(b.text)}</p><p style="margin-top:6px"><button class="btn small" onclick='copyText(${JSON.stringify(b.text)}, ${JSON.stringify(b.title)})'>コピー</button></p>`).join('')}
     </div>`;
 }
+function unlinkedOwners(){
+  const m = new Map();
+  for(const c of CHARS){
+    if(profOf(c.id)) continue;
+    const name = (c.owner_name || '').trim();
+    if(!name) continue;
+    m.set(name, (m.get(name) || 0) + 1);
+  }
+  return [...m.entries()].map(([name, n]) => ({ name, n })).sort((a, b) => a.name.localeCompare(b.name, 'ja'));
+}
+function ownerChars(name){
+  charQuery = { q: '', gender: '', sort: 'created', favOnly: false, color: '', owner: name };
+  go('#/chars');
+}
 function viewAuthors(){
   setNav('authors');
+  const unlinked = unlinkedOwners();
   const rows = PROFS.map(p => {
     const n = (charsByProf[p.id] || []).length;
     return `<div class="card" style="text-align:left" onclick="go('#/author/${p.id}')">
@@ -250,9 +266,18 @@ function viewAuthors(){
       <div class="ow">登録キャラ ${n} 件</div>
       <div class="chips" style="margin-top:6px">${(p.activities || []).slice(0, 4).map(a => `<span class="chip">${esc(a)}</span>`).join('')}</div>
     </div>`;
-  }).join('');
-  const toc = [...PROFS].sort((a, b) => a.name.localeCompare(b.name, 'ja')).map(p => `<li onclick="go('#/author/${p.id}')">${esc(p.name)}</li>`).join('');
-  $('#app').innerHTML = `<h1>作者から探す</h1><p class="sub">つむぎ作者図鑑 ― 全 ${PROFS.length} 件</p><h2>目次（作者名）</h2><ul class="tocNames">${toc}</ul><h2>作者一覧</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">${rows}</div>`;
+  }).join('') + unlinked.map(o => `
+    <div class="card" style="text-align:left" onclick="ownerChars(${esc(JSON.stringify(o.name))})">
+      <div class="nm" style="margin-top:0">${esc(o.name)}</div>
+      <div class="ow">登録キャラ ${o.n} 件</div>
+      <div class="chips" style="margin-top:6px"><span class="chip">作者プロフィール未登録</span></div>
+    </div>`).join('');
+  const tocItems = [
+    ...PROFS.map(p => ({ name: p.name, go: `go('#/author/${p.id}')` })),
+    ...unlinked.map(o => ({ name: o.name, go: `ownerChars(${esc(JSON.stringify(o.name))})` })),
+  ].sort((a, b) => a.name.localeCompare(b.name, 'ja'));
+  const toc = tocItems.map(t => `<li onclick="${t.go}">${esc(t.name)}</li>`).join('');
+  $('#app').innerHTML = `<h1>作者から探す</h1><p class="sub">つむぎ作者図鑑 ― 全 ${PROFS.length + unlinked.length} 件（うちプロフィール登録 ${PROFS.length} 件）</p><h2>目次（作者名）</h2><ul class="tocNames">${toc}</ul><h2>作者一覧</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">${rows}</div>`;
 }
 function linkList(title, urls){
   if(!urls || !urls.length) return '';
