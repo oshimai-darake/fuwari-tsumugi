@@ -3051,5 +3051,21 @@
     "id": "740e076a-dfd5-4c35-afcd-b913d72bb72f",
     "created_at": "2026-12-15T14:43:41.496Z",
     "icon_path": "icons/740e076a-dfd5-4c35-afcd-b913d72bb72f.jpg"
+  },
+  {
+    "character_name": "こん吉",
+    "owner_name": "ヨソロー",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, 17 years old, slender build, pale beige-blond hair, slightly messy hair, very short bangs cropped above eyebrows, exposed forehead, short low ponytail, hair tied with a small wooden twig, one small green leaf attached to twig, tightly closed narrow eyes, short rounded eyebrows, maru-mayu, cheerful open-mouth grin, sharp canine teeth, mischievous smile, faint reddish blush at the outer corners of the eyes, black inner shirt, pale orange short-sleeved Japanese work jacket with fine vertical stripes, short dark traditional Japanese trousers ending at upper thighs, exposed thighs, worn white patchwork hand towel wrapped around neck like a scarf, frayed edges, neck fully covered, half tekko wrist guards, black kyahan leg wraps, straw zori sandals, long wooden carrying pole with a furoshiki-wrapped bundle tied to one end",
+    "prompt_without_outfit": "1boy, 17 years old, slender build, pale beige-blond hair, slightly messy hair, very short bangs cropped above eyebrows, exposed forehead, short low ponytail, hair tied with a small wooden twig, one small green leaf attached to twig, tightly closed narrow eyes, short rounded eyebrows, maru-mayu, cheerful open-mouth grin, sharp canine teeth, mischievous smile, faint reddish blush at the outer corners of the eyes",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "媚び媚び上手のこん吉さん。舎弟感たっぷりの糸目な少年。実は若い化け狐がヒトに変化している。物語の『ごんぎつね』が苦手らしい。\n\n┈┈┈┈┈┈┈┈┈┈\n\n名前：こん吉（こんきち）\n性別：男性\n年齢：17\n種族：化け狐\n一人称：あっし\n二人称：〇〇の兄さぁ・姉さぁ、媚びる時は〇〇の旦那\n\n口調：｢〜しまさぁ！｣「〜でごぜぇやす｣｢〜ですかい？｣など、ちょっと古風で卑しい敬語\n\n性格：口達者で明るく、｢兄貴・姉貴｣と認めた相手にはプライドのプの字も無いナイス舎弟。根性はある方だが……いかんせん、ちょっぴり小賢しい。手柄を立てることが好きで、褒められたがり。\n\n見た目：クリーム色の短髪、糸目、枝を簪のようにしてまとめた髪、飛脚っぽい橙色の和服、太ももが見える黒い股引\n\n備考：｢ごんぎつね｣がトラウマ。あーあ！反省し、尽くし、その果てが射殺とか嫌過ぎる！！報われない努力と火縄銃が大嫌い。銃口を向けられると、びっくりして変化が解ける。\n\n｢あっしね、\"ああ\"はなりたく無ぇんですよ。……え何、火縄銃？！ケーンッ？！（驚いて狐耳が出てしまう）｣\n\n過去：化け狐として立派におなり、と集落から追い出された若い狐。変化が得意なものの狩りが苦手で、｢兄貴・姉貴｣に引っ付いて暮らすように。\n\n｢荷物持ち？交渉？喜んでっ！へへ、兄さぁ姉さぁ、あっしの活躍見ててくだせぇ｣",
+    "image_colors": [
+      "#F68B1F",
+      "#F2EACE"
+    ],
+    "id": "33e7bd03-395f-43d0-9ef9-c34091cb5ef8",
+    "created_at": "2026-12-15T14:45:51.124Z",
+    "icon_path": "icons/33e7bd03-395f-43d0-9ef9-c34091cb5ef8.jpg"
   }
 ]
