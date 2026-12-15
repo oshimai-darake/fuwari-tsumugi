@@ -1404,5 +1404,13 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "1078777e-de91-43d9-80c6-bd695ca89ded",
+    "character_name": "蓮水翠",
+    "owner_name": "まにゃ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
