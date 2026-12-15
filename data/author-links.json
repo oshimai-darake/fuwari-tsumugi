@@ -1396,5 +1396,13 @@
     "status": "confirmed",
     "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8053b586-dfd5-4914-9770-2b6371923deb",
+    "character_name": "ヴィトリオル･アトモア",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
