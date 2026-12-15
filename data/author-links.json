@@ -1425,16 +1425,16 @@
     "character_id": "81c0ab85-3e3e-45f4-bc4d-484bdb562d9b",
     "character_name": "泉まりあ",
     "owner_name": "maria",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "d1b7adb6-7cda-45e2-8578-1c881fa3ed1e",
     "candidate_profile_ids": []
   },
   {
     "character_id": "0a2dae29-fd1f-4ab1-98d6-898c0787f1cb",
     "character_name": "泉まり",
     "owner_name": "maria",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "d1b7adb6-7cda-45e2-8578-1c881fa3ed1e",
     "candidate_profile_ids": []
   }
 ]
