@@ -1380,5 +1380,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "fa163a7a-242d-4786-8fe7-7a71ca1c58d1",
+    "character_name": "御影",
+    "owner_name": "おれうなぎ食いてえ",
+    "status": "confirmed",
+    "profile_id": "f71d1beb-8932-49de-994a-c16e7120b9af",
+    "candidate_profile_ids": []
   }
 ]
