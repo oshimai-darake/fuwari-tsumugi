@@ -1420,5 +1420,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "81c0ab85-3e3e-45f4-bc4d-484bdb562d9b",
+    "character_name": "泉まりあ",
+    "owner_name": "maria",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
