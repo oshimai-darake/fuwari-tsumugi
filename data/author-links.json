@@ -1145,16 +1145,16 @@
     "character_id": "b414fc8f-1970-4f22-862c-2faa73da7467",
     "character_name": "ノイ（Noi）",
     "owner_name": "わん公",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "499c912b-4e38-48b4-b8a5-d29935e15e58",
     "candidate_profile_ids": []
   },
   {
     "character_id": "99e13195-e1e2-4767-8db5-45863c134b76",
     "character_name": "ミエル",
     "owner_name": "わん公",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "499c912b-4e38-48b4-b8a5-d29935e15e58",
     "candidate_profile_ids": []
   },
   {
