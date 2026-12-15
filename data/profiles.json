@@ -525,5 +525,27 @@
     "models": [],
     "loras": [],
     "id": "499c912b-4e38-48b4-b8a5-d29935e15e58"
+  },
+  {
+    "name": "burium",
+    "birthday": "",
+    "activities": [
+      "AIイラスト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "BLプロットを細々と制作しています",
+    "intro": "SDXL専のためTsubaki系の知見をいただきたく参加させていただきました\nSDXL系には無駄に詳しいかもしれません 詳しくないかもしれません 自作LoRAしか使ってこなかったのでたぶん詳しくないです",
+    "met": "",
+    "fuwari": "burium",
+    "models": [
+      "https://pixai.art/model/2047081674723549073?share_id=A3F8BE19-8692-4435-8EE8-C4FFDB66B775&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "loras": [
+      "https://pixai.art/model/2040665585439621229?share_id=5D9AB9B4-F21B-4B39-9ADA-7430FF472CA4&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2040667998507972175?share_id=ABAE4014-5B08-40F8-8D23-602C561E6660&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "39899ae5-0467-4fa4-abac-eee9bc2f6f79"
   }
 ]
