@@ -2969,5 +2969,17 @@
     "id": "1078777e-de91-43d9-80c6-bd695ca89ded",
     "created_at": "2026-12-15T12:21:21.527Z",
     "icon_path": "icons/1078777e-de91-43d9-80c6-bd695ca89ded.jpg"
+  },
+  {
+    "character_name": "リリス",
+    "owner_name": "まにゃ",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, dark fantasy anime illustration, clean bold lineart, flat shading with subtle gradients,\n1woman, mature female, pale white skin, very long wavy silver hair, side-parted hair, forehead, golden yellow eyes, tareme, gentle closed-mouth smile, mysterious alluring expression,\nblack classical fantasy dress with ornate gold embroidery, high collar, keyhole cutout on chest, gold-trimmed shoulder pauldrons, silver dangling teardrop earrings,",
+    "prompt_without_outfit": "masterpiece, best quality, dark fantasy anime illustration, clean bold lineart, flat shading with subtle gradients,\n1woman, mature female, pale white skin, very long wavy silver hair, side-parted hair, forehead, golden yellow eyes, tareme, mysterious alluring expression,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "【基本プロフィール】\n名前：リリス\n性別：女性\n身長：169cm\n\n【立場・二つ名】\n・魔王に仕える四大幹部の一人。\n・「誘惑するもの」と称される。\n・「ファム・ファタール」「夜の魔女」など、さまざまな二つ名を持つ。\n・現在は大悪魔だが、元は天界側の存在。\n\n【性格・人物像】\n・自由を愛し、自立心が強い。\n・魔王に仕えているものの、納得できない理由があれば普通に反抗することもある。\n・気分屋で享楽的。自由気ままに行動する。\n・他者の温もりを好む。\n・好き勝手に振る舞っているように見えるが、実際にはきちんと一線を弁えている。",
+    "id": "a947691e-bcd2-4a6d-945d-e216b3ffb81b",
+    "created_at": "2026-12-15T12:23:19.977Z",
+    "icon_path": "icons/a947691e-bcd2-4a6d-945d-e216b3ffb81b.jpg"
   }
 ]
