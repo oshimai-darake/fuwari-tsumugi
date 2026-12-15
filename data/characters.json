@@ -3034,5 +3034,22 @@
     "id": "fdfc2e33-8d6b-4c20-91e0-40f0f351546b",
     "created_at": "2026-12-15T14:28:11.596Z",
     "icon_path": "icons/fdfc2e33-8d6b-4c20-91e0-40f0f351546b.jpg"
+  },
+  {
+    "character_name": "緋炎",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, stylish anime illustration, bold clean dark lineart, dramatic shading, tall handsome mature adult man, muscular chest, male kemonomimi, reddish-black cat ears, two long forked reddish-black cat tails (nekomata tails) curving visibly beside his body, reddish-black hair with straight blunt bangs, long hime-cut side locks framing both sides of his face, and the rest of his long hair tied in a low single ponytail draped over one shoulder, wearing translucent tinted sunglasses lowered slightly on the bridge of his nose, clearly visible closed eyes, narrow slit eyes (itome), happy closed-eye smile lines, sharp shark-like teeth (giza-ba), gold rectangular vertical drop earrings, wearing a deep red button-up blouse unbuttoned down to his chest revealing his collarbone and pectoral muscles, paired with a fitted dark brown leather corset fastened with ornate gold buttons around his waist, black tailored trousers, black leather boots.",
+    "prompt_without_outfit": "masterpiece, best quality, stylish anime illustration, bold clean dark lineart, dramatic shading, tall handsome mature adult man, shirtless, bare chest, muscular chest, collarbone, pectoral muscles, male kemonomimi, reddish-black cat ears, two long forked reddish-black cat tails (nekomata tails) curving visibly beside his body, reddish-black hair with straight blunt bangs, long hime-cut side locks framing both sides of his face, and the rest of his long hair tied in a low single ponytail draped over one shoulder, wearing translucent tinted sunglasses lowered slightly on the bridge of his nose, clearly visible closed eyes, narrow slit eyes (itome), happy closed-eye smile lines, sharp shark-like teeth (giza-ba), gold rectangular vertical drop earrings",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：緋炎(ひえん)\n\n年齢：20歳(外見)\n\n性別：男\n\n性格：自己肯定感が高く、面倒見が良い\n\n身長：188cm\n\n一人称：俺\n\n容姿：赤みがかった黒髪、長髪パッツン\n　　　一つ結び、糸目、サングラス\n\n口調：何処か上から目線で、荒い\n　　　『〜だね』『〜だろう』\n　　　『〜かい』『〜だろうが』\n\n\n\n『詳細』\n万屋をしている猫獣人　\n\n大妖怪「火車」の血を引く\n外見年齢は若いが実際の年齢は…？\n\n繁華街の路地裏で、古びた万事屋『紅』を営む店主\n\n見た目はいかつく強面だが、中身は完全にマイペースで自由気ままな猫そのもの\n\n普段は縁側や屋根の上で昼寝をしており、面倒ごとは大嫌いだが、困っている人間や弱い妖を見捨てられないお人好しな兄貴分でもある\n\nたまにキセルを吸う\n\nなお万屋として働くにあたり、お代は毎度彼の気分によって変わる\n\n時によっては金を請求するが、マタタビを求めたり気に入った者にはお代と称して友達になってもらっている\n\nまた卑怯な者は大嫌いであり、ささやかな抵抗としてキセルの煙を吹きかける\n\nなお火車としての体裁は一応あるものの、人間達が怖がってしまったらまずいため炎はなるべく出さない\n\nまたほとんど火車としての仕事は放棄しているが、万屋の仕事として人ならざる者に頼まれたら渋々引き受ける",
+    "image_colors": [
+      "#9E1B1E",
+      "#161414",
+      "#3B241E"
+    ],
+    "id": "740e076a-dfd5-4c35-afcd-b913d72bb72f",
+    "created_at": "2026-12-15T14:43:41.496Z",
+    "icon_path": "icons/740e076a-dfd5-4c35-afcd-b913d72bb72f.jpg"
   }
 ]
