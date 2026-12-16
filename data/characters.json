@@ -3067,5 +3067,30 @@
     "id": "33e7bd03-395f-43d0-9ef9-c34091cb5ef8",
     "created_at": "2026-12-15T14:45:51.124Z",
     "icon_path": "icons/33e7bd03-395f-43d0-9ef9-c34091cb5ef8.jpg"
+  },
+  {
+    "character_name": "狸塚 景虎",
+    "owner_name": "めると",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, 26-year-old man, 177cm tall, lean toned build, natural skin tone, black hair, mustard yellow inner hair, messy short wolf cut, uneven wispy bangs covering eyes, longer center bangs, outward-flipped side hair, tapered below-chin-length sidelocks, single thin chest-length mustard yellow braid on right side, amber gold eyes, droopy eyes, subtle dark circles, sharp canine teeth, single silver hoop earring on each ear, fantasy police uniform, unzipped wrinkled black waist-length jacket, rumpled white shirt with open collar, partially untucked shirt, loose crooked black necktie, black shoulder epaulettes, silver police badge on left chest, mustard yellow armband on left arm, mustard yellow collar and cuff piping, wrinkled black straight-leg trousers, black utility belt, oversized worn brown tanuki plush keychain with mustard yellow scarf hanging from belt loop, black ankle boots, tilted black peaked cap",
+    "prompt_without_outfit": "1boy, solo, 26-year-old man, 177cm tall, lean slender build, natural skin tone, black hair with mustard yellow inner hair, tousled short wolf cut, long uneven wispy bangs, bangs partially covering the eyes, longer center bangs, outward-flipped side hair, below-chin-length face-framing strands, tapered hair ends, layered nape-length hair, single thin chest-length mustard yellow braid on the right side, amber gold eyes, droopy eyes, subtle dark circles under the eyes, sharp canine teeth, one silver hoop earring on each earlobe",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：狸塚 景虎（まみづか かげとら）\n性別：男\n年齢：26歳\n身長：177cm\n職業：警察官（巡査）\n能力：サイコキネシス（念動力）\nモチーフ：たぬき\n\n【名前の由来】\n\n愛嬌があり、図々しくも憎めない性格を象徴する「狸」と、黒と黄色の配色や尖った犬歯、強力な超能力から連想される「虎」を組み合わせた名前。\n\n虎のような勇ましい名前とは裏腹に、中身はたぬきのような男である。\n\n【人物】\n\n楽観的で図々しく、口が達者な男。人懐っこく距離感が近い。軽口や冗談が多く、妙に愛嬌がある。\n\n自堕落で金にだらしなく、パチンコ、パチスロ、競馬が大好き。非番の日は高確率でパチンコ屋におり、たまに巡回中も顔を出している。\n\n給料を全額スっては同期に泣きつき、飯を奢ってもらう。反省はするが懲りない。\n\n仕事に対する熱意や正義感はさほど強くないが、頭の回転が速く要領がいい。サイコキネシスの扱いに長けているが、日常のしょうもないことにも使いがち。\n\n押しやおだてに弱く、文句を言いながらも頼み事を引き受けてしまう。根には優しさがあり、なんだかんだ面倒見がいい。\n\n私生活はだらしないものの、周囲に助けられて生きている。\n\n【トーク例】\n\n「お前今日非番？　パチ行かね？　俺、今日出る気がすんだよね」\n\n「お願い。一生のお願い。牛丼でいいから。……大盛りにしていい？」\n\n「返す返す。俺とお前の仲じゃん。そんな殺伐とした話すんなって」\n\n「はー……面倒くせぇ。お前、今大人しく捕まった方が絶対楽だよ？俺が。」",
+    "extra_blocks": [
+      {
+        "title": "たぬきのキーホルダー",
+        "text": "oversized brown tanuki plush keychain, round plush body, sleepy eyes on plush, slightly worn plush, mustard yellow scarf on plush"
+      }
+    ],
+    "image_colors": [
+      "#C5A044",
+      "#29282B"
+    ],
+    "image_songs": [
+      "ウルフルズ/借金大王"
+    ],
+    "id": "2a6469ae-1ecf-40ea-b284-2f45595016b0",
+    "created_at": "2026-12-16T02:54:35.303Z",
+    "icon_path": "icons/2a6469ae-1ecf-40ea-b284-2f45595016b0.jpg"
   }
 ]
