@@ -1460,5 +1460,13 @@
     "status": "confirmed",
     "profile_id": "1b8f88cb-4add-4140-8fe1-3d57b6d3ad2a",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "2a6469ae-1ecf-40ea-b284-2f45595016b0",
+    "character_name": "狸塚 景虎",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
   }
 ]
