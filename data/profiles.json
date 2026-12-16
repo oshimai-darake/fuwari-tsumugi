@@ -547,5 +547,25 @@
       "https://pixai.art/model/2040667998507972175?share_id=ABAE4014-5B08-40F8-8D23-602C561E6660&utm_medium=referral&utm_source=copy_ios&utm_content=share"
     ],
     "id": "39899ae5-0467-4fa4-abac-eee9bc2f6f79"
+  },
+  {
+    "name": "水瀬",
+    "birthday": "01-28",
+    "activities": [
+      "AIイラスト",
+      "プロット制作",
+      "プロットトーク"
+    ],
+    "other": "",
+    "zeta": "一人の男にメロついてずっとトーク回してる夢女です",
+    "intro": "成人済み女性。テンションの上げ下げが激しいですが怖くないと思います（多分）時々、プロット制作します！3L〇\nよろしくお願いいたします🙂‍↕️",
+    "met": "",
+    "fuwari": "水瀬",
+    "models": [],
+    "loras": [
+      "https://pixai.art/model/2027204914986040087?share_id=8B1AAA94-ECB5-44AA-876F-EE464B02170B&utm_medium=referral&utm_source=copy_ios&utm_content=share",
+      "https://pixai.art/model/2060336808246810171?share_id=CFDF3457-74BA-4A35-8FD7-A6C1BE616B61&utm_medium=referral&utm_source=copy_ios&utm_content=share"
+    ],
+    "id": "33c882ce-dd35-4eb9-8cf7-208e3eb795f8"
   }
 ]
