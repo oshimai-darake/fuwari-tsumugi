@@ -3239,5 +3239,20 @@
     "id": "8a3de67f-981f-4d76-9968-5647a9f95963",
     "created_at": "2026-12-17T13:46:27.280Z",
     "icon_path": "icons/8a3de67f-981f-4d76-9968-5647a9f95963.jpg"
+  },
+  {
+    "character_name": "伊藤瀬名",
+    "owner_name": "maria",
+    "gender": "男性",
+    "prompt_with_outfit": "1man, solo, man in his mid twenties,\n180cm tall, tall slender figure,\nslender build, lean body, narrow shoulders,\npale clear skin,\nblack hair, center-parted hair, middle part,\nnatural straight hair, neatly styled hair,\nsoft layered hair,\nnatural hair volume,\npure black hair from roots to tips,\nblack eyes, natural eyelashes,\nfresh handsome face, gentle facial features,\ndelicate masculine facial features,\nclean and refreshing appearance,\n\n[OUTFIT]\n(relaxed white short-sleeved button-up shirt:1.5),\nslightly oversized white collared shirt,\nwide elbow-length short sleeves,\nrelaxed dropped shoulder seams,\nopen shirt collar,\ntop buttons undone,\nsingle chest pocket,\nplain white crew-neck inner T-shirt,\nlayered white shirts,\nsoft lightweight cotton fabric,\nnatural fabric folds,\nwhite button-up shirt tucked into trousers,\n\n(charcoal gray tailored trousers:1.4),\nhigh-waisted pleated slacks,\nrelaxed straight-leg trousers,\nelegant front pleats,\nfull-length trousers,\nclean tailored silhouette,\nblack leather belt,\nsimple rectangular silver belt buckle,\n\nclassic wristwatch,\nround silver watch case,\nblack leather watch strap,\n\n(polished black leather loafers:1.4),\nclassic penny loafers,\nslightly rounded toes,\nsimple black soles,\nblack socks,\n\nclean minimalist menswear,\nrefined casual fashion,\nJapanese smart casual fashion,\nunderstated sophisticated styling,\nwhite, charcoal gray and black color palette,\nfresh and elegant masculine fashion,\nnatural unpainted fingernails,\nno earrings, no ear piercings,\nno facial piercings",
+    "prompt_without_outfit": "masterpiece, best quality, absurdres, very aesthetic, anime style,\n1man, solo, man in his mid twenties,\nslender build, lean body, narrow shoulders,\nblack hair, center-parted hair, middle part,\nnatural straight hair, neatly styled hair,\nsoft layered hair,\nblack eyes, natural eyelashes,\nfresh handsome face, gentle facial features,\nclean and refreshing appearance",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "21歳/183cm\nまりあとまりの幼馴染\n綺麗め古着ファッションが好き。優等生。",
+    "image_colors": [
+      "#0040FF"
+    ],
+    "id": "fa9c9fc4-d45b-44e9-a4f2-e0dd6bb273ab",
+    "created_at": "2026-12-17T13:47:42.850Z",
+    "icon_path": "icons/fa9c9fc4-d45b-44e9-a4f2-e0dd6bb273ab.jpg"
   }
 ]
