@@ -1532,5 +1532,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "fa9c9fc4-d45b-44e9-a4f2-e0dd6bb273ab",
+    "character_name": "伊藤瀬名",
+    "owner_name": "maria",
+    "status": "confirmed",
+    "profile_id": "d1b7adb6-7cda-45e2-8578-1c881fa3ed1e",
+    "candidate_profile_ids": []
   }
 ]
