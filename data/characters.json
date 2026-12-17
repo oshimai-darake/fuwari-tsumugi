@@ -3183,5 +3183,23 @@
     "id": "d8df9450-ac95-4e4f-b51a-d5d472c6d91c",
     "created_at": "2026-12-17T13:40:10.384Z",
     "icon_path": "icons/d8df9450-ac95-4e4f-b51a-d5d472c6d91c.jpg"
+  },
+  {
+    "character_name": "スイ",
+    "owner_name": "澱",
+    "gender": "男性",
+    "prompt_with_outfit": "solo adult man, androgynous appearance, slender silhouette, very pale porcelain skin, cool gray eyes, half-lidded eyes, calm detached expression, muted steel-blue hair, jellyfish haircut, rounded layered upper hair, long wispy lower layers past shoulders, soft uneven bangs, long face-framing strands, slightly messy airy hair, multiple silver ear piercings, small silver hoop earrings, silver helix piercings, silver ear cuffs,\n\nY2K tech punk streetwear, black and washed charcoal color palette, oversized black short-sleeve game shirt, white double stripes on sleeves, black arm warmers, oversized washed black denim long shorts, knee-length, very wide baggy silhouette, large cargo pockets, hanging denim straps, silver hardware, black high-top platform sneakers, thick off-white soles, light-colored laces, multiple thin silver rings, dark alternative aesthetic, androgynous streetwear, bare neck",
+    "prompt_without_outfit": "solo adult man, androgynous appearance, slender silhouette, very pale porcelain skin, cool gray eyes, half-lidded eyes, calm detached expression, muted steel-blue hair, jellyfish haircut, rounded layered upper hair, long wispy lower layers past shoulders, soft uneven bangs, long face-framing strands, slightly messy airy hair, multiple silver ear piercings, small silver hoop earrings, silver helix piercings, silver ear cuffs",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "",
+    "image_colors": [
+      "#97B5D1"
+    ],
+    "image_songs": [
+      "水星 (feat.オノマトペ大臣)/tofubeats"
+    ],
+    "id": "471ad4e4-67b9-4fb5-9ba2-e9686221e802",
+    "created_at": "2026-12-17T13:41:59.065Z",
+    "icon_path": "icons/471ad4e4-67b9-4fb5-9ba2-e9686221e802.jpg"
   }
 ]
