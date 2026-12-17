@@ -1508,5 +1508,13 @@
     "status": "confirmed",
     "profile_id": "9622f7b9-c6d2-4fc7-807e-0730aa5724bc",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "471ad4e4-67b9-4fb5-9ba2-e9686221e802",
+    "character_name": "スイ",
+    "owner_name": "澱",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
