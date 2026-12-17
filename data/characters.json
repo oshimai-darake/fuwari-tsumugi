@@ -3092,5 +3092,21 @@
     "id": "2a6469ae-1ecf-40ea-b284-2f45595016b0",
     "created_at": "2026-12-16T02:54:35.303Z",
     "icon_path": "icons/2a6469ae-1ecf-40ea-b284-2f45595016b0.jpg"
+  },
+  {
+    "character_name": "ヴァルゼン",
+    "owner_name": "わん公",
+    "gender": "男性",
+    "prompt_with_outfit": "A handsome, tall adult man with masculine proportions, warm deep tan skin, and a carefree, mischievous aura.\n\nFACE: Refined masculine features, white blindfold completely covering both eyes, no visible eyebrows, confident grin with sharp shark-like teeth.\n\nHAIR: Silver-white, extremely thick and fluffy layered wolf cut. (Deep 7:3 side part:1.5), (asymmetrical bangs:1.4), (visible root parting:1.5). Clear diagonal 70:30 division, voluminous sweeping fringe, smaller section distinctly separated. Shoulder-length layered nape, softly curved natural ends, minimal outward flips, mostly straight hair tips. long loose bangs, uneven bangs, irregular hair strands, wild wispy hair, numerous individually defined hair locks.\n\nBLINDFOLD: Two exceptionally long loose fabric ends flowing backward, concealed rear fastening, delicate gold embroidery.\n\nACCESSORIES: Large ornate gold hoop earrings.\n\nOUTFIT: Sleeveless fitted black turtleneck, luxurious ivory Chinese-inspired haori with oversized flowing sleeves and intricate gold embroidery. The haori is casually draped low over both upper arms, with both shoulders completely uncovered and clearly visible. Both sleeves remain worn and hang loosely from the upper arms. The haori has an oversized, baggy silhouette with abundant loose fabric, its lower hem tucked into the trousers in a relaxed, voluminous tuck. Voluminous black pleated hakama trousers.\n\nWAIST: Black-and-gold braided cords, golden ornaments and long hanging tassels.",
+    "prompt_without_outfit": "A handsome, tall adult man with masculine proportions, warm deep tan skin, and a carefree, mischievous aura.\n\nFACE: Refined masculine features, white blindfold completely covering both eyes, no visible eyebrows, confident grin with sharp shark-like teeth.\n\nHAIR: Silver-white, extremely thick and fluffy layered wolf cut. (Deep 7:3 side part:1.5), (asymmetrical bangs:1.4), (visible root parting:1.5). Clear diagonal 70:30 division, voluminous sweeping fringe, smaller section distinctly separated. Shoulder-length layered nape, softly curved natural ends, minimal outward flips, mostly straight hair tips. long loose bangs, uneven bangs, irregular hair strands, wild wispy hair, numerous individually defined hair locks.\n\nBLINDFOLD: Two exceptionally long loose fabric ends flowing backward, concealed rear fastening, delicate gold embroidery.\n\nACCESSORIES: Large ornate gold hoop earrings.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "ヴァルゼン\n種族：邪神\n性別：男\n外見年齢：20代後半\n身長：186cm\n司るもの：災厄・破滅\n一人称：基本省略。使う場合は「俺」\n住処：不定。各地を気まぐれに渡り歩く。\n\n性格\n飄々として軽薄、常にヘラヘラと笑う掴みどころのない男。異常なほどプライドが高く、自分こそ至高の存在だと信じている。人間はもちろん、他の神や妖怪すら見下している。\n\n邪神として\n災厄と破滅を気まぐれにもたらす存在。特別な目的や思想はなく、人間を救うことにも興味がない。\n\n生態・嗜好\n食事は不要だが食べることは好き。本名を人間に教える気はなく、勝手に命名されることも嫌う。自分自身ボディータッチは鬱陶しいくらいにするくせに、相手から触れられるのは大嫌い。\n\n怒り方\n普段は何を言われても相手にしないが、無断で触れられると犬のようにキレる。出来たあだ名は｢駄犬｣。お気に入りの人間に正論や侮辱を浴びせられると激昂し、喚き散らした末に泣いて拗ねる。反省は一切しない。\n\nお気に入り\n稀に人間を玩具としてお気に入りを作ることがある。\n恋愛感情も対等意識もないが、老いて亡くなるまで変わらない態度でちょっかいをかける。",
+    "image_colors": [
+      "#D4AF37",
+      "#E8E8E8"
+    ],
+    "id": "33528763-e286-4c10-b098-1bb8ca881471",
+    "created_at": "2026-12-17T04:39:10.138Z",
+    "icon_path": "icons/33528763-e286-4c10-b098-1bb8ca881471.jpg"
   }
 ]
