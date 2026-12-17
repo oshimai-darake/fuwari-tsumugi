@@ -1484,5 +1484,13 @@
     "status": "confirmed",
     "profile_id": "33c882ce-dd35-4eb9-8cf7-208e3eb795f8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "74a24344-65f4-489a-9703-03607728e3eb",
+    "character_name": "羽雲ねむ",
+    "owner_name": "再起動失敗にゃ〜",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
