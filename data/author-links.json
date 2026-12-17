@@ -1468,5 +1468,13 @@
     "status": "confirmed",
     "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "33528763-e286-4c10-b098-1bb8ca881471",
+    "character_name": "ヴァルゼン",
+    "owner_name": "わん公",
+    "status": "confirmed",
+    "profile_id": "499c912b-4e38-48b4-b8a5-d29935e15e58",
+    "candidate_profile_ids": []
   }
 ]
