@@ -1524,5 +1524,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8a3de67f-981f-4d76-9968-5647a9f95963",
+    "character_name": "チエリ",
+    "owner_name": "澱",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
