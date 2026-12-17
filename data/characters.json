@@ -3220,5 +3220,24 @@
     "id": "8981e528-81d5-4a06-9131-72d2ab46e504",
     "created_at": "2026-12-17T13:45:12.506Z",
     "icon_path": "icons/8981e528-81d5-4a06-9131-72d2ab46e504.jpg"
+  },
+  {
+    "character_name": "チエリ",
+    "owner_name": "澱",
+    "gender": "女性",
+    "prompt_with_outfit": "1girl, solo, fresh facial features, smooth clear skin, balanced build,\n\nwaist-length hair, long flowing hair, loose fluffy hair, soft airy volume, gentle waves, double buns, odango hairstyle, asymmetrical bangs, uneven fringe, partially exposed forehead, hime sidelocks, blunt cheek-length sidelocks framing the face, blonde hair, gradient hair, blue hair tips, smooth gradient from blonde roots to blue tips,\n\nlarge round eyes, big round irises, blue eyes, glossy eyes, clear eye highlights, worried eyebrows, natural delicate eyelashes, finely separated upper and lower eyelashes, natural lash spacing and flow, neither too long nor too thick, carefully drawn lower lashes, elegant eye details, light freckles scattered across the nose and cheeks,\n\n1960s space age fashion, retro mod fashion, matching solid mint green two-piece shorts suit, cropped boxy jacket ending above the waist, oversized white Peter Pan collar, elbow-length bell sleeves, three large white round front buttons, vanilla cream high-neck inner top, high-waisted mint green tailored shorts, slightly flared shorts legs, matte structured fabric, opaque white tights, white patent leather knee-high go-go boots, rounded toes, low block heels, large glossy cherry red spherical earrings",
+    "prompt_without_outfit": "1girl, solo, fresh facial features, smooth clear skin, balanced build,\n\nwaist-length hair, long flowing hair, loose fluffy hair, soft airy volume, gentle waves, double buns, odango hairstyle, asymmetrical bangs, uneven fringe, partially exposed forehead, hime sidelocks, blunt cheek-length sidelocks framing the face, blonde hair, gradient hair, blue hair tips, smooth gradient from blonde roots to blue tips,\n\nlarge round eyes, big round irises, blue eyes, glossy eyes, clear eye highlights, worried eyebrows, natural delicate eyelashes, finely separated upper and lower eyelashes, natural lash spacing and flow, neither too long nor too thick, carefully drawn lower lashes, elegant eye details, light freckles scattered across the nose and cheeks",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "",
+    "image_colors": [
+      "#59C9E8",
+      "#F5D76E"
+    ],
+    "image_songs": [
+      "クリームで会いにいけますか/ずっと真夜中でいいのに。"
+    ],
+    "id": "8a3de67f-981f-4d76-9968-5647a9f95963",
+    "created_at": "2026-12-17T13:46:27.280Z",
+    "icon_path": "icons/8a3de67f-981f-4d76-9968-5647a9f95963.jpg"
   }
 ]
