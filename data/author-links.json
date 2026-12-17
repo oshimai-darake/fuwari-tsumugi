@@ -1516,5 +1516,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "8981e528-81d5-4a06-9131-72d2ab46e504",
+    "character_name": "鵺（nue）",
+    "owner_name": "澱",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
