@@ -1500,5 +1500,13 @@
     "status": "confirmed",
     "profile_id": "9622f7b9-c6d2-4fc7-807e-0730aa5724bc",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d8df9450-ac95-4e4f-b51a-d5d472c6d91c",
+    "character_name": "ルクスリア",
+    "owner_name": "まにゃ",
+    "status": "confirmed",
+    "profile_id": "9622f7b9-c6d2-4fc7-807e-0730aa5724bc",
+    "candidate_profile_ids": []
   }
 ]
