@@ -1476,5 +1476,13 @@
     "status": "confirmed",
     "profile_id": "499c912b-4e38-48b4-b8a5-d29935e15e58",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "325fd257-7e65-4bcd-8fd7-a6b362ca5e1a",
+    "character_name": "水瀬",
+    "owner_name": "水瀬",
+    "status": "confirmed",
+    "profile_id": "33c882ce-dd35-4eb9-8cf7-208e3eb795f8",
+    "candidate_profile_ids": []
   }
 ]
