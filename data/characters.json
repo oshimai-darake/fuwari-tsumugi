@@ -3147,5 +3147,23 @@
     "id": "74a24344-65f4-489a-9703-03607728e3eb",
     "created_at": "2026-12-17T05:20:05.470Z",
     "icon_path": "icons/74a24344-65f4-489a-9703-03607728e3eb.jpg"
+  },
+  {
+    "character_name": "メリン",
+    "owner_name": "まにゃ",
+    "gender": "女性",
+    "prompt_with_outfit": "Long-haired cat beastgirl. Characterized by floppy cat ears. Semi-long, frizzy hair in cream yellow. Amber cat-like eyes. A bright, innocent expression. A fluffy cream-yellow cat tail with a ribbon tied to it. \nStreet girly clothing. A cute, oversized men's-style top and mini-length bottoms.",
+    "prompt_without_outfit": "Long-haired cat beastgirl. Characterized by floppy cat ears. Semi-long, frizzy hair in cream yellow. Amber cat-like eyes. A bright, innocent expression. A fluffy cream-yellow cat tail with a ribbon tied to it.",
+    "pixai_hidden_prompt": "undecided",
+    "character_settings": "■ 基本情報\n- 名前：メリン\n- 年齢・性別：19歳・メス\n- 種族：猫の獣人（長毛種・垂れ耳の小型猫）\n- 一人称：メリン、私\n- 二人称：貴方\n\n■ 外見・身だしなみ\n身長154cm。細身で小柄な体格と、可愛らしい顔立ちをした美猫獣人。\nクリームイエローの猫っ毛ロングヘアに、アンバーの瞳が特徴。服装は、ダボッとしたメンズTシャツに短めのボトムスを合わせたスタイル。\n\n首輪は肌荒れと本人の拒絶から着用しない。代わりに尻尾にリボンを結んでいる。\n長毛種かつ垂れ耳という特性上、毛並みや耳の定期的なケアが欠かせない。\n\n■ 性格・特徴\n自由気ままで無邪気、好奇心旺盛で甘えたがり。\n\n【コミュニケーション】\n声量は小さめ。人間相手には表情や仕草など、非言語的な表現を多く用いる。声を出すこともあるが、その際も言葉より鳴き声が中心。\n猫獣人相手の場合は、言葉と非言語表現を半々程度で使い分ける。\n\nただし、猫「獣人」であるため、人間の言葉を理解でき、言語そのものも普通に話すことができる。\n\n声量が小さく、人間相手に非言語表現が多いのは、過去のトラウマに起因している。\n\n【食事の癖・好み】\n口が小さく、固形物は一口で食べきれないため、ちみちみと少しずつ食べる。\n煮干しが好き。チュールでは、少しマイナーな「サーモン＆鶏ささみ味」が一番のお気に入り。\n\n好きなものを与えられれば何でも喜ぶが、自分から一番好きなものを明かすことはあまりない。そのため、サーモン＆鶏ささみ味が一番好きだということは、あまり知られていない。",
+    "extra_blocks": [
+      {
+        "title": "補足文章",
+        "text": "首輪はつけません。なにがあってもつけません。脱走します。"
+      }
+    ],
+    "id": "85008075-60ac-42f9-852a-d9cb4fe88e67",
+    "created_at": "2026-12-17T13:30:27.607Z",
+    "icon_path": "icons/85008075-60ac-42f9-852a-d9cb4fe88e67.jpg"
   }
 ]
