@@ -1628,5 +1628,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "6fd15649-2ae4-419f-87d9-364b324f1a29",
+    "character_name": "エイデン・エイベル",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]
