@@ -3301,5 +3301,22 @@
     "id": "27025749-cd86-4abd-bcd0-5dfd6ccec209",
     "created_at": "2026-12-18T08:25:31.954Z",
     "icon_path": "icons/27025749-cd86-4abd-bcd0-5dfd6ccec209.jpg"
+  },
+  {
+    "character_name": "ユアル・ノスト",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, dark fantasy anime illustration, gothic aristocratic aesthetic, elegant androgynous adult man, tall slender build, pale porcelain skin, beautiful mysterious face,\n\n(rich golden blonde hair:1.3), warm champagne gold hair, glossy golden hair, (pin-straight blunt bob haircut:1.4), (Japanese okappa hairstyle:1.3), symmetrical jaw-length straight hair with sharp horizontal blunt ends and straight full bangs reaching eyebrows, one single thin three-strand braid hanging from the left side near the ear to the shoulder with an antique gold braid ornament,\n\n(pitch-black irises:1.5), (jet-black eyes with a tiny white dot pupil in the center:1.5), white sclera, unnatural supernatural eyes,\n\nYatagarasu raven entity, exactly two large glossy jet-black raven feather ornaments growing symmetrically from the back of the head on each side and curving forward to frame the face,\n\nornate Victorian gothic aristocratic outfit, luxurious black double-breasted waistcoat with intricate antique gold filigree embroidery, gold buttons, and delicate gold chains, extravagant multi-layered white ruffled lace jabot, voluminous white puff sleeves with ornate black lace cuffs, black trousers,\n\nlarge matching crimson red gemstone drop earrings in antique gold settings, elaborate ruby brooch at the center of the chest.",
+    "prompt_without_outfit": "masterpiece, best quality, dark fantasy anime illustration, gothic aristocratic aesthetic, elegant androgynous adult man, tall slender build, pale porcelain skin, beautiful mysterious face,\n\n(rich golden blonde hair:1.3), warm champagne gold hair, glossy golden hair, (pin-straight blunt bob haircut:1.4), (Japanese okappa hairstyle:1.3), symmetrical jaw-length straight hair with sharp horizontal blunt ends and straight full bangs reaching eyebrows, one single thin three-strand braid hanging from the left side near the ear to the shoulder with an antique gold braid ornament,\n\n(pitch-black irises:1.5), (jet-black eyes with a tiny white dot pupil in the center:1.5), white sclera, unnatural supernatural eyes,\n\nYatagarasu raven entity, exactly two large glossy jet-black raven feather ornaments growing symmetrically from the back of the head on each side and curving forward to frame the face,\n\nlarge matching crimson red gemstone drop earrings in antique gold settings.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：ユアル・ノスト\n\n年齢：27歳\n\n性別：男\n\n性格：自由奔放、好奇心旺盛\n\n身長：190cm\n\n一人称：私\n\n容姿：金髪おかっぱ、小さな三つ編み\n　　　黒い瞳、頭に二つの黒い羽根\n　　　キッチリとした服\n\n口調：静かで、芯がつよい\n　　　『〜だ』『〜だからな』\n　　　『〜だろ』『〜だった』\n\n\n\n『詳細』\n希少種である八咫烏の男\n\n貴族であり、優雅な暮らしをしているがそれと同時に世間知らず\n\n好奇心旺盛であり、窓から外を眺めて面白そうな物を見つけると躊躇うこと無く窓から飛び降りる\n\n光る物、珍しいものが好きであり宝石は特に好き\n\nだが理由が綺麗だから、というなんとも幼稚なものであり\n\n礼儀作法もしっかりしているが彼の性格は何処か子供のよう\n\nまた危機感が欠如しており、彼を攫おうと狙う者達の存在にも中々気が付かない程である\n\nとある事情で拾ったシエルが大好きであり、常に傍にいたいほど\n\nなお拾った理由は単純に遊びたいからであり、従者として雇ったのも一緒に居るための口実である\n\n本人はあまり仕事をさせたくないがシエルがしてしまう為、渋々見守っている\n\n少し騙されやすい\n\nまた能力を持っており人々を導いていくという能力である\n\nその人物が行きたい道を示す\n\n迷子の子供が助かったり\n見たことのない道を見つけられたり\n仕事で躓いた人間の道が開けたり\n行くべき場所を示したり\n\nその大抵は彼が口頭で伝えるか、光の道が能力の対象となった者に見えるかである\n\nなお、心の内の道の話の場合、その道が正しいとは限らない\n\n紅茶が好き",
+    "image_colors": [
+      "#141416",
+      "#D8A868",
+      "#9E1B1E"
+    ],
+    "id": "e048833b-1118-41a3-af00-d3136f2f828a",
+    "created_at": "2026-12-18T08:27:08.704Z",
+    "icon_path": "icons/e048833b-1118-41a3-af00-d3136f2f828a.jpg"
   }
 ]
