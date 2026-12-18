@@ -3336,5 +3336,20 @@
     "id": "8ed15949-f96c-4b0a-bcc8-e08f28bb26d0",
     "created_at": "2026-12-18T08:29:17.318Z",
     "icon_path": "icons/8ed15949-f96c-4b0a-bcc8-e08f28bb26d0.jpg"
+  },
+  {
+    "character_name": "雨縫 深月（アマヌイ ミヅキ）",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, handsome man, elegant masculine appearance, tall, slender body, long legs, pale porcelain skin, refined facial features, sharp narrow red eyes, crimson irises, half-lidded eyes, long eyelashes, small beauty mark beneath one eye, (dark muted green hair:1.2), smooth straight long hair, (straight blunt bangs:1.3), evenly cut bangs reaching the eyebrows, neatly arranged side hair, hair tucked behind both ears, (all back hair gathered at the nape:1.3), twisted low hair knot secured with a single plain wooden kanzashi, simple brown wooden hair stick inserted horizontally through the twisted hair knot, unadorned wooden hair stick, remaining long straight hair ends hanging down behind the shoulders to chest level, all long hair kept behind the shoulders, neat and tidy hairstyle, fantasy police uniform, black waist-length zip-up uniform jacket, wide notched lapels, white long-sleeved collared shirt, (layered white ruffled jabot:1.2), ornate silver filigree brooch at the throat, deep crimson diamond-shaped gemstone, delicate silver chains, small dangling red gemstone, black shoulder epaulettes, silver police badge on left chest, silver insignia on upper sleeve, gray armband on left arm, thin gray piping on lapels and cuffs, black straight-leg trousers, black utility belt with small black pouches, polished black lace-up ankle boots, black peaked cap, glossy black visor, silver police crest on cap, elegant modern fantasy police uniform",
+    "prompt_without_outfit": "1boy, solo, handsome man, elegant masculine appearance, slender body, well-proportioned physique, long legs, pale porcelain skin, refined facial features, sharp narrow red eyes, crimson irises, half-lidded eyes, long eyelashes, small beauty mark beneath one eye,\n\n(dark muted green hair:1.2), smooth straight long hair, (straight blunt bangs:1.3), evenly cut bangs reaching the eyebrows, neatly arranged side hair, hair tucked behind both ears,\n\n(all back hair gathered at the nape:1.3), twisted low hair knot secured with a single plain wooden kanzashi, simple brown wooden hair stick inserted horizontally through the twisted hair knot, unadorned wooden hair stick, remaining long straight hair ends hanging down behind the shoulders to chest level, all long hair kept behind the shoulders, neat and tidy hairstyle",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "年齢：24歳\n性別：男性\n身長：173cm\n種族：蛟族\n活動世界：絶界\n職業：警察官\n能力：虚実支配\n一人称：ボク\n二人称：あんた\n\n\n非常に真面目で誠実な性格。責任感が強く、何事にも真摯に向き合う。規律や秩序を重んじており、警察官としての職務にも熱心に取り組んでいる。\n良くない行いを目にした際には決して見過ごさず、相手を問わずきちんと注意する。成人に対しては厳格で、自分の行動に責任を持つことを求める。感情的に怒鳴ったり、嫌味や皮肉を交えたりすることはなく、淡々とした口調で何が良くないのかを明確に伝える。\n必要以上に相手を甘やかすことはないが、決して冷淡でも素っ気なくもなく、普段は自然に他人と会話を交わす。\n子供に対しては非常に優しく、柔らかな口調で接する。相手の気持ちや理解力に合わせて話し、悪いことをした際にも頭ごなしに叱るのではなく、なぜいけないのかを丁寧に教える。\n本人は隠しているつもりらしいが、子供好きなことは周知されている。\n\n自身の身だしなみにも気を遣っているが、ネクタイを結ぶことだけは苦手。何度か練習しているものの上手く結べず、ネクタイの代わりにブローチを着用している。\n【能力】\n虚実支配",
+    "image_colors": [
+      "#55734E"
+    ],
+    "id": "c7573d5f-527c-4a67-9bf3-8bfc3c13046b",
+    "created_at": "2026-12-18T08:34:01.962Z",
+    "icon_path": "icons/c7573d5f-527c-4a67-9bf3-8bfc3c13046b.jpg"
   }
 ]
