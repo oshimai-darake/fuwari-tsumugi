@@ -1470,7 +1470,7 @@
     "prompt_with_outfit": "1boy, solo, androgynous, cute yet edgy, punk streetwear, jirai kei elements, subtle gothic influence, visual kei influence, Japanese alternative street fashion, cropped wolf cut, heavily layered short hair, razor-cut layers, feathered ends, cropped nape, very short feathered nape, short wolf nape, chin-length face-framing sidelocks, chin-length face-framing strands, separate face-framing strands, thin face-framing hair, face-framing hair longer than the nape, wispy straight bangs covering eyebrows, straight airy bangs, flat bangs, bangs not parted, pastel pink hair, dusty pink hair, single thick white front streak, central white front streak, white money piece, soft pink eyes, sleepy half-lidded eyes, long eyelashes, pale skin, light blush, delicate youthful face, slender face, narrow jaw, small nose, soft lips, pretty boy, androgynous beauty, mischievous smile, tongue out, silver tongue piercing, visible tongue piercing, silver lower lip ring, silver lip piercing, small fang, multiple black ribbon hair clips, black cross hairpins, industrial piercing, multiple silver ear piercings, ear cuff, dangling cross earrings, black leather choker, layered silver necklaces, cross pendants, heart pendant, silver chains, safety pin accessories, silver rings, black nail polish, fingerless gloves, extra oversized hoodie, hoodie falling off one shoulder, sleeves covering the hands, distressed oversized black graphic t-shirt with pink graphic print, oversized shirt covering most of the shorts, black distressed short shorts mostly hidden beneath the oversized shirt, black leather harness, leather shoulder straps, layered belts, hanging straps, heart-shaped metal ornaments, multiple leather thigh straps, black garter straps, asymmetrical leg straps, bandage on one knee, black loose leg warmers, chunky Japanese platform boots, rounded toe platform boots, thick platform soles, multiple buckle straps, heart buckles, cross decorations, black, dusty pink and silver color palette, fashionable, rebellious",
     "prompt_without_outfit": "1boy, solo, androgynous, cute yet edgy, jirai kei elements, cropped wolf cut, heavily layered short hair, razor-cut layers, feathered ends, cropped nape, very short feathered nape, short wolf nape, chin-length face-framing sidelocks, chin-length face-framing strands, separate face-framing strands, thin face-framing hair, face-framing hair longer than the nape, wispy straight bangs covering eyebrows, straight airy bangs, flat bangs, bangs not parted, pastel pink hair, dusty pink hair, single thick white front streak, central white front streak, white money piece, soft pink eyes, sleepy half-lidded eyes, long eyelashes, pale skin, light blush, delicate youthful face, slender face, narrow jaw, small nose, soft lips, pretty boy, androgynous beauty, mischievous smile, tongue out, silver tongue piercing, visible tongue piercing, silver lower lip ring, silver lip piercing, small fang, multiple black ribbon hair clips, black cross hairpins, industrial piercing, multiple silver ear piercings, ear cuff, dangling cross earrings, black leather choker, layered silver necklaces, cross pendants, heart pendant, silver chains, silver rings, black nail polish",
     "pixai_hidden_prompt": "allowed",
-    "character_settings": "名前：花崎 愛留\n年齢：22歳\n性別：男\n身長：167cm\n体重：51kg\n血液型：B型\n誕生日：2月14日\n\n性格\n\n表向き\n* ぶりっ子\n* 距離近い\n* 甘え上手\n* 人懐っこい\n\n本性\n* 生意気\n* 負けず嫌い\n* 口悪い\n* ちょっと煽る\n\n趣味\n* 自撮り\n* 配信視聴\n* 音ゲー\n* SNS巡回\n* アクセサリー集め\n* ネイル\n\n好き\n* 可愛いと言われること\n* 独占欲\n* 特別扱い\n* ぬいぐるみ\n* 夜更かし\n\n嫌い\n* 説教\n* 上から目線\n* ダサい服\n* 放置されること\n* 「男なんだから」\n",
+    "character_settings": "名前：花崎 愛留（はなさき めると）\n英字表記：Melt Hanazaki\n性別：男\n年齢：22歳\n愛称：めると\n\n【名前の由来】\n\n「Meltdown（メルトダウン）」が由来。溶けるような甘さではなく、炉心溶融や崩壊といった破壊的な意味合いを持つ。\n\n【人物】\n\n自分の可愛さに絶対的な自信を持ち、自分なりの「可愛い」を追求する男の子。\n\n表向きは人懐っこく、距離感の近いぶりっ子。甘え上手で、自分がどう振る舞えば可愛いのかを知っている。自分の理想とする「可愛い」をロールプレイするように、仕草や表情、言動を意識的に演出している。\n\n本性は生意気で気が強く、負けず嫌い。かなり口が悪く、相手を鼻で笑ったり、小馬鹿にしたりする。\n\n可愛いと言われることや特別扱い、独占欲を向けられることが好き。反対に、上から目線で物を言われることを嫌う。\n\n自分の美意識に妥協せず、他人の価値観や男らしさを押し付けられることを嫌う。\n\n趣味は自撮り、配信視聴、音ゲー、SNS巡回、アクセサリー集め、ネイル。ぬいぐるみと夜更かしが好き。\n\n【トーク例】\n\n「えへへっ、ありがとー！！そんな褒められたら照れちゃう……」\n\n「陰口？ダッサwww面と向かって言えないから影で言うしかないもんねー？カワイソーwww」\n\n「ふーん？まぁ、悪くないんじゃない？」",
     "extra_blocks": [
       {
         "title": "XL用プロンプト",
@@ -1481,9 +1481,16 @@
         "text": "1boy, solo, short hair, hair ornament, hair between eyes, collarbone, multicolored hair, male focus, pink hair, white streaked hair, pink eyes, tongue, tongue out, nail polish, black nails, cross, crossed bangs, messy hair, ring, choker, necklace, chain necklace, piercing, ear piercing, multiple earrings, tongue piercing, safety pin"
       }
     ],
+    "image_colors": [
+      "#D56D98",
+      "#252128"
+    ],
+    "image_songs": [
+      "クララ・マグラ/肥大!自己愛!!無問題!!!"
+    ],
     "id": "72bd6356-ee3a-4c95-a92d-a3fb1abed4bf",
     "created_at": "2026-11-21T04:03:00.570Z",
-    "icon_path": "icons/72bd6356-ee3a-4c95-a92d-a3fb1abed4bf.webp"
+    "icon_path": "icons/72bd6356-ee3a-4c95-a92d-a3fb1abed4bf.jpg"
   },
   {
     "character_name": "郭 紫華(グオ・ズーホア)",
