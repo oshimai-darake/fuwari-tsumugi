@@ -20,6 +20,11 @@
       "name": "ガチャ",
       "icon": "spoon",
       "felt": "beige"
+    },
+    {
+      "name": "架空公式ホームページ",
+      "icon": "spoon",
+      "felt": "lemon"
     }
   ],
   "authors": {
@@ -36,6 +41,11 @@
     "name:ファルファッレ": {
       "name": "ファルファッレ",
       "hue": 94
+    },
+    "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6": {
+      "name": "横木 零(ヨコギ レイ)",
+      "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+      "hue": 141
     }
   },
   "sites": [
@@ -108,6 +118,36 @@
       "genre": "便利ツール",
       "author_key": "name:ファルファッレ",
       "created_at": "2026-12-18T19:48:00+09:00"
+    },
+    {
+      "id": "a2c08205-a60c-4f1e-98a1-d9c9056f20bf",
+      "name": "実験体総合研究機関",
+      "url": "https://yokogirei.github.io/A-HM/",
+      "desc": "Rtちゃんたちがいた研究機関。 裏ページ 検索 実験体 No.○(１から5)",
+      "icon": "book",
+      "genre": "架空公式ホームページ",
+      "author_key": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+      "created_at": "2026-12-18T21:11:00+09:00"
+    },
+    {
+      "id": "2df5e9dd-6caa-4c57-ba42-b84922002725",
+      "name": "世界総合科学研究施設 ASTREL",
+      "url": "https://yokogirei.github.io/astrel/?v=26&utm_source=chatgpt.com",
+      "desc": "ベーダ先生とコミィ先生が元々所属していた研究施設。　　裏ページ 職員専用ポータル beda1023",
+      "icon": "book",
+      "genre": "架空公式ホームページ",
+      "author_key": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+      "created_at": "2026-12-18T21:12:00+09:00"
+    },
+    {
+      "id": "a0833cf2-66de-469c-98fa-4b82338244b5",
+      "name": "OC ROOM",
+      "url": "https://oc-room-production-11925e16.up.railway.app/",
+      "desc": "見た目とかとりあえず気にせずうちの子を全部のせたやつです。",
+      "icon": "moon",
+      "genre": "キャラまとめ",
+      "author_key": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+      "created_at": "2026-12-18T21:13:00+09:00"
     }
   ]
 }
