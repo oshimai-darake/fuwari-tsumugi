@@ -3254,5 +3254,24 @@
     "id": "fa9c9fc4-d45b-44e9-a4f2-e0dd6bb273ab",
     "created_at": "2026-12-17T13:47:42.850Z",
     "icon_path": "icons/fa9c9fc4-d45b-44e9-a4f2-e0dd6bb273ab.jpg"
+  },
+  {
+    "character_name": "灰沢 佑",
+    "owner_name": "再起動失敗にゃ〜",
+    "gender": "男性",
+    "prompt_with_outfit": "male, soft outlines, thin line, emotionless eyes, (soft red eyeshadow:0.8), round almond eyes, round drooping eyes, soft beige lips, sullen face, cool-toned black hair, gradient hair, ombre hair, dusty light brown gradient at the hair ends, colored tips, short hair, wolf cut, messy hair, swept bangs, black eyes, small mouth, cat-like mouth, round glasses, sanpaku eyes, small pupils, black blouson, jacket, outerwear, moe sleeves, skinny jeans, high waist jeans, slim fit, rigid denim, waist belt,  white sneakers, chunky sneakers, thick sole, dad sneakers, white shoelaces,",
+    "prompt_without_outfit": "male, soft outlines, thin line, emotionless eyes, (soft red eyeshadow:0.8), round almond eyes, round drooping eyes, soft beige lips, sullen face, cool-toned black hair, gradient hair, ombre hair, dusty light brown gradient at the hair ends, colored tips, short hair, wolf cut, messy hair, swept bangs, black eyes, small mouth, cat-like mouth, sanpaku eyes, small pupils, round glasses,",
+    "pixai_hidden_prompt": "undecided",
+    "character_settings": "はいさわ たすく",
+    "image_colors": [
+      "#F5F5F5"
+    ],
+    "image_songs": [
+      "眼福/米津玄師",
+      "LOSER/米津玄師"
+    ],
+    "id": "b24d2b1f-0250-4269-bd09-8203f926ee58",
+    "created_at": "2026-12-18T02:13:30.564Z",
+    "icon_path": "icons/b24d2b1f-0250-4269-bd09-8203f926ee58.jpg"
   }
 ]
