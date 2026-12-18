@@ -3280,5 +3280,26 @@
     "id": "b24d2b1f-0250-4269-bd09-8203f926ee58",
     "created_at": "2026-12-18T02:13:30.564Z",
     "icon_path": "icons/b24d2b1f-0250-4269-bd09-8203f926ee58.jpg"
+  },
+  {
+    "character_name": "シエル・ハティ",
+    "owner_name": "烏龍茶",
+    "gender": "男性",
+    "prompt_with_outfit": "digital illustration, cel shading, iridescent palette, pastel aesthetic, pastel colors, soft gradients, subtle color shifts, anime style, pastel color, masterpiece, ultra detailed, best quality, pale skin, detail illustration, textured hair, detail eyes, highly detailed anime illustration, 1boy, solo, handsome young man, androgynous appearance, delicate facial features, black hair, layered wolf cut hairstyle, tousled fluffy hair, vivid bright blue eyes, wolf ears, fluffy wolf tail, large furry wolf tail, wearing an elaborate Western aristocratic outfit, Victorian gothic fashion, elegant historical European clothing, white high-neck blouse, elaborate white ruffled shirt, layered frills around the chest, voluminous puff sleeves, oversized white ruffled cuffs, intricate lace details, black asymmetrical shoulder cape, cape draped over one shoulder, silver tassel decorations, ornate silver embroidery, black embroidered waistcoat, fitted black vest, intricate white ornamental embroidery, decorative silver buttons, elaborate brocade patterns, elegant tailored design, black dress trousers, high-waisted trousers, decorative black belts, hanging straps, layered waist accessories, silver buckles, black leather gloves, ornate medieval sword hanging at the waist, intricately decorated sword hilt, silver chain details, black and white color scheme, luxurious fabrics, intricate clothing details, elegant gothic aristocratic aesthetic\n\nhigh-fashion editorial pose, stylish male fashion model pose, confident elegant posture, sophisticated body language, dynamic model stance, one hand casually touching the collar, the other hand resting near the waist, slightly tilted head, subtle confident expression, sharp gaze toward the viewer, long elegant body posture, dramatic fashion photography composition, luxury fashion magazine aesthetic, professional editorial photoshoot, striking visual presence",
+    "prompt_without_outfit": "1boy, solo, male, handsome face, androgynous appearance, youthful facial features, delicate facial features, elegant appearance,\n\nblack hair, wolf cut hairstyle, medium-length layered hair, fluffy tousled hair, slightly messy hair, long side bangs, uneven bangs, soft hair texture, subtle hair shine,\n\nvivid brilliant blue eyes, bright sapphire blue irises, clear blue eyes, sharp eyes, slightly upturned eyes, defined eyelashes, calm gaze,\n\nblack wolf ears, fluffy wolf ears, pointed ears, soft fur texture, two wolf ears on top of head,\n\nlarge fluffy wolf tail, black wolf tail, thick soft fur, bushy tail, fluffy tail,\n\npale skin, slender build, slim physique, graceful appearance",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": ".*･ﾟ𝑷𝑹𝑶𝑭𝑰𝑳𝑬  ☪︎*｡꙳\n\n名前：シエル・ハティ\n性別：男\n年齢：26歳\n種族：狼獣人×人間\n身長：183cm\n一人称：俺\n二人称：ユア/〇〇様/〇〇さん/呼び捨て（友人等）\n\n容姿：黒髪/ウルフヘア/青色の瞳/狼の耳/狼のふわふわの尻尾\n\n過去：人間の父と狼獣人の母の間に産まれた。人間と獣人で地位的な差などは無いものの、人間と獣人の子という前例が少ないため周りの環境と馴染めず、おまけに両親にすぐ捨てられ孤児院にいた。そこで偶々孤児院に赴いたユアルに拾われた。現在はユアルの元で護衛としてすごしている。護衛としての実力は本物。\n\n性格：真面目/責任感がある/子供に甘い/甘いものが苦手/女性に対し素っ気なくも紳士的/偶に面倒くさがり屋の一面も/弱いもの虐めや差別が嫌い/雇い主に対してちょっと雑なような…？\n\n口調：男らしくハキハキした喋り方だが威圧感などはない\n\n\n\n\n実は…？：満月の夜の日のみ普段と違い加害性や噛みつき衝動が強くなる。狼獣人の中に稀にそのような者はいるし、薬などで制御することがほとんどだ。しかしシエルは人間とのハーフという例外なのもあるのか薬はほとんど聞かない、もしくは効くまでに時間を要する事が多い。",
+    "image_colors": [
+      "#2E2E2E",
+      "#3964AA",
+      "#BDC5D2"
+    ],
+    "image_songs": [
+      "しとど晴天大迷惑/米津玄師",
+      "賜物/RADWIMPS"
+    ],
+    "id": "27025749-cd86-4abd-bcd0-5dfd6ccec209",
+    "created_at": "2026-12-18T08:25:31.954Z",
+    "icon_path": "icons/27025749-cd86-4abd-bcd0-5dfd6ccec209.jpg"
   }
 ]
