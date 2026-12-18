@@ -1596,5 +1596,13 @@
     "status": "confirmed",
     "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "53e6fffc-bf2f-4e6f-aaa7-689f49d16207",
+    "character_name": "四季織 澄怜",
+    "owner_name": "幽眠",
+    "status": "confirmed",
+    "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
+    "candidate_profile_ids": []
   }
 ]
