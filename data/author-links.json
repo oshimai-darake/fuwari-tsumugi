@@ -1604,5 +1604,13 @@
     "status": "confirmed",
     "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "00c70ebb-a8a2-49c4-ab29-7d6707518474",
+    "character_name": "ラヴェネ・アルレ・シャフィリーラ",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
   }
 ]
