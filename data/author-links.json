@@ -1620,5 +1620,13 @@
     "status": "confirmed",
     "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "bca7bf2c-7359-485d-a917-d0f9c19bafd0",
+    "character_name": "ノクティス・カロン",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
