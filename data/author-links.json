@@ -1580,5 +1580,13 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "05156ab4-d250-4b5f-8b28-4f279c67c75b",
+    "character_name": "琥珀こむぎ",
+    "owner_name": "花粉症",
+    "status": "confirmed",
+    "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
+    "candidate_profile_ids": []
   }
 ]
