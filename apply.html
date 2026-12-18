@@ -39,6 +39,7 @@
   <div class="tabs">
     <button id="tab-char" class="on" onclick="showTab('char')">キャラ申請（ふわり）</button>
     <button id="tab-prof" onclick="showTab('prof')">作者プロフィール申請（つむぎ）</button>
+    <button id="tab-spoon" onclick="showTab('spoon')">サイト申請（Spoon）</button>
   </div>
 
   <section id="pane-char">
@@ -94,6 +95,33 @@
           <button class="btn primary" id="copyBtn2">コピー</button>
         </div>
         <p class="sub" style="margin-top:8px">コピーできたら正方形のアイコンを添えてオプ内で貼り付けしおしまいだらけを呼んでください！切り抜きは自動なので縦長横長持ってきて顔が見切れても知らんからな！</p>
+      </div>
+    </div>
+  </section>
+  <section id="pane-spoon" hidden>
+    <div class="card">
+      <h2 style="margin-top:0">Spoonに載せたいサイト</h2>
+      <p class="sub">参加者のサイト置き場「<a href="spoon.html">Spoon</a>」への登録申請です。入力して申請JSONを作成し、コピーしてOCメイントークに貼り付け、おしまいだらけにメンションしてください。登録はおしまいだらけが行います。</p>
+      <label class="field">作者名（ふわり×つむぎでの名前と完全一致させてください）<input id="s_author_name" maxlength="80"></label>
+      <label class="field">サイト名<input id="s_site_name" maxlength="60" placeholder="例：構図ガチャ"></label>
+      <label class="field">URL<input id="s_url" inputmode="url" placeholder="https://..."></label>
+      <label class="field">ひとこと説明（120文字まで）<input id="s_desc" maxlength="120" placeholder="アイコンを押した時に出る説明"></label>
+      <label class="field">ジャンル<select id="s_genre"></select></label>
+      <div id="s_new_genre_wrap" hidden>
+        <label class="field">新しいジャンル名<input id="s_new_genre" maxlength="30" placeholder="例：ゲーム"></label>
+        <label class="field">新しいジャンルのアイコン絵<select id="s_new_genre_icon"></select></label>
+      </div>
+      <div class="field" style="color:var(--muted);font-size:13px">サイトのアイコン絵
+        <div id="s_icon_picker" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"></div>
+      </div>
+      <div class="row"><button class="btn primary" id="genSpoonBtn">申請JSONを作成</button></div>
+      <p class="status" id="status3"></p>
+      <div id="output3" hidden>
+        <label class="field">申請JSON<textarea id="result3" class="tall"></textarea></label>
+        <div class="row">
+          <button class="btn primary" id="copyBtn3">コピー</button>
+        </div>
+        <p class="sub" style="margin-top:8px">コピーできたらオプ内で貼り付けしおしまいだらけを呼んでください！アイコン画像は要りません！</p>
       </div>
     </div>
   </section>
@@ -182,8 +210,10 @@ function normalizeProfile(input){
 function showTab(which){
   $('pane-char').hidden = which !== 'char';
   $('pane-prof').hidden = which !== 'prof';
+  $('pane-spoon').hidden = which !== 'spoon';
   $('tab-char').classList.toggle('on', which === 'char');
   $('tab-prof').classList.toggle('on', which === 'prof');
+  $('tab-spoon').classList.toggle('on', which === 'spoon');
 }
 $('f_gender').innerHTML = genders.map(g => `<option value="${g}">${g}</option>`).join('');
 $('p_activities').innerHTML = activities.map(a => `<label><input type="checkbox" value="${a}"> ${a}</label>`).join('');
@@ -243,6 +273,79 @@ $('genProfBtn').onclick = () => {
     $('status2').className = 'status';
   } catch(e){ $('status2').textContent = e.message; $('status2').className = 'status err'; }
 };
+/* ===== Spoon サイト申請 ===== */
+const SPOON_ICONS = {
+ spoon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="9" cy="6" rx="4.5" ry="5.5" fill="#ffffff55"/><path d="M11 11 L19 20" stroke-linecap="round"/></svg>',
+ dice:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="4" fill="#ffffff33"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.6" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.6" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.6" fill="currentColor"/></svg>',
+ camera:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3" fill="#ffffff33"/><circle cx="12" cy="13.5" r="3.6"/><path d="M8 7l1.5-2.5h5L16 7"/></svg>',
+ heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.3-9-9c-1.2-2.9.6-6 3.6-6C9 5 11 6.6 12 8c1-1.4 3-3 5.4-3 3 0 4.8 3.1 3.6 6-2 4.7-9 9-9 9z" fill="#ffffff33"/></svg>',
+ gift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="10" rx="2" fill="#ffffff33"/><path d="M12 10v10M4 14h16M12 10c-4 0-5-4-2.5-5C12 4.4 12 10 12 10zm0 0c4 0 5-4 2.5-5C12 4.4 12 10 12 10z"/></svg>',
+ book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h13a1 1 0 011 1v15H6a1 1 0 01-1-1z" fill="#ffffff33"/><path d="M5 17a1 1 0 011-1h13"/></svg>',
+ users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M16 5.5a3.5 3.5 0 010 6.4M18.5 15c1.8.8 3 2.5 3 5"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z" fill="#ffffff33"/></svg>',
+ palette:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9" fill="#ffffff33"/><circle cx="8" cy="9" r="1.5" fill="currentColor"/><circle cx="15" cy="8" r="1.5" fill="currentColor"/><circle cx="16" cy="14" r="1.5" fill="currentColor"/></svg>',
+ music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.8" fill="#ffffff33"/><circle cx="17.5" cy="16" r="2.8" fill="#ffffff33"/></svg>',
+ pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19z" fill="#ffffff33"/></svg>',
+ globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9" fill="#ffffff33"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg>',
+ chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z" fill="#ffffff33"/></svg>',
+ flower:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="2.6" fill="#ffffff55"/><path d="M12 3c1.8 2 1.8 4.6 0 6.4C10.2 7.6 10.2 5 12 3zM12 21c-1.8-2-1.8-4.6 0-6.4 1.8 1.8 1.8 4.4 0 6.4zM3 12c2-1.8 4.6-1.8 6.4 0C7.6 13.8 5 13.8 3 12zM21 12c-2 1.8-4.6 1.8-6.4 0 1.8-1.8 4.4-1.8 6.4 0z"/></svg>',
+ moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 119.5 4a7 7 0 0010.5 10.5z" fill="#ffffff33"/></svg>',
+ key:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="15" r="4.5" fill="#ffffff33"/><path d="M11.2 11.8L20 3M16.5 6.5l3 3M13.8 9.2l2.4 2.4"/></svg>',
+ crown:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18h18M4 18L3 8l5.5 4L12 5l3.5 7L21 8l-1 10z" fill="#ffffff33"/></svg>',
+ gem:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4h10l4 5-9 11L3 9z" fill="#ffffff33"/><path d="M3 9h18M12 20L8.5 9 12 4l3.5 5z"/></svg>',
+ wand:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19L15 9M17 3l.9 2.4L20.5 6l-2.6.9L17 9.5l-.9-2.6L13.5 6l2.6-.6zM20 11l.6 1.6L22 13l-1.4.6L20 15l-.6-1.4L18 13l1.4-.4z" fill="#ffffff33"/></svg>',
+ cake:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21h16M5 21v-6a2 2 0 012-2h10a2 2 0 012 2v6M5 16c2 1.6 4-1.6 7 0s5-1.6 7 0M12 13V9M12 6.5a1.8 1.8 0 100-3.6 1.8 1.8 0 000 3.6z" fill="#ffffff33"/></svg>',
+ cat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 10V4l4.5 3h5L19 4v6a7.5 7.5 0 11-14 0z" fill="#ffffff33"/><circle cx="9" cy="13" r="1" fill="currentColor"/><circle cx="15" cy="13" r="1" fill="currentColor"/><path d="M11 16.5h2"/></svg>',
+ leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15z" fill="#ffffff33"/><path d="M5 19c3-6 7-10 12-12"/></svg>',
+ sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4" fill="#ffffff33"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg>',
+ cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 18h10a4.5 4.5 0 00.8-8.9A6 6 0 006.2 11 3.8 3.8 0 007 18z" fill="#ffffff33"/></svg>',
+ game:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="7" width="19" height="11" rx="5.5" fill="#ffffff33"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="16" cy="11" r="1" fill="currentColor"/><circle cx="18.5" cy="14" r="1" fill="currentColor"/></svg>',
+ ribbon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="2.4" fill="#ffffff55"/><path d="M9.8 10.5C6 6.5 2.5 8 3.5 11.5c.8 2.8 4.5 2.8 6.3.5M14.2 10.5c3.8-4 7.3-2.5 6.3 1-.8 2.8-4.5 2.8-6.3.5M10.5 14L8 21l4-2.2L16 21l-2.5-7"/></svg>'
+};
+const SPOON_ICON_NAMES = {spoon:'スプーン',dice:'サイコロ',camera:'カメラ',heart:'ハート',gift:'プレゼント',book:'本',users:'人たち',star:'星',palette:'パレット',music:'音符',pen:'ペン',globe:'地球',chat:'吹き出し',flower:'花',moon:'月',key:'鍵',crown:'王冠',gem:'宝石',wand:'魔法の杖',cake:'ケーキ',cat:'ねこ',leaf:'葉っぱ',sun:'太陽',cloud:'雲',game:'ゲーム',ribbon:'リボン'};
+
+let spoonApplyIcon = 'star';
+function spoonApplyRenderPicker(){
+  $('s_icon_picker').innerHTML = Object.keys(SPOON_ICONS).map(k =>
+    `<button type="button" title="${SPOON_ICON_NAMES[k] || k}" onclick="spoonApplyPick('${k}')" style="width:46px;height:46px;border-radius:13px;border:2px solid ${k === spoonApplyIcon ? 'var(--accent)' : 'var(--line)'};background:${k === spoonApplyIcon ? '#efeafc' : '#fff'};color:var(--accent);cursor:pointer;padding:8px">${SPOON_ICONS[k]}</button>`).join('');
+  $('s_new_genre_icon').innerHTML = Object.keys(SPOON_ICONS).map(k => `<option value="${k}">${SPOON_ICON_NAMES[k] || k}</option>`).join('');
+}
+function spoonApplyPick(k){ spoonApplyIcon = k; spoonApplyRenderPicker(); }
+async function spoonApplyLoadGenres(){
+  let genres = ['構図ガチャ', '便利ツール', 'キャラまとめ'];
+  try {
+    const r = await fetch('data/spoon.json');
+    if(r.ok){ const d = await r.json(); if(Array.isArray(d.genres) && d.genres.length) genres = d.genres.map(g => g.name); }
+  } catch(e){}
+  $('s_genre').innerHTML = genres.map(g => `<option value="${g.replace(/"/g, '&quot;')}">${g}</option>`).join('') + '<option value="__new__">＋ 新しいジャンルを作る</option>';
+}
+$('s_genre').addEventListener('change', () => { $('s_new_genre_wrap').hidden = $('s_genre').value !== '__new__'; });
+$('genSpoonBtn').onclick = () => {
+  try {
+    const author = $('s_author_name').value.trim();
+    const name = $('s_site_name').value.trim();
+    const url = $('s_url').value.trim();
+    const desc = $('s_desc').value.trim();
+    if(!author) throw Error('作者名を入力してください。');
+    if(!name) throw Error('サイト名を入力してください。');
+    if(!/^https?:\/\/\S+$/.test(url)) throw Error('URLは https:// から始まる形で入力してください。');
+    let genre = $('s_genre').value;
+    const out = { schema_version:'1.0', kind:'spoon_site', author_name:author, site_name:name, url, desc, genre, icon:spoonApplyIcon };
+    if(genre === '__new__'){
+      genre = $('s_new_genre').value.trim();
+      if(!genre) throw Error('新しいジャンル名を入力してください。');
+      out.genre = genre;
+      out.genre_icon = $('s_new_genre_icon').value || 'star';
+    }
+    $('result3').value = JSON.stringify(out, null, 2);
+    $('output3').hidden = false;
+    $('status3').textContent = '申請JSONを作成しました。';
+    $('status3').className = 'status';
+  } catch(e){ $('status3').textContent = e.message; $('status3').className = 'status err'; }
+};
+$('copyBtn3').onclick = () => copyFrom($('result3'), $('status3'));
+spoonApplyRenderPicker();
+spoonApplyLoadGenres();
 </script>
 </body>
 </html>
