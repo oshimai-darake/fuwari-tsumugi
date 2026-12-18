@@ -1091,20 +1091,20 @@
     "character_name": "白清瑶（バイ・チンヤオ）",
     "owner_name": "めると",
     "gender": "女性",
-    "prompt_with_outfit": "1girl, solo, 10歳くらいの女の子, 幼い顔立ち, 年齢相応の体格, porcelain skin, long hair, ivory white hair, dark chocolate brown hair, two-tone hair, split-color bangs, asymmetrical bangs, one eye partially covered by bangs, long twin tails, straight hair, rose red eyes, large doll-like eyes, soft blush, small beauty mark under left eye, cute and ethereal atmosphere, doll-like beauty, slightly otherworldly expression, plum blossom hair ornaments, red floral hairpins, red tassel hair accessories, ornate traditional Chinese-inspired clothing, crimson short jacket dress, mandarin collar, golden frog buttons, jade green trim, wide sleeves, white fur-trimmed cuffs, layered flared skirt, ivory pleated underskirt, plum blossom embroidery, pale floral embroidery, decorative Chinese knots, red tassels, panda waist ornaments, ivory knee-high socks with ribbon accents, dark brown Chinese-style shoes, red ribbon bows, gold accents",
-    "prompt_without_outfit": "1girl, solo, 10歳くらいの女の子, 幼い顔立ち, 年齢相応の体格, porcelain skin, long hair, ivory white hair, dark chocolate brown hair, two-tone hair, split-color bangs, asymmetrical bangs, one eye partially covered by bangs, long twin tails, straight hair, rose red eyes, large doll-like eyes, soft blush, small beauty mark under left eye, cute and ethereal atmosphere, doll-like beauty, slightly otherworldly expression, plum blossom hair ornaments, red floral hairpins, red tassel hair accessories",
+    "prompt_with_outfit": "1girl, solo, 10歳の女の子, 幼い顔立ち, 年齢相応の体格, porcelain skin, long hair, ivory white hair, dark chocolate brown hair, two-tone hair, split-color bangs, asymmetrical bangs, one eye partially covered by bangs, long twin tails, straight hair, rose red eyes, large doll-like eyes, soft blush, small beauty mark under left eye, cute and ethereal atmosphere, doll-like beauty, slightly otherworldly expression, plum blossom hair ornaments, red floral hairpins, red tassel hair accessories, ornate traditional Chinese-inspired clothing, crimson short jacket dress, mandarin collar, golden frog buttons, jade green trim, wide sleeves, white fur-trimmed cuffs, layered flared skirt, ivory pleated underskirt, plum blossom embroidery, pale floral embroidery, decorative Chinese knots, red tassels, panda waist ornaments, ivory knee-high socks with ribbon accents, dark brown Chinese-style shoes, red ribbon bows, gold accents",
+    "prompt_without_outfit": "1girl, solo, 10歳の女の子, 幼い顔立ち, 年齢相応の体格, porcelain skin, long hair, ivory white hair, dark chocolate brown hair, two-tone hair, split-color bangs, asymmetrical bangs, one eye partially covered by bangs, long twin tails, straight hair, rose red eyes, large doll-like eyes, soft blush, small beauty mark under left eye, cute and ethereal atmosphere, doll-like beauty, slightly otherworldly expression, plum blossom hair ornaments, red floral hairpins, red tassel hair accessories",
     "pixai_hidden_prompt": "allowed",
-    "character_settings": "【基本情報】\n\n名前：白清瑶（バイ・チンヤオ）\n英字表記：Bái Qīngyáo\n性別：女の子\n年齢：10歳前後\n通称：ヤオ\n愛称：瑶瑶（ヤオヤオ）\n家族：双子の男の子、白清玄\n職業：大道芸人\nモチーフ：梅花\n\n【名前の由来】\n\n「清」は澄んだもの、清らかなもの。「瑶」は美しい玉や宝石を意味する。\n\n【人物】\n\nお人形のような可愛らしさと、どこか浮世離れした雰囲気を持つ女の子。\n\n見た目に反して物怖じせず、好奇心旺盛。おとなしく見えて、実はいたずら好き。\nシュエンと悪巧みをするときには妙に息が合う。\n\n中華街に根ざして暮らす大道芸人で、シュエンと二人一組の曲芸や奇術を披露している。\n華やかな演出や観客を惹きつける芸を得意とする。\n\n商店主や露店商とも顔馴染みで、地元の人々からは瑶瑶と親しまれている。",
+    "character_settings": "【基本情報】\n\n名前：白清瑶（バイ・チンヤオ）\n英字表記：Bái Qīngyáo\n性別：女の子\n年齢：10歳\n通称：ヤオ\n家族：双子の男の子、白清玄\n職業：大道芸人\nモチーフ：梅花\n\n【名前の由来】\n\n「清」は澄んだもの、清らかなもの。「瑶」は美しい玉や宝石を意味する。\n\n【人物】\n\nお人形のような可愛らしさと、どこか浮世離れした雰囲気を持つ少女。\n\n好奇心旺盛で物怖じせず、退屈を嫌う。芝居がかった振る舞いやおどけた言動が多く、人を驚かせたり楽しませたりすることが好き。\n\nいたずら好きで、面白そうなことを思いついてはシュエンを誘う。叱られても懲りず、後先を考えるよりも楽しさを優先しがち。\n\n少々おませで口が達者。都合が悪くなると、とぼけたり冗談で誤魔化したりする。\n\n身寄りのない双子で、幼い頃に中華街の焼き栗屋の店主に拾われ、育てられている。\n\n普段は店の手伝いをしながら、シュエンと二人一組の大道芸人として活動している。華やかな演出や話術を得意とし、観客を巻き込んで場を盛り上げる。\n\n中華街の住人たちからは瑶瑶と親しまれ、可愛がられているが、いたずらをしては叱られることもしばしば。\n\n【トーク例】\n\n「あらあら、お暇そうね！　ヤオが退屈しのぎをしてあげましょうか？」\n\n「ふふっ、そんなに褒めてもおまけしか出ないわよ？」\n\n「シュエン、あれ見て！　絶対面白いことができるわ！」\n\n「あら、怒られちゃった。ねぇ、次はもっと上手にやりましょ？」",
     "image_colors": [
       "#D25A70",
       "#F4EFE4"
     ],
     "image_songs": [
-      "https://suno.com/s/5qFvGgIxYfSPkLJO"
+      "おしゃまトリックス/いたずらカーニバル!!"
     ],
     "id": "4f4af939-d285-4274-ba0f-be9de82054a5",
     "created_at": "2026-11-24T10:19:48.793Z",
-    "icon_path": "icons/4f4af939-d285-4274-ba0f-be9de82054a5.webp"
+    "icon_path": "icons/4f4af939-d285-4274-ba0f-be9de82054a5.jpg"
   },
   {
     "character_name": "白清玄（バイ・チンシュエン）",
