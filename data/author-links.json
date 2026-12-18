@@ -1540,5 +1540,13 @@
     "status": "confirmed",
     "profile_id": "d1b7adb6-7cda-45e2-8578-1c881fa3ed1e",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b24d2b1f-0250-4269-bd09-8203f926ee58",
+    "character_name": "灰沢 佑",
+    "owner_name": "再起動失敗にゃ〜",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
