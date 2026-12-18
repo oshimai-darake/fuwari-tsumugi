@@ -1556,5 +1556,13 @@
     "status": "confirmed",
     "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e048833b-1118-41a3-af00-d3136f2f828a",
+    "character_name": "ユアル・ノスト",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]
