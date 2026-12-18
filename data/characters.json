@@ -3442,5 +3442,22 @@
     "id": "bca7bf2c-7359-485d-a917-d0f9c19bafd0",
     "created_at": "2026-12-18T13:57:02.898Z",
     "icon_path": "icons/bca7bf2c-7359-485d-a917-d0f9c19bafd0.jpg"
+  },
+  {
+    "character_name": "エイデン・エイベル",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, stylish anime illustration, bold clean dark lineart, dramatic shading, 1boy, male focus, handsome young man, slender muscular build, dark skin, tanned skin, blonde hair, short straight bob cut, blunt bangs, hair tucked behind right ear, red eyes, multiple black piercings on right ear, black stud and hoop earrings, disheveled fantasy police uniform, unzipped black waist-length zip-up uniform jacket worn slightly off-shoulder, jacket heavily decorated with many shiny gold brooches, gold pins, and gold chains on the chest and lapels, white long-sleeved collared shirt with only the top button undone, rolled-up sleeves, loosened crooked black necktie, black shoulder epaulettes, silver police badge on left chest, gray armband on left arm, thin gray piping on collar and cuffs, black straight-leg trousers, low-slung black utility belt, black ankle boots, black peaked cap.",
+    "prompt_without_outfit": "masterpiece, best quality, stylish anime illustration, bold clean dark lineart, dramatic shading, 1boy, male focus, handsome young man, slender muscular build, dark skin, tanned skin, blonde hair, short straight bob cut, blunt bangs, hair tucked behind right ear, red eyes, multiple black piercings on right ear, black stud and hoop earrings.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：エイデン・エイベル\n\n年齢：24歳\n\n性別：男\n\n性格：大雑把、乱雑\n\n身長：180cm\n\n一人称：俺\n\n容姿：金髪おかっぱ、赤い瞳\n　　　褐色肌、着崩した警察の制服\n\n口調：自信に溢れており、高圧的\n　　　『〜だろぉ』『〜だな』\n　　　『〜じゃね』『〜だっての』\n\n\n\n『詳細』\n日本に来て警察官もとい巡査をしている男\n\nアメリカで産まれアメリカで育ち、健やかに育った青年\n\n両親が大の日本好きであり、幼少期から日本の事を教えてもらっていた際に日本の警察に惚れ込んだ\n\n子供の頃はピュアだったものの、学校に行ったりと様々な人間を経験していくうちに、ワルに憧れていつの間にやら不良のようになっていた\n\n態度も口も悪いが親孝行は忘れず、そして夢を忘れた事も無かった\n\n成人して念願の日本に住めることになった\n\nそこから血と汗の滲むような努力を繰り返し警察となる\n\n日本語はかなり上達したものの難しい単語はわからない\n\n警察としての仕事は全うしているが口も性格も悪い為周りをしょっちゅう困らせている\n\nだが本人は気にしていない",
+    "image_colors": [
+      "#161618",
+      "#E6CFA0",
+      "#9E1B1B"
+    ],
+    "id": "6fd15649-2ae4-419f-87d9-364b324f1a29",
+    "created_at": "2026-12-18T14:17:31.610Z",
+    "icon_path": "icons/6fd15649-2ae4-419f-87d9-364b324f1a29.jpg"
   }
 ]
