@@ -1572,5 +1572,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c7573d5f-527c-4a67-9bf3-8bfc3c13046b",
+    "character_name": "雨縫 深月（アマヌイ ミヅキ）",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
