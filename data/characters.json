@@ -3426,5 +3426,21 @@
     "id": "913e67e5-fc59-41c7-be23-6d23df989ab6",
     "created_at": "2026-12-18T11:29:20.753Z",
     "icon_path": "icons/913e67e5-fc59-41c7-be23-6d23df989ab6.jpg"
+  },
+  {
+    "character_name": "ノクティス・カロン",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, long black hair, a single braid, red eyes, narrow vertical cat-like black pupils, smiling, pointed elf ears, slender body, slim waist, silver cross earrings, handsome and refined facial features.\n\nWearing a black ribbon with a red diamond-shaped gemstone brooch at the neck. Wearing a long, open-front black hooded coat with red lining, hood up, a white shirt, a black men’s vest with three silver chains, black trousers, black gloves.\n\nHolding a large grim reaper’s scythe with one hand, resting it over his shoulder.",
+    "prompt_without_outfit": "1boy, long black hair, a single braid, red eyes, narrow vertical cat-like black pupils, smiling, pointed elf ears, slender body, slim waist, silver cross earrings, handsome and refined facial features.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：ノクティス・カロン\n性別：男\n性格：のらりくらりとしていて、何を考えているのか不明。\n年齢：不明\n身長：196cm\n立場：死神\n\n一人称：私\n二人称：貴方、〜さん\n口調：敬語でサラッと毒を吐く\n\n好き：綺麗な魂、人間観察、面白いこと\n嫌い：醜くて濁りがある魂、血（服が汚れるから）、\n誰かに嫌われること\n\n備考：死神で、死んだ人間の魂を回収している。天使は面白いと思っていて、たまに天界に遊び（サボり）にいっては揶揄っている。魔法で死神の鎌は出し入れできる。\n仕事がめちゃくちゃ早くて、内容も完璧なのでぶっちゃけサボっても問題ない。",
+    "image_colors": [
+      "#A1080F",
+      "#141414"
+    ],
+    "id": "bca7bf2c-7359-485d-a917-d0f9c19bafd0",
+    "created_at": "2026-12-18T13:57:02.898Z",
+    "icon_path": "icons/bca7bf2c-7359-485d-a917-d0f9c19bafd0.jpg"
   }
 ]
