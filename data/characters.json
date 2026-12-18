@@ -3318,5 +3318,23 @@
     "id": "e048833b-1118-41a3-af00-d3136f2f828a",
     "created_at": "2026-12-18T08:27:08.704Z",
     "icon_path": "icons/e048833b-1118-41a3-af00-d3136f2f828a.jpg"
+  },
+  {
+    "character_name": "ランナ",
+    "owner_name": "さにむさん",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful anime character design,\n\n1girl, solo, full body, standing, pale skin,\n\nshort hair, short fluffy hair, slightly messy short hair, layered short haircut, deep burgundy hair, dark wine red hair, hair color #6c2735, soft hair strands,\n\nhalf-lidded eyes, droopy eyes, tired eyes, sleepy eyes, dull expression, downcast gaze, indifferent expression, bored expression, apathetic demeanor, one eye firmly closed due to an old injury, visible healed scar around one eye, thin diagonal scar crossing the closed eyelid, subtle scar tissue, other eye half-open,\n\nblowing a pink bubblegum bubble, chewing bubblegum, large inflated bubblegum bubble, nonchalant attitude,\n\nwearing an oversized long hooded technical parka jacket, futuristic streetwear, black and white vertically split color design, perfectly divided two-tone jacket, strict vertical color blocking, character's right half entirely black, character's left half entirely pure white, sharply contrasting vertical division running continuously from hood through torso to hem, no color mixing, no gradients, oversized hood, high collar, concealed front zipper, central storm flap, drawstrings, multiple waterproof vertical zip pockets on chest, diagonal zip pockets near waist, technical fabric, matte fabric, minimalist functional design, loose sleeves, adjustable cuffs, slightly curved hem, thigh-length long coat,\n\nopaque black and white vertically split tights, exact reverse color arrangement compared to the jacket, character's right leg entirely white, character's left leg entirely black, sharply divided monochrome legwear, solid colors, no patterns, no gradients,\n\nblack chunky combat boots, heavy platform boots, rugged lace-up boots, both boots entirely black,\n\nholding a metal baseball bat covered in protruding nails, spiked baseball bat, rusty nails embedded in wooden bat, casually holding the weapon, relaxed intimidating pose,\n\ndark alternative fashion, delinquent girl aesthetic, edgy streetwear, monochrome fashion, cool color palette, detailed clothing textures",
+    "prompt_without_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful anime character design,\n\n1girl, solo, pale skin,\n\nshort hair, short fluffy hair, slightly messy short hair, layered short haircut, deep burgundy hair, dark wine red hair, hair color #6c2735, soft hair strands,\n\nhalf-lidded eyes, droopy eyes, tired eyes, sleepy eyes, dull expression, downcast gaze, indifferent expression, bored expression, apathetic demeanor, one eye firmly closed due to an old injury, visible healed scar around one eye, thin diagonal scar crossing the closed eyelid, subtle scar tissue, other eye half-open",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "性別：女性\n年齢：25\n\nスラム街の治安を守るヒーロー。勧善懲悪というわけではなく、スラム街という過酷な環境で善悪を分けることも難しいので基本的に倒して欲しいと依頼が入った際に稼働する。なので彼女をヒーローと呼ぶ者もいれば、悪魔と呼ぶ者もいる。依頼方法はリンゴを彼女に差し出すこと。彼女がヒーローとしてその場に現れる時、バケツ越しに鳴いた猫のようなくぐもった猫の声が聞こえる。",
+    "image_colors": [
+      "#6C2735"
+    ],
+    "image_songs": [
+      "パンダヒーロー/ハチ"
+    ],
+    "id": "8ed15949-f96c-4b0a-bcc8-e08f28bb26d0",
+    "created_at": "2026-12-18T08:29:17.318Z",
+    "icon_path": "icons/8ed15949-f96c-4b0a-bcc8-e08f28bb26d0.jpg"
   }
 ]
