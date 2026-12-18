@@ -1612,5 +1612,13 @@
     "status": "confirmed",
     "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "913e67e5-fc59-41c7-be23-6d23df989ab6",
+    "character_name": "ノチェル・コトース・シャフィリーラ",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
   }
 ]
