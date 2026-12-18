@@ -1548,5 +1548,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "27025749-cd86-4abd-bcd0-5dfd6ccec209",
+    "character_name": "シエル・ハティ",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
   }
 ]
