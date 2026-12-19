@@ -3459,5 +3459,31 @@
     "id": "6fd15649-2ae4-419f-87d9-364b324f1a29",
     "created_at": "2026-12-18T14:17:31.610Z",
     "icon_path": "icons/6fd15649-2ae4-419f-87d9-364b324f1a29.jpg"
+  },
+  {
+    "character_name": "トマーサ・フローレス・ロマニ",
+    "owner_name": "ゆんゆん",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, highly detailed anime illustration, 1girl, solo, adult woman, around 30 years old,\n\nbeautiful woman, deep dark bronze skin, rich reddish brown tan, slender feminine figure,\n\nvivid tomato red hair, deep crimson red hair, gigantic explosive hairstyle, enormous fluffy hair volume, extremely wide hair silhouette, massive cloud of hair, huge wild curls, thick dense fluffy locks, wildly expanding hair in all directions, dramatic outward-flaring waves, huge irregular hair masses, oversized voluminous long hair, waist-length hair, two large thick side braids hanging beside the face, golden hair beads,\n\nemerald green eyes, alluring eyes, confident enigmatic smile,\n\ntranslucent emerald green face veil covering lower face, no headscarf, no bandana, gold coin forehead chain, dangling gold forehead coins,\n\nlarge gold hoop earrings, layered gold necklaces, ornate gold jewelry, stacked bangles,\n\nelegant white embroidered blouse, fitted bodice, flowing sleeves, intricate gold floral embroidery, red and green embroidered flowers, delicate gold vine patterns,\n\nblack gypsy dance skirt, extremely voluminous wide skirt, multiple gathered layers, tiered ruffled hem, abundant flowing fabric, wide circular silhouette, gold coin hip belt,\n\nlayered shawls, translucent emerald green shoulder veil, elaborate gold trim,\n\nfantasy fortune teller, nomadic folk aesthetic, luxurious ethnic costume",
+    "prompt_without_outfit": "masterpiece, best quality, highly detailed anime illustration, 1woman, solo, adult woman, around 30 years old, beautiful woman, deep dark bronze skin, rich reddish brown tan, slender feminine figure, vivid tomato red hair, deep crimson red hair, gigantic explosive hairstyle, enormous fluffy hair volume, extremely wide hair silhouette, massive cloud of hair, huge wild curls, thick dense fluffy locks, wildly expanding hair in all directions, dramatic outward-flaring waves, huge irregular hair masses, oversized voluminous long hair, waist-length hair, two large thick side braids hanging beside the face, golden hair beads, human ears, no animal ears, emerald green eyes, alluring eyes, confident enigmatic smile, gold coin forehead chain, dangling gold forehead coins, large gold hoop earrings, layered gold necklaces, ornate gold jewelry, stacked bangles",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "本名：Tomasa Flores Romani\n\n\n占いと踊りで生計を立てる。気ままに旅をしているジプシー。バジリオの妻。\n\n陽気で茶目っ気たっぷりな、肝っ玉母ちゃん気質。\n豪快で負けず嫌い。\n\n愛情表現がストレートで情熱的。誰とでもすぐにハグをする。",
+    "extra_blocks": [
+      {
+        "title": "ベール追加用",
+        "text": "translucent emerald green face veil, sheer fabric, delicate flowing veil, lower face covered"
+      }
+    ],
+    "image_colors": [
+      "#008B69",
+      "#FF6347"
+    ],
+    "image_songs": [
+      "Ievan Polkka / Korpiklaani",
+      "Midsummer Night(邦題：呑めや、歌えや、夏休み) / Korpiklaani"
+    ],
+    "id": "e851cf1e-24e9-417a-b6ec-1f53153e20b7",
+    "created_at": "2026-12-19T08:08:11.926Z",
+    "icon_path": "icons/e851cf1e-24e9-417a-b6ec-1f53153e20b7.jpg"
   }
 ]
