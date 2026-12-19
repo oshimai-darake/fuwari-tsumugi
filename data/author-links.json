@@ -1636,5 +1636,13 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e851cf1e-24e9-417a-b6ec-1f53153e20b7",
+    "character_name": "トマーサ・フローレス・ロマニ",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
   }
 ]
