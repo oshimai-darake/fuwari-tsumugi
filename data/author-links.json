@@ -1660,5 +1660,13 @@
     "status": "confirmed",
     "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3b770170-694a-45fd-9ffb-afc394da8396",
+    "character_name": "シャル・グラヴィエル",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
