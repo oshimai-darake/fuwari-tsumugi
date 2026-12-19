@@ -3485,5 +3485,31 @@
     "id": "e851cf1e-24e9-417a-b6ec-1f53153e20b7",
     "created_at": "2026-12-19T08:08:11.926Z",
     "icon_path": "icons/e851cf1e-24e9-417a-b6ec-1f53153e20b7.jpg"
+  },
+  {
+    "character_name": "バジリオ・フローレス・ロマニ",
+    "owner_name": "ゆんゆん",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, semi-realistic anime illustration,\n\n1boy, solo, adult man, around 30 years old, rugged handsome man, masculine facial features, strong angular jawline, prominent cheekbones, thick eyebrows, deep-set sharp eyes, wild confident grin, deep dark bronze skin, muscular athletic build, broad shoulders, thick chest, strong arms,\n\nlong black hair, messy dreadlocks, multiple thin braids, irregular braided strands, loose wavy hair, chest-length hair, hair beads, antique metal rings in hair, narrow dark crimson bandana, thin fabric headband, tied around upper back of head, positioned behind hairline, forehead fully exposed, top of head uncovered, small knot, short fabric tails,\n\nred eyes, light short mustache, short pointed goatee, subtle facial hair, small scar through one eyebrow, multiple silver ear piercings,\n\nloose cream embroidered shirt, open collar, billowy sleeves, dark crimson embroidered vest, intricate handmade floral embroidery, layered ethnic clothing, wide decorative belt, loose dark trousers, leather boots, antique gold accessories, nomadic folk musician aesthetic",
+    "prompt_without_outfit": "masterpiece, best quality, highly detailed anime illustration, 1man, solo, adult man, around 30 years old, handsome rugged masculine face, strong angular jawline, prominent cheekbones, thick eyebrows, deep-set sharp red eyes, confident grin, dark bronze skin, rich reddish brown tan, broad shoulders, muscular athletic build, thick chest, strong arms, long messy black dreadlocks and braids, multiple thin irregular braids, loose wavy strands, chest-length hair, beads and antique metal rings in hair, narrow dark crimson headband tied behind head, forehead exposed, small headband knot, short tails, small scar through one eyebrow, short mustache, short pointed goatee, subtle facial hair, multiple silver ear piercings",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "本名：Basilio Flores Romani\n\n\n気ままに旅をしているジプシーのフィドル弾き。トマーサの旦那。\n\n陽気で豪快な色男。人懐っこく口が達者で腕っぷしも強いが、喧嘩っ早い一面もある。酒が入ると調子に乗って飲みすぎることも多々ある。\n\n酒が好き。トマーサの刺繍が入った服しか着ない。フィドルの持ち方はジプシースタイル。\n\n妻一筋で愛情表現は情熱的。",
+    "extra_blocks": [
+      {
+        "title": "フィドルの持ち方用",
+        "text": "(violin held horizontally at waist height:1.8),\n(violin projecting forward from his abdomen:1.9),\n(violin end button pressed against his left abdomen:1.8),\n(violin scroll pointing directly toward the camera:1.8),\n(strongly foreshortened violin:1.7),\nviolin strings facing upward,\nviolin body extending forward from his waist,\nviolin entirely below his chest,\n\n(left hand gripping the violin neck in front of his body:1.7),\nleft palm facing upward,\nleft thumb supporting the neck from underneath,\nleft fingertips pressing the strings,\nleft forearm extending forward,\n\nright hand holding a violin bow,\nbow hair touching the violin strings near the bridge,\nbow moving across the strings at waist height,\n\nlowered elbows, relaxed shoulders,\nhead held upright, gentle smile,\n\nadult man, around 30 years old, rugged handsome man, masculine face, strong jawline, thick eyebrows, sharp eyes, wild expression, sun-kissed dark tan skin, athletic build,\n\nlong black hair, messy dreadlocks, multiple thin braids, long braided strands, loose wavy hair strands, uneven layered hair, hair beads, small metallic hair ornaments, dark red headband, pirate-inspired hairstyle,\n\nshort mustache, pointed goatee, facial hair,\n\nloose cream embroidered shirt, billowy sleeves, dark crimson embroidered vest, intricate floral embroidery, handmade embroidery, layered ethnic clothing, wide decorative belt, loose dark trousers, leather boots, antique gold accessories, nomadic folk fashion"
+      }
+    ],
+    "image_colors": [
+      "#8B1E2D",
+      "#C49A45"
+    ],
+    "image_songs": [
+      "wooden pints(邦題：酒場で格闘ドンジャラホイ) / Korpiklaani",
+      "Beer Beer(邦題：吐くまで飲もうぜ) / Korpiklaani"
+    ],
+    "id": "8c1ba4eb-7b57-4688-ae3e-ec7fc86bee89",
+    "created_at": "2026-12-19T08:11:22.667Z",
+    "icon_path": "icons/8c1ba4eb-7b57-4688-ae3e-ec7fc86bee89.jpg"
   }
 ]
