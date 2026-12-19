@@ -1652,5 +1652,13 @@
     "status": "confirmed",
     "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e021f0f6-6eda-4594-be5b-02ade2c42a6d",
+    "character_name": "榊 夜璃",
+    "owner_name": "幽眠",
+    "status": "confirmed",
+    "profile_id": "8261076b-fa9c-49c3-baa0-1d59beb5d5b8",
+    "candidate_profile_ids": []
   }
 ]
