@@ -1692,5 +1692,13 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4ebff37d-b64d-4dd6-8d12-0bb3d522aaff",
+    "character_name": "ヒトガタ",
+    "owner_name": "花粉症",
+    "status": "confirmed",
+    "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
+    "candidate_profile_ids": []
   }
 ]
