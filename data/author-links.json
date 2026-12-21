@@ -1700,5 +1700,13 @@
     "status": "confirmed",
     "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "409401eb-325b-48b5-98ca-3c3878b1d1d2",
+    "character_name": "ピンキーチェリー",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
