@@ -1724,5 +1724,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b97cf785-d1d0-46e2-a358-0b5d6d194bdf",
+    "character_name": "エアリーライム",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
