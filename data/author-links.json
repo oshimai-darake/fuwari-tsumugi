@@ -1708,5 +1708,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "363a0198-885d-4565-9d51-ae6fadb7042b",
+    "character_name": "キャンディーローズ",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
