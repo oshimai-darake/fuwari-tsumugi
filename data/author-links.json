@@ -1716,5 +1716,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e16f67f2-ec8b-4482-b7da-7e2e47a77bb0",
+    "character_name": "シャイニーシトラス",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
