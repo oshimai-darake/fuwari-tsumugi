@@ -1684,5 +1684,13 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "80dad7da-0c72-4f1b-84c0-1af9a5359a05",
+    "character_name": "テオフィル･ミゼル",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
