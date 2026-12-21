@@ -3539,5 +3539,22 @@
     "id": "3b770170-694a-45fd-9ffb-afc394da8396",
     "created_at": "2026-12-19T14:10:01.674Z",
     "icon_path": "icons/3b770170-694a-45fd-9ffb-afc394da8396.jpg"
+  },
+  {
+    "character_name": "峰崎",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, anime style illustration, clean sharp lineart, rich shading,\n\n1boy, solo, cute young man, slender build, fair skin,\n\nshort dark green hair, deep forest green hair, center-parted bangs, middle-parted hair exposing forehead, hikimayu, small round oval dot eyebrows high on forehead, crimson red eyes, gold earrings,\n\nwearing a traditional Japanese-style maid outfit (wa-maid): a black kimono-style maid dress with wide kimono sleeves, a crisp white frilled apron tied at the waist with a large white ribbon, a white lace maid headband, and traditional Japanese white tabi socks with zori sandals,\n\nstanding gracefully, looking at viewer with a calm expression, soft studio lighting, high detail --niji 6",
+    "prompt_without_outfit": "masterpiece, best quality, anime style illustration, clean sharp lineart, rich shading,\n\n1boy, solo, cute young man, slender build, fair skin,\n\nshort dark green hair, deep forest green hair, center-parted bangs, middle-parted hair exposing forehead, hikimayu, small round oval dot eyebrows high on forehead, crimson red eyes, gold earrings,\n\nstanding gracefully, looking at viewer with a calm expression, soft studio lighting, high detail --niji 6",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：峰崎(みねさき)\n\n年齢：22歳\n\n性別：男\n\n性格：我儘、気まぐれ\n\n身長：177cm\n\n一人称：俺、僕\n\n容姿：緑色の髪、センター分け、赤い瞳\n　　　和風のメイド服、金のイヤリング\n\n口調：丁寧だが、時折砕ける\n　　　『〜でしょう』『〜ですから』\n　　　『〜なので』『〜だろ』\n\n\n\n『詳細』\n各地を回って好き勝手メイドをしている男\n\n恐らく彼は人間だが、なんらかの影響でテレポートが使えるようになっていた\n\n昔から人の役に立つ事が好きで、悪友から『じゃあメイドやれば？』と提案をされ、名案だと思いメイドをする事にした\n\n女装に抵抗感は無い\n\n色々な世界を飛び回り、困っている人に仕えたり時折面白そうな人に無理矢理仕えたりとメイド人生を謳歌している\n\n下の名前は誰にも教えない\n自分も知らない\n\nとあるテレポート男二人と友達であり、彼等と関わっていると強い異常性に充てられ己もテレポートが使えるように\n\nその副作用か自分の名前を忘れたが、別に気にしていない\n\n主人がヤマトと呼べばヤマトに\n別の主人がユウマと呼べばユウマに\n\nでも苗字である峰崎は大事にしている\n\n一人の人にのみ仕えるのでは味気ないため、テレポートを駆使して色々な主人を味わっている\n\n家事も育児も何でもござれ\n\nただちょっと我儘な所があり、主人の食べるデザートを狙ったり給料を増やしたがったり、主人と共に散歩をして珍しい物を見つけると買って欲しいとねだる\n\nまた、給料は求める時と求めぬ時がある\n\n仕える人間は必ず金持ちとは限らず、その時の気分、その時出会った人物に惹かれたによって仕える相手を決める\n\n気に入ったら三日ほど滞在するが普通だったら一日で別の場所へ移動する",
+    "image_colors": [
+      "#13341E",
+      "#BA2216",
+      "#C69D47"
+    ],
+    "id": "030458c5-4c9a-4fa8-b71a-4fd5b074b220",
+    "created_at": "2026-12-21T00:30:19.352Z",
+    "icon_path": "icons/030458c5-4c9a-4fa8-b71a-4fd5b074b220.jpg"
   }
 ]
