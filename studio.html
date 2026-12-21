@@ -76,6 +76,7 @@
         <label class="field">性別<select id="c_gender"></select></label>
         <label class="field">プロンプト（服あり）<textarea id="c_prompt_with_outfit" class="tall"></textarea></label>
         <label class="field">プロンプト（服なし）<textarea id="c_prompt_without_outfit" class="tall"></textarea></label>
+        <label class="field">バストアッププロンプト<textarea id="c_prompt_bust_up" class="tall"></textarea></label>
         <label class="field">PixAI秘匿プロンプト<select id="c_pixai_hidden_prompt"><option value="allowed">許可</option><option value="disallowed">不許可</option><option value="undecided">未定</option></select></label>
         <label class="field">キャラ設定<textarea id="c_character_settings"></textarea></label>
         <label class="field">イメージカラー（1行に1色）<textarea id="c_image_colors" style="min-height:52px"></textarea></label>
@@ -198,13 +199,15 @@ function validateCharacter(value){
   if(!Object.hasOwn(permissions, result.pixai_hidden_prompt)) throw Error('pixai_hidden_prompt は allowed / disallowed / undecided から選んでください。');
   const settings = value.character_settings ?? '';
   if(typeof settings !== 'string' || settings.length > 16000) throw Error('キャラクター設定は16000文字以内のテキストにしてください。');
+  const bustUp = typeof value.prompt_bust_up === 'string' ? value.prompt_bust_up.trim() : '';
+  if(value.prompt_bust_up !== undefined && (typeof value.prompt_bust_up !== 'string' || bustUp.length > 25000)) throw Error('prompt_bust_up は25000文字以内のテキストにしてください。');
   const extras = validateExtraBlocks(value.extra_blocks);
   const colors = validateImageValues(value.image_colors, 'イメージカラー', color => {
     if(!/^#?[0-9a-f]{6}$/i.test(color)) throw Error('イメージカラーは #AABBCC のような6桁のカラーコードで入力してください。');
     return '#' + color.replace(/^#/, '').toUpperCase();
   });
   const songs = validateImageValues(value.image_songs, 'イメージソング', song => song);
-  return { ...result, character_settings: settings,
+  return { ...result, ...(bustUp ? { prompt_bust_up: bustUp } : {}), character_settings: settings,
     ...(extras.length ? { extra_blocks: extras } : {}),
     ...(colors.length ? { image_colors: colors } : {}),
     ...(songs.length ? { image_songs: songs } : {}) };
@@ -310,6 +313,7 @@ function openChar(id){
   $('c_character_name').value = curChar.character_name || ''; $('c_owner_name').value = curChar.owner_name || '';
   $('c_gender').value = curChar.gender || '不明';
   $('c_prompt_with_outfit').value = curChar.prompt_with_outfit || ''; $('c_prompt_without_outfit').value = curChar.prompt_without_outfit || '';
+  $('c_prompt_bust_up').value = curChar.prompt_bust_up || '';
   $('c_pixai_hidden_prompt').value = curChar.pixai_hidden_prompt || 'undecided';
   $('c_character_settings').value = curChar.character_settings || '';
   $('c_image_colors').value = (curChar.image_colors || []).join('\n');
@@ -339,10 +343,12 @@ $('saveChar').onclick = () => {
     const v = validateCharacter({
       character_name: $('c_character_name').value, owner_name: $('c_owner_name').value, gender: $('c_gender').value,
       prompt_with_outfit: $('c_prompt_with_outfit').value, prompt_without_outfit: $('c_prompt_without_outfit').value,
+      prompt_bust_up: $('c_prompt_bust_up').value,
       pixai_hidden_prompt: $('c_pixai_hidden_prompt').value, character_settings: $('c_character_settings').value,
       image_colors: lines($('c_image_colors')), image_songs: lines($('c_image_songs')), extra_blocks: getExtras($('c_extraList')),
     });
     Object.assign(curChar, v);
+    if(!v.prompt_bust_up) delete curChar.prompt_bust_up;
     curChar.icon_path = $('c_icon_path').value.trim();
     const lk = LINKS.find(l => l.character_id === curChar.id);
     if(lk){ lk.character_name = curChar.character_name; lk.owner_name = curChar.owner_name; }

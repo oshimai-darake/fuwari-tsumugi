@@ -162,13 +162,15 @@ function validateCharacter(value){
   if(!Object.hasOwn(permissions, result.pixai_hidden_prompt)) throw Error('pixai_hidden_prompt は allowed / disallowed / undecided から選んでください。');
   const settings = value.character_settings ?? '';
   if(typeof settings !== 'string' || settings.length > 16000) throw Error('キャラクター設定は16000文字以内のテキストにしてください。');
+  const bustUp = typeof value.prompt_bust_up === 'string' ? value.prompt_bust_up.trim() : '';
+  if(value.prompt_bust_up !== undefined && (typeof value.prompt_bust_up !== 'string' || bustUp.length > 25000)) throw Error('prompt_bust_up は25000文字以内のテキストにしてください。');
   const extras = validateExtraBlocks(value.extra_blocks);
   const colors = validateImageValues(value.image_colors, 'イメージカラー', color => {
     if(!/^#?[0-9a-f]{6}$/i.test(color)) throw Error('イメージカラーは #AABBCC のような6桁のカラーコードで入力してください。');
     return '#' + color.replace(/^#/, '').toUpperCase();
   });
   const songs = validateImageValues(value.image_songs, 'イメージソング', song => song);
-  return { ...result, character_settings: settings,
+  return { ...result, ...(bustUp ? { prompt_bust_up: bustUp } : {}), character_settings: settings,
     ...(extras.length ? { extra_blocks: extras } : {}),
     ...(colors.length ? { image_colors: colors } : {}),
     ...(songs.length ? { image_songs: songs } : {}) };

@@ -218,6 +218,18 @@ function promptBlock(title, text){
   window._prompts[key] = text;
   return `<h2>${esc(title)}</h2><pre class="prompt">${esc(text)}</pre><p style="margin-top:8px"><button class="btn small" onclick="copyText(window._prompts['${key}'], '${esc(title)}')">コピー</button></p>`;
 }
+function toggleBustUp(btn){
+  const box = document.getElementById('bustUpBox');
+  if(!box) return;
+  const open = box.hidden;
+  box.hidden = !open;
+  btn.textContent = open ? 'バストアップを閉じる' : 'バストアップを見る';
+  btn.setAttribute('aria-expanded', String(open));
+}
+function bustUpBlock(c){
+  if(!c.prompt_bust_up) return '';
+  return `<p style="margin-top:18px"><button class="btn" aria-expanded="false" onclick="toggleBustUp(this)">バストアップを見る</button></p><div id="bustUpBox" hidden>${promptBlock('バストアッププロンプト', c.prompt_bust_up)}</div>`;
+}
 function viewChar(id){
   setNav('chars');
   const c = CHARS.find(x => x.id === id);
@@ -241,6 +253,7 @@ function viewChar(id){
       </div>
       ${promptBlock('プロンプト（服あり）', c.prompt_with_outfit)}
       ${promptBlock('プロンプト（服なし）', c.prompt_without_outfit)}
+      ${bustUpBlock(c)}
       ${c.character_settings ? `<h2>キャラ設定</h2><p class="pre">${esc(c.character_settings)}</p>` : ''}
       ${(c.image_colors && c.image_colors.length) ? `<h2>イメージカラー</h2><div class="colors">${c.image_colors.map(col => `<span><span class="cdot" style="background:${esc(col)}"></span>${esc(col)}</span>`).join('')}</div>` : ''}
       ${(c.image_songs && c.image_songs.length) ? `<h2>イメージソング</h2>${c.image_songs.map(s => `<p class="kv">${esc(s)}</p>`).join('')}` : ''}
