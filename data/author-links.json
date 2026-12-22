@@ -1732,5 +1732,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "284f8a07-eeac-4b80-92ae-a2f6dc7a379d",
+    "character_name": "レイニーシアン",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
