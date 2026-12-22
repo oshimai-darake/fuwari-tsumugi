@@ -46,6 +46,11 @@
       "name": "横木 零(ヨコギ レイ)",
       "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
       "hue": 141
+    },
+    "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d": {
+      "name": "是が非",
+      "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+      "hue": 188
     }
   },
   "sites": [
@@ -148,6 +153,16 @@
       "genre": "キャラまとめ",
       "author_key": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
       "created_at": "2026-12-18T21:13:00+09:00"
+    },
+    {
+      "id": "94c9233c-fb3a-4158-b24d-f540ceb6b05d",
+      "name": "動画プロンプトメーカー",
+      "url": "https://aiyasan-22.github.io/douga/",
+      "desc": "1番上は気にしないでください。museやGemini、grogで使える動画プロンプトメーカーです。形式は併用推奨",
+      "icon": "camera",
+      "genre": "便利ツール",
+      "author_key": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+      "created_at": "2026-12-22T06:32:46.849298Z"
     }
   ]
 }
