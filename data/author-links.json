@@ -1756,5 +1756,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b8e9afb9-3a61-4ae5-ac8a-d6d8bc38a1e9",
+    "character_name": "リリュ",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
   }
 ]
