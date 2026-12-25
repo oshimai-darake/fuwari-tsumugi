@@ -1764,5 +1764,13 @@
     "status": "confirmed",
     "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "4713a4cc-e1a2-47c7-8450-c634590afc66",
+    "character_name": "渡邊 涼",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
   }
 ]
