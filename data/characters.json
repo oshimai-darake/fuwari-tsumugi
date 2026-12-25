@@ -4094,5 +4094,24 @@
     "id": "45588ce8-9624-4766-9653-2762c2b2a65c",
     "created_at": "2026-12-25T06:11:11.494Z",
     "icon_path": "icons/45588ce8-9624-4766-9653-2762c2b2a65c.jpg"
+  },
+  {
+    "character_name": "阿久津ちゃん",
+    "owner_name": "ファルファッレ",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra detailed,\n\nsolo, human, youthful appearance, feminine facial features, delicate features, very short stature, slender petite build, fair skin, youthful round face, softly rounded cheeks, small nose, small mouth, (cute single fang:1.4), small protruding upper canine tooth, yaeba,\n\n(light yellow-green hair:1.4), chartreuse green hair, solid-colored hair, medium-length bob haircut, shoulder-length bob, naturally wavy hair, soft fluffy hair volume, irregularly curled hair ends, M-shaped bangs,\n\ncharcoal gray eyes, almond-shaped eyes, long eyelashes, (four-pointed sparkle-shaped pupils:1.5), (concave-sided four-pointed star-shaped pupils:1.4), distinctly shaped pupils,\n\n(large rose pink hair bow:1.5), oversized satin ribbon bow on top of the head, symmetrical bow loops, delicate gold edging,\n\nmodern lolita-inspired school uniform, rose pink and gold color scheme, voluminous silhouette, rose pink waist-length tailored school jacket, rounded collar, softly puffed shoulders, gold buttons, pale rose pink blouse, peter pan collar, delicate lace collar trim, gold satin ribbon tie,\n\n(voluminous knee-length bell-shaped pleated skirt:1.5), rose pink pleated skirt, fluffy petticoat underneath, narrow rose pink lace hem, pale rose pink knee-high socks, deep rose pink Mary Jane shoes, small gold buckles, restrained lace decoration, elegant and refined school uniform",
+    "prompt_without_outfit": "masterpiece, best quality, ultra detailed,\n\nsolo, human, youthful appearance, feminine facial features, delicate features, very short stature, slender petite build, fair skin, youthful round face, softly rounded cheeks, small nose, small mouth, (cute single fang:1.4), small protruding upper canine tooth, yaeba,\n\n(light yellow-green hair:1.4), chartreuse green hair, solid-colored hair, medium-length bob haircut, shoulder-length bob, naturally wavy hair, soft fluffy hair volume, irregularly curled hair ends, M-shaped bangs,\n\ncharcoal gray eyes, almond-shaped eyes, long eyelashes, (four-pointed sparkle-shaped pupils:1.5), (concave-sided four-pointed star-shaped pupils:1.4), distinctly shaped pupils",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, masterpiece, best quality, ultra detailed,\n\nsolo, human, youthful appearance, feminine facial features, delicate features, slender petite build, fair skin, youthful round face, softly rounded cheeks, small nose, small mouth, (cute single fang:1.4), small protruding upper canine tooth, yaeba,\n\n(light yellow-green hair:1.4), chartreuse green hair, solid-colored hair, medium-length bob haircut, shoulder-length bob, naturally wavy hair, soft fluffy hair volume, irregularly curled hair ends, M-shaped bangs,\n\ncharcoal gray eyes, almond-shaped eyes, long eyelashes, (four-pointed sparkle-shaped pupils:1.5), (concave-sided four-pointed star-shaped pupils:1.4), distinctly shaped pupils,\n\n(large rose pink hair bow:1.5), oversized satin ribbon bow on top of the head, symmetrical bow loops, delicate gold edging,\n\nmodern lolita-inspired school uniform, rose pink and gold color scheme, rose pink tailored school jacket, rounded collar, softly puffed shoulders, gold buttons, pale rose pink blouse, peter pan collar, delicate lace collar trim, gold satin ribbon tie,",
+    "character_settings": "名前：阿久津 紅亜（あくつ くあ）\n愛称：阿久津ちゃん\n年齢：16歳\n性別：女の子\n一人称：わたくし\n身長：145cm\n口癖：「圧屈チャンス！」\n趣味：ピアノ、他人を屈服させること\n特技：謎の自信で押し切ること\n苦手：勉強、正論、自分より圧の強い人\n\n性格：\n高飛車で自信過剰な自称お嬢様。負けず嫌いで、何かにつけて他人より優位に立とうとする。しかし頭の回転はあまり速くなく、詰めが甘いため、頻繁に自滅する。\n基本的に悪意はなく、単純でおだてに弱い。お嬢様扱いされるとすぐに機嫌が良くなる。\n\n阿久津ちゃんの圧屈チャンス：\n相手が弱みを見せたり、自分が優位に立てそうな状況になると「圧屈チャンス！」と叫び、得意げに圧をかけ始める。\nしかし、小柄な体格と幼い顔立ちのせいで威圧感はほとんどない。逆に相手から圧をかけられて屈服することもしばしば。\n\n高校について：\n自由奔放・放任主義な校風とあってないような校則を持つ自由すぎる高校。\n本人は「庶民の生活を学ぶため、あえてこの学校を選びましたの！」と主張しているが、実際は学力的に入学できる高校が限られていた。\n制服の大胆な改造も黙認されており、本人はそれを自分の圧によって教師を屈服させた結果だと思い込んでいる。",
+    "image_colors": [
+      "#E60073"
+    ],
+    "image_songs": [
+      "ぽっぴっぽー/ラマーズP"
+    ],
+    "id": "63726fc1-c72b-4628-aa39-b80ec35e9ef6",
+    "created_at": "2026-12-25T06:40:42.262Z",
+    "icon_path": "icons/63726fc1-c72b-4628-aa39-b80ec35e9ef6.jpg"
   }
 ]
