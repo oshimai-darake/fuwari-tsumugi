@@ -1796,5 +1796,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b981de78-7a43-44d9-8809-13af9b6bd22f",
+    "character_name": "赤橋 真莉（あかはし まり）",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
+    "candidate_profile_ids": []
   }
 ]
