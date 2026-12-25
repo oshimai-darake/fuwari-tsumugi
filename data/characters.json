@@ -4113,5 +4113,28 @@
     "id": "63726fc1-c72b-4628-aa39-b80ec35e9ef6",
     "created_at": "2026-12-25T06:40:42.262Z",
     "icon_path": "icons/63726fc1-c72b-4628-aa39-b80ec35e9ef6.jpg"
+  },
+  {
+    "character_name": "赤橋 真莉（あかはし まり）",
+    "owner_name": "ものもの汰",
+    "gender": "女性",
+    "prompt_with_outfit": "1girl, solo,\nmasterpiece, best quality, highly detailed illustration, anime style,\n\nlong red hair, vibrant crimson hair,\n(thick blunt bangs:1.4), (perfectly straight-cut bangs:1.4),\n(full straight-across fringe:1.35),\nheavy blunt-cut bangs, dense full fringe,\nevenly trimmed bangs, straight horizontal fringe,\nforehead completely covered by bangs,\n\n(twin drills:1.3), drill twin tails,\nlong voluminous twintails,\nelaborate spiral curls, thick spiral ringlets,\nsymmetrical twin tails, voluminous curled hair strands,\n\npurple eyes, vivid violet eyes,\ndelicate feminine facial features,\n\nblack gothic lolita dress, gothic fashion,\nelegant black gothic one-piece dress,\nhigh neckline, puffy sleeves,\nfitted bodice, corset-style waist,\nlayered skirt, frilled hemline,\nblack lace details, ribbon decorations,\nornate gothic embellishments,\n\n(black gothic headdress:1.3),\nornate lace headdress, frilled headpiece,\nblack lace trim, ribbon decorations,\ndelicate lace details, symmetrical gothic head ornament,\n\nglossy black patent leather pumps,\nblack enamel high heels, elegant closed-toe pumps,\nshiny patent leather finish,\n\nwhite ankle-length socks,\nwhite frilled lace socks,\ndelicate lace trim, ruffled sock cuffs,\nsoft white fabric, intricate lace frills,\n\ndark elegant aesthetic,",
+    "prompt_without_outfit": "1girl, solo,\nmasterpiece, best quality, highly detailed illustration, anime style,\n\nlong red hair, vibrant crimson hair,\n(thick blunt bangs:1.4), (perfectly straight-cut bangs:1.4),\n(full straight-across fringe:1.35),\nheavy blunt-cut bangs, dense full fringe,\nevenly trimmed bangs, straight horizontal fringe,\nforehead completely covered by bangs,\n\n(twin drills:1.3), drill twin tails,\nlong voluminous twintails,\nelaborate spiral curls, thick spiral ringlets,\nsymmetrical twin tails, voluminous curled hair strands,\n\npurple eyes, vivid violet eyes,\ndelicate feminine facial features",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, 1girl, solo,\nmasterpiece, best quality, highly detailed illustration, anime style,\n\nlong red hair, vibrant crimson hair,\n(thick blunt bangs:1.4), (perfectly straight-cut bangs:1.4),\n(full straight-across fringe:1.35),\nheavy blunt-cut bangs, dense full fringe,\nevenly trimmed bangs, straight horizontal fringe,\nforehead completely covered by bangs,\n\n(twin drills:1.3), drill twin tails,\nlong voluminous twintails,\nelaborate spiral curls, thick spiral ringlets,\nsymmetrical twin tails, voluminous curled hair strands,\n\npurple eyes, vivid violet eyes,\ndelicate feminine facial features,\n\nblack gothic lolita dress, gothic fashion,\nelegant black gothic one-piece dress,\nhigh neckline, puffy sleeves,\nblack lace details, ribbon decorations,\nornate gothic embellishments,\n\n(black gothic headdress:1.3),\nornate lace headdress, frilled headpiece,\nblack lace trim, ribbon decorations,\ndelicate lace details, symmetrical gothic head ornament,",
+    "character_settings": "名前：赤橋 真莉（あかはし まり）\n性別：女性\n身長：158\n特徴：赤髪、ぱっつん前髪、縦ロールツインテール、紫目。\n役職：服飾学生\n一人称：マリ\n二人称：あんた、名前呼び\n性格：明るく華やかな自信家。感情表現豊かでおしゃべり好き。負けず嫌いで、好きなものには妥協しない。\n普段の行動：友人とのおしゃべりや買い物が好き。アクセサリーや小物に目がなく、ファッション誌やコーディネートを研究する。\n備考：ゴシックロリータが好き。フリル、レース、リボンにこだわり、流行より理想の可愛さを優先する。好きなものを堂々と愛することがファッションだと考える。",
+    "image_colors": [
+      "#781F35",
+      "#49305F",
+      "#17151B"
+    ],
+    "image_songs": [
+      "永遠の灯 / れみ・ふうり from STAR☆ANIS",
+      "ツインテールは20歳まで♡ / きゅるりんってしてみて",
+      "Special♡Spell / きゅるりんってしてみて"
+    ],
+    "id": "b981de78-7a43-44d9-8809-13af9b6bd22f",
+    "created_at": "2026-12-25T07:09:34.039Z",
+    "icon_path": "icons/b981de78-7a43-44d9-8809-13af9b6bd22f.jpg"
   }
 ]
