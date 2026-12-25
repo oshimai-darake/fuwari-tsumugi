@@ -4136,5 +4136,22 @@
     "id": "b981de78-7a43-44d9-8809-13af9b6bd22f",
     "created_at": "2026-12-25T07:09:34.039Z",
     "icon_path": "icons/b981de78-7a43-44d9-8809-13af9b6bd22f.jpg"
+  },
+  {
+    "character_name": "叶多",
+    "owner_name": "白米",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, light blonde hair, very long hair, parted bangs, open forehead, visible forehead, asymmetrical parted fringe, one single extra-long thin bang strand hanging down from the forehead, distinct long forelock, clean separation between hair sections, sleek smooth hair, clearly defined individual hair strands, Navy-blue eyes, smug, smile, :3, \ncross-dressing, vintage retro fashion, retro pop style, one-piece outfit, polka dot dress, jacket with visible stitching, mustard yellow and ecru with brown color scheme, polka dot pattern, embroidered flower motifs, tote bag with embroidered patches",
+    "prompt_without_outfit": "1boy, light blonde hair, very long hair, parted bangs, open forehead, visible forehead, asymmetrical parted fringe, one single extra-long thin bang strand hanging down from the forehead, distinct long forelock, clean separation between hair sections, sleek smooth hair, clearly defined individual hair strands, Navy-blue eyes, smug, smile, :3",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, 1boy, light blonde hair, very long hair, parted bangs, open forehead, visible forehead, asymmetrical parted fringe, one single extra-long thin bang strand hanging down from the forehead, distinct long forelock, clean separation between hair sections, sleek smooth hair, clearly defined individual hair strands, Navy-blue eyes, smug, smile, :3, \ncross-dressing, vintage retro fashion, retro pop style, one-piece outfit, polka dot dress, jacket with visible stitching, mustard yellow and ecru with brown color scheme, polka dot pattern, embroidered flower motifs",
+    "character_settings": "🌟固定衣装がないので好きに着せ替えてください！女装男装問いません♩\n\n折本叶多(おりもとかなた)\n21歳/170cm/警察官\n\n自己肯定感の高いナルシスト。態度がでかくて自分至上主義。自認は｢優しい｣。要領良くなんでもゆるくこなすタイプ。\n傲慢だが性根は優しく真っ直ぐである。\n女装は別に好きな訳ではなく、己を最も引き立てることが出来るのは女装だという考え。自分という美の化身が最も似合う格好をするのは当然であり自然の摂理だと思っている。\nサボり魔で普段は全く働かない。たまに｢仕方ないから働いてあげようかな｣というとんでもない上から目線で勝手に女装してハニトラして犯人を捕まえる。どんな犯人も確実に捕まえてくるので何も言えない。\n倫也とは同僚であり友達。\n\n｢僕ってなんでも似合っちゃうし、なんでも出来ちゃうんだよね〜。そう、美しくてかっこよくてかわいい！それが僕だよ。｣",
+    "image_songs": [
+      "ワールドイズマイン/ryo",
+      "可愛くてごめん/HoneyWorks"
+    ],
+    "id": "5feb7f16-99b5-41f3-a349-1b4e5e118b52",
+    "created_at": "2026-12-25T07:13:52.401Z",
+    "icon_path": "icons/5feb7f16-99b5-41f3-a349-1b4e5e118b52.jpg"
   }
 ]
