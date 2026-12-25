@@ -1772,5 +1772,13 @@
     "status": "confirmed",
     "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "9d82c099-9048-42a8-91e5-70a6e771000a",
+    "character_name": "マリー",
+    "owner_name": "ぽ む",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
