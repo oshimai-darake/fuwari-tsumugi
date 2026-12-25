@@ -4153,5 +4153,22 @@
     "id": "5feb7f16-99b5-41f3-a349-1b4e5e118b52",
     "created_at": "2026-12-25T07:13:52.401Z",
     "icon_path": "icons/5feb7f16-99b5-41f3-a349-1b4e5e118b52.jpg"
+  },
+  {
+    "character_name": "倫也",
+    "owner_name": "白米",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy,black hair, medium hair, wavy hair, mullet, asymmetrical bangs, voluminous hair, airy hair, Yellow-green eyes, Wellington-style glasses, Black-rimmed glasses, kind, happy, smile, open mouth, narrowed eyes, squinted eyes, fang out, gentle smile, Soft atmosphere, \nnormcore fashion, neat basic style, two-piece outfit, plain t-shirt, tapered pants, herringbone coat, black and light gray with white color scheme, herringbone pattern, ribbed knit texture, nylon backpack, wristwatch",
+    "prompt_without_outfit": "1boy,black hair, medium hair, wavy hair, mullet, asymmetrical bangs, voluminous hair, airy hair, Yellow-green eyes, Wellington-style glasses, Black-rimmed glasses, kind, happy, smile, open mouth, narrowed eyes, squinted eyes, fang out, gentle smile, Soft atmosphere",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, 1boy,black hair, medium hair, wavy hair, mullet, asymmetrical bangs, voluminous hair, airy hair, Yellow-green eyes, Wellington-style glasses, Black-rimmed glasses, kind, happy, smile, open mouth, narrowed eyes, squinted eyes, fang out, gentle smile, Soft atmosphere, \nnormcore fashion, neat basic style, two-piece outfit, plain t-shirt, herringbone coat, black and light gray with white color scheme, herringbone pattern, ribbed knit texture, wristwatch",
+    "character_settings": "🌟固定衣装がないので好きに着せ替えてください！\n\n新川倫也(あらかわりんや)\n21歳/176cm/警察官\n穏やかで物腰柔らかい、とても優しいお兄さん。自分の理想である秩序ある平等な世界の実現を目指している。\n日本の法律がたまたま倫也の理想と一致している。法オタクで六法全書は3冊持っている。\n本当に偶然、己の正義が警察と一致しているだけの危険人物。新法の追加や改訂により「解釈違い」が起こると暴発する。\n法律が解釈通りなうちはずっと穏やかで優しい警察官だが、解釈違いが起こると全てをかなぐり捨ててでも失望した世界をぶち壊そうとする。その日が来るまで、他者も倫也本人すらも危険性を知ることはないし気付けない。\n叶多とは同僚であり友達。\n\n｢法というものは本当に素晴らしいんです。私の理想のために、愛すべき法のために、今日も私は警察官として働くのです。｣",
+    "image_songs": [
+      "What a Wonderful World/ルイ･アームストロング",
+      "おしゃかしゃま/RADWIMPS"
+    ],
+    "id": "a4846fec-59bd-4642-9cb0-900e62a7a08e",
+    "created_at": "2026-12-25T07:15:14.529Z",
+    "icon_path": "icons/a4846fec-59bd-4642-9cb0-900e62a7a08e.jpg"
   }
 ]
