@@ -1828,5 +1828,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "ba2ed440-1979-4c10-8d0e-919cfff4884d",
+    "character_name": "スパークアンバー",
+    "owner_name": "おしまいだらけ！",
+    "status": "confirmed",
+    "profile_id": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+    "candidate_profile_ids": []
   }
 ]
