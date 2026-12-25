@@ -1804,5 +1804,13 @@
     "status": "confirmed",
     "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5feb7f16-99b5-41f3-a349-1b4e5e118b52",
+    "character_name": "叶多",
+    "owner_name": "白米",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
