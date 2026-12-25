@@ -1788,5 +1788,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "63726fc1-c72b-4628-aa39-b80ec35e9ef6",
+    "character_name": "阿久津ちゃん",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
