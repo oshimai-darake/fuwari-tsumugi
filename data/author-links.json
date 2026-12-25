@@ -1812,5 +1812,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a4846fec-59bd-4642-9cb0-900e62a7a08e",
+    "character_name": "倫也",
+    "owner_name": "白米",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
