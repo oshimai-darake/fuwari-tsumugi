@@ -1780,5 +1780,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "45588ce8-9624-4766-9653-2762c2b2a65c",
+    "character_name": "エリス",
+    "owner_name": "ぽ む",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
