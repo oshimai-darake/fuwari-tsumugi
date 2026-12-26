@@ -1844,5 +1844,13 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c4c5b7d3-8574-49ce-9c9b-02d04b87959e",
+    "character_name": "シルヴァン・ウォーデン",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
   }
 ]
