@@ -4191,5 +4191,24 @@
     "id": "88529bf4-5488-40ae-ae94-32f0d3aa3841",
     "created_at": "2026-12-26T03:22:45.257Z",
     "icon_path": "icons/88529bf4-5488-40ae-ae94-32f0d3aa3841.jpg"
+  },
+  {
+    "character_name": "ゼノ・クロウ",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, handsome young man, muscular male, broad shoulders, toned physique, panther beastman, kemonomimi, black panther ears, long black feline tail, black hair, jet black hair with subtle turquoise and crimson streaks, dark turquoise hair highlights, crimson hair undertone, short hair with long single braid, neat short nape, clean neckline, neat thick braid, low single braid behind back, turquoise and crimson gradient hair tips, gold hair ornaments, lifted center-parted bangs, curtained hair, long bangs over one eye, one eye covered, visible right eye, black eyes, pitch-black eyes, symbol-shaped pupils, white cross-shaped pupils, red eyeliner, red eyeshadow, half-closed eyes, jitome, unimpressed expression, bandaged hands, bandaged forearms, white bandages, wearing unique fantasy outfit, crimson and emerald off-shoulder draped top, black sheer mesh halter neck, ornate black leather corset belt, gold chains, asymmetrical shoulder cape, tailored high-waisted black trousers, gold embroidery on pants, knee-high leather boots, cohesive jewel tones, simple background, full body, masterpiece, best quality",
+    "prompt_without_outfit": "1boy, solo, handsome young man, muscular male, broad shoulders, toned physique, panther beastman, kemonomimi, black panther ears, long black feline tail, black hair, jet black hair with subtle turquoise and crimson streaks, dark turquoise hair highlights, crimson hair undertone, short hair with long single braid, neat short nape, clean neckline, neat thick braid, low single braid behind back, turquoise and crimson gradient hair tips, lifted center-parted bangs, curtained hair, long bangs over one eye, one eye covered, visible right eye, black eyes, pitch-black eyes, symbol-shaped pupils, white cross-shaped pupils, red eyeliner, red eyeshadow, half-closed eyes, jitome, unimpressed expression, simple background, full body, masterpiece, best quality",
+    "pixai_hidden_prompt": "disallowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, 1boy, solo, handsome young man, muscular male, broad shoulders, toned physique, panther beastman, kemonomimi, black panther ears, black hair, jet black hair with subtle turquoise and crimson streaks, dark turquoise hair highlights, crimson hair undertone, short hair with long single braid, neat thick braid, turquoise and crimson gradient hair tips, gold hair ornaments, lifted center-parted bangs, curtained hair, long bangs over one eye, one eye covered, visible right eye, black eyes, pitch-black eyes, symbol-shaped pupils, white cross-shaped pupils, red eyeliner, red eyeshadow, half-closed eyes, jitome, unimpressed expression, bandaged hands, bandaged forearms, white bandages, wearing unique fantasy outfit, crimson and emerald off-shoulder draped top, black sheer mesh halter neck, gold chains, asymmetrical shoulder cape, cohesive jewel tones, simple background, masterpiece, best quality",
+    "character_settings": "名前：ゼノ・クロウ\n\n年齢：28歳\n\n性別：男性\n\n性格：眠たげでマイペース\n\n身長：188cm\n\n一人称：俺\n\n容姿：黒豹獣人\n　　　黒い耳、黒い尻尾\n　　　黒い髪、赤とターコイズブルー\n　　　なんかすごい服\n\n口調：気だるげで、大人の余裕がある\n　　　『〜だ』『〜だな』\n　　　『〜かもな』『〜なのか』\n\n『詳細』\n黒豹の獣人である男\n\nかつて裏社会最大の密輸組織でどんな危険なブツでも、どんな悪路でも100%届けると恐れられた伝説の闇の運び屋\n\nしかしある日、組織から運ぶよう命じられた最後の荷物の正体が非道な実験の検体として売られる予定だった幼い子供であることを知り、依頼を破棄\n\n追手となる組織の幹部たちを単身で叩きのめし、その荷物を抱えたまま裏社会から足抜けした\n\n幼い子供を安全な場所に預けてから、己もうかうかしてられないと身を隠す\n\n現在は追手の目をくらますため、一つの街に留まらない流しの旅商人として各地を放浪している\n\n表向きは骨董品や香辛料、珍しい雑貨などを扱う少し胡散臭い旅商人だが、裏ではその土地の情報や探し物の仲介も請け負っている\n\n派手な羽織やコルセットは、旅先で得体の知れない大男と警戒されないための客引き用の正装であり、コルセットは長距離移動や戦闘で腰を守るサポーターも兼ねている\n\n両腕の包帯は、足抜けの罰として焼かれた裏切りの烙印を隠すと同時に、繊細な商売道具を獣人特有の怪力で握り潰さないよう力を抑えるリミッターの役割を持つ",
+    "image_colors": [
+      "#141416",
+      "#6B191E",
+      "#1B5E5B",
+      "#A88B4A"
+    ],
+    "id": "6f3d3f7f-0897-4807-a93d-a74888e4c961",
+    "created_at": "2026-12-26T03:55:59.231Z",
+    "icon_path": "icons/6f3d3f7f-0897-4807-a93d-a74888e4c961.jpg"
   }
 ]
