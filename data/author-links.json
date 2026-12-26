@@ -1852,5 +1852,13 @@
     "status": "confirmed",
     "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "0ba1ac20-1fb9-499b-942c-e6db4d6dd741",
+    "character_name": "エシル",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
   }
 ]
