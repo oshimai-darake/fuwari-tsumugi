@@ -4241,5 +4241,33 @@
     "id": "c4c5b7d3-8574-49ce-9c9b-02d04b87959e",
     "created_at": "2026-12-26T07:33:07.335Z",
     "icon_path": "icons/c4c5b7d3-8574-49ce-9c9b-02d04b87959e.jpg"
+  },
+  {
+    "character_name": "エシル",
+    "owner_name": "烏龍茶",
+    "gender": "無性",
+    "prompt_with_outfit": "1person, solo, androgynous appearance, beautiful androgynous face, black hair, normal wolf cut, layered wolf haircut, golden eyes, no eye highlights, matte eyes,\n\nwearing a black hooded cape, hood up, cape covering the head, elegant black cape, cape length reaching above the knees, gray shirt, white ribbon tied at the collar, black suspenders, black short pants, belt around the right thigh, black knee-high boots,\n\na floating geometric halo above the head, diamond-shaped ornaments connected in a circular formation, symmetrical geometric ring, floating celestial ornament",
+    "prompt_without_outfit": "1person, solo, androgynous appearance, beautiful androgynous face, black hair, normal wolf cut, layered wolf haircut, golden eyes, no eye highlights, matte eyes,",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, 1person, solo, androgynous appearance, beautiful androgynous face, black hair, normal wolf cut, layered wolf haircut, golden eyes, no eye highlights, matte eyes, wearing a black hooded cape, hood up, cape covering the head, elegant black cape, gray shirt, white ribbon tied at the collar, black suspenders, a floating geometric halo above the head, diamond-shaped ornaments connected in a circular formation, symmetrical geometric ring, floating celestial ornament",
+    "character_settings": "*.+ﾟ𝓟𝓡𝓞𝓕𝓘𝓛𝓔.⋆♱\n\n真名：エリエル\n名前：エシル\n性別：無し\n年齢：？？？\n種族：堕天使\n身長：161cm\n立場：墓守\n一人称：僕\n二人称：お前/呼び捨て\n\n容姿：黒色のウルフヘア/金色の瞳/グレーのシャツ/サスペンダー/黒のハーフパンツ/片太ももにベルト/黒のロングブーツ/シャツの首元orケープに白のリボン/頭上にひし形などで出来た輪っかが浮いている\n\n過去：ERROR\n\n現在：森の中にある遺族などがもう既にいない墓の墓守をしている。\n\n性格：冷たい/動物や子供には優しい/夜を好む\n\n口調：「何？」「…そりゃそうでしょ。」など冷ための口調。しかし嫌いとは限らない。\n\n使用武器：大鎌\n\n\n\n\n実は…？：果物が好き。朝や天を避ける。",
+    "extra_blocks": [
+      {
+        "title": "XL用プロンプト",
+        "text": "solo, androgynous, black hair, wolf cut, layered hair, hair between eyes, flipped hair ends, yellow eyes, half-closed eyes, matte irises, pale skin, neutral expression,\nhood up, black hooded cape, gray cape lining, gray high-collared shirt, white ribbon bow at collar, visible black suspenders, high-waisted black shorts, single black buckled thigh strap, black knee-high lace-up boots,\nhalo, thin silver geometric ring floating above the hood, linked diamond shapes,\nfull body, standing, looking at viewer, simple dark gradient background"
+      }
+    ],
+    "image_colors": [
+      "#000000",
+      "#C0C0C0",
+      "#FFFF09"
+    ],
+    "image_songs": [
+      "ガランド/ピコン",
+      "desire/蔭拍子"
+    ],
+    "id": "0ba1ac20-1fb9-499b-942c-e6db4d6dd741",
+    "created_at": "2026-12-26T09:51:11.551Z",
+    "icon_path": "icons/0ba1ac20-1fb9-499b-942c-e6db4d6dd741.jpg"
   }
 ]
