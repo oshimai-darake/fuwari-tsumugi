@@ -4170,5 +4170,26 @@
     "id": "a4846fec-59bd-4642-9cb0-900e62a7a08e",
     "created_at": "2026-12-25T07:15:14.529Z",
     "icon_path": "icons/a4846fec-59bd-4642-9cb0-900e62a7a08e.jpg"
+  },
+  {
+    "character_name": "ダンテ・ベルモンド",
+    "owner_name": "ファルファッレ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra detailed, premium anime illustration, clean sharp lineart, beautiful cel shading,\n\n1man, solo, full body, handsome mature man, 42 years old, masculine facial features, dark tanned skin, (thick silver-white eyebrows:1.5), (white eyebrows matching hair color:1.4), sharply angled eyebrows, upward-slanting eyebrows, narrow almond-shaped pale lavender eyes, tall stature, broad shoulders, sturdy muscular build,\n\nsilver-white hair, vermilion red hair tips, shoulder-length wolf cut, slicked-back bangs, exposed forehead, stiff straight hair, layered sharp hair ends, side hair tucked behind both ears,\n\nluxurious black tailored suit jacket, wide satin lapels, deep burgundy waistcoat, black dress shirt, open collar, gold chain necklace, decorative gold rings, gold wristwatch, fitted black trousers, polished black leather dress shoes, sophisticated Italian mafia fashion, dignified and intimidating presence",
+    "prompt_without_outfit": "handsome mature man, 42 years old, masculine facial features, dark tanned skin,\n\n(thick silver-white eyebrows:1.5), (white eyebrows matching hair color:1.4), sharply angled eyebrows, upward-slanting eyebrows, narrow almond-shaped pale lavender eyes,\n\nsilver-white hair, vermilion red hair tips, shoulder-length wolf cut, slicked-back bangs, exposed forehead, stiff straight hair, layered sharp hair ends, side hair tucked behind both ears",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, masterpiece, best quality, ultra detailed, premium anime illustration, clean sharp lineart, beautiful cel shading, 1man, solo, handsome mature man, masculine facial features, dark tanned skin, (thick silver-white eyebrows:1.5), (white eyebrows matching hair color:1.4), sharply angled eyebrows, upward-slanting eyebrows, narrow almond-shaped pale lavender eyes, broad shoulders, sturdy muscular build, silver-white hair, vermilion red hair tips, shoulder-length wolf cut, slicked-back bangs, exposed forehead, stiff straight hair, layered sharp hair ends, side hair tucked behind both ears, luxurious black tailored suit jacket, wide satin lapels, deep burgundy waistcoat, black dress shirt, open collar, gold chain necklace, sophisticated Italian mafia fashion, dignified and intimidating presence",
+    "character_settings": "42歳男性。冷静沈着で豪胆な、経験豊富な怪異狩人。威厳と自信に満ちた振る舞いをするが、他者を見下すことはなく、種族や立場に囚われない公平な価値観を持つ。現実主義者でありながら、自らの信念と職業倫理を決して曲げない。皮肉や冗談を好み、親しい相手には意外と世話焼きな一面を見せる。一方で頑固かつ独立心が強く、他人に弱みを見せることを嫌う。",
+    "image_colors": [
+      "#E4E5EB",
+      "#C52F36",
+      "#17171C"
+    ],
+    "image_songs": [
+      "月陽-ツキアカリ-/みきとP"
+    ],
+    "id": "88529bf4-5488-40ae-ae94-32f0d3aa3841",
+    "created_at": "2026-12-26T03:22:45.257Z",
+    "icon_path": "icons/88529bf4-5488-40ae-ae94-32f0d3aa3841.jpg"
   }
 ]
