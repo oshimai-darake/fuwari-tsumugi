@@ -1870,11 +1870,19 @@
     "candidate_profile_ids": []
   },
   {
-    "character_id": "7f6a3278-c560-4e45-b267-e477a699b28f",
+    "character_id": "17ab7ea5-57ae-4c0b-9c9c-8fc698f60ba1",
     "character_name": "会岸 郁",
     "owner_name": "ゆんゆん",
     "status": "confirmed",
     "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "e062dcac-5d03-4130-b447-3924927d2e60",
+    "character_name": "三崎 瀬那",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
     "candidate_profile_ids": []
   }
 ]
