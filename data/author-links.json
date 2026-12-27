@@ -1868,5 +1868,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "7f6a3278-c560-4e45-b267-e477a699b28f",
+    "character_name": "会岸 郁",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
   }
 ]
