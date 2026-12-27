@@ -1860,5 +1860,13 @@
     "status": "confirmed",
     "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "32b1f40c-710f-42de-8d84-f89847d4f5de",
+    "character_name": "くちなわさん",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
   }
 ]
