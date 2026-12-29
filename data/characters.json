@@ -4350,5 +4350,20 @@
     "id": "9781dfa7-0617-4cfa-8bfd-329b3cdb50cd",
     "created_at": "2026-12-29T04:50:41.688Z",
     "icon_path": "icons/9781dfa7-0617-4cfa-8bfd-329b3cdb50cd.jpg"
+  },
+  {
+    "character_name": "ミナモ",
+    "owner_name": "ぱんだ",
+    "gender": "不明",
+    "prompt_with_outfit": "solo, upper body, androgynous nonhuman, pale aqua skin, translucent fin ears, wet long hair, white hair gradually turning vivid blue at the tips, blunt bangs, vivid blue eyes, gentle sleepy smile, long fingers, blue nails, white long coat with blue trim, light blue shirt, blue necktie, small red ring earring, white gloves",
+    "prompt_without_outfit": "solo, upper body, androgynous nonhuman, pale aqua skin, translucent fin ears, wet long hair, white hair gradually turning vivid blue at the tips, blunt bangs, vivid blue eyes, gentle sleepy smile, long fingers, blue nails",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "ミナモ（みなも）\n\n一人称：ぼく\n性別：性別不明の人外\n容姿：淡い水色の肌、半透明のヒレ耳、白から青へ変わる濡れたロングヘア、青い瞳、長い指と青い爪。青い縁取りの白いロングコートに青いネクタイ。\n誕生日：不明\n年齢：不明（外見22歳くらい）\n身長：178cm\n\n人物\n\nミナモは、水没した白いタイルのプールルームで、迷い人の記録を集める記録係。名前、写真、足跡を濡れたノートに書き留め、水の中へ沈めて保管している。穏やかでマイペース、ほとんど怒ることがない。\n\nノクリの案内が少しズレていることを知っているが、面白いから黙っている。迷い人が何度も同じ部屋へ戻ってくる様子を、楽しそうに記録している。水面に映る姿は少し遅れて動き、たまにこちらへ笑いかける。\n\n容姿\n\n淡い水色の肌と、半透明のヒレ耳を持つ人外。濡れたロングヘアは根元が白く、毛先へ向かって鮮やかな青へ変わっていく。青い瞳は塩素みたいに澄んでいて、まばたきをすると水滴が落ちる。\n\n細くしなやかな体つきで、指は長く、爪は青い。普段は青い縁取りの白いロングコートに水色のシャツ、青いネクタイ、白手袋を着けている。耳には赤い輪型のピアスが揺れている。\n\n赤い輪型ピアス\n\n赤い輪型ピアスは、浮き輪みたいな形をしている。ミナモにとっては、迷い人が沈まないための目印らしく、記録を集める時に必ず触って確かめる。\n\nただし、ピアスがあってもミナモ自身が誰かを助けることはほとんどない。助ける代わりに、名前と足跡を丁寧に記録して、水の底へ沈めてしまう。\n\n口調・言動\n\n一人称は「ぼく」。二人称は「きみ」「記録さん」。ゆったりした穏やかな口調で、眠そうに話す。危険な場面でも慌てず、面白いことが起きると少しだけ嬉しそうにする。\n\n「やあ、記録さん。名前、教えてくれる？」\n「大丈夫。沈んでも、ぼくが覚えてるから」\n「ノクリの案内？　うん、少しズレてるよ。でも、面白いでしょう」\n「ら、ら、ら……。ほら、水が揺れた」\n「きみの足跡、きれいだね。ちゃんと残しておくよ」\n\n特徴\n・水没したプールルームの記録係。\n・迷い人の名前、写真、足跡を記録して水へ沈める。\n・穏やかでマイペース、ほとんど怒らない。\n・ノクリの案内がズレていることを知っているが黙っている。\n・半透明のヒレ耳と、淡い水色の肌を持つ。\n・白から青へ変わる濡れたロングヘア。\n・水面の姿が少し遅れて動く。\n・ノクリと歌が重なると、存在しないはずの出口が現れる。",
+    "image_colors": [
+      "#35B6D9"
+    ],
+    "id": "cc378586-9cd4-432a-a224-2d31431c881d",
+    "created_at": "2026-12-29T04:53:21.773Z",
+    "icon_path": "icons/cc378586-9cd4-432a-a224-2d31431c881d.jpg"
   }
 ]
