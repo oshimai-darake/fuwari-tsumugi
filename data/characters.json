@@ -4430,5 +4430,23 @@
     "id": "28476bbb-bbb4-45ff-8899-a7fc576b74f7",
     "created_at": "2026-12-29T06:09:35.752Z",
     "icon_path": "icons/28476bbb-bbb4-45ff-8899-a7fc576b74f7.jpg"
+  },
+  {
+    "character_name": "ヴァレンティノ・カーライル",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra-detailed, cinematic anime illustration, bold clean dark lineart, glossy highlights,\n\n1boy, solo, male focus, handsome young man, slender toned muscular build, flat chest, fair skin, normal human teeth, (gentle warm smile:1.3), soft affectionate expression, (single small black beauty mark mole near mouth:1.3),\n\nhairstyle & hair color: (fluffy wavy creamy blonde hair:1.3), pale golden blonde hair with soft silvery-white undertones, (thick wavy asymmetrical bangs covering right eye:1.4), hair over one eye, messy tousled wavy layers, (short low ponytail tied at the nape:1.3), (white eyelashes:1.3),\n\neyes: visible left eye with (vivid emerald-green iris and a distinct bright red circular pupil in the center:1.4), glowing green eye with red dot pupil,\n\naccessories: (wearing an intricate stylish antique gold and emerald gemstone drop earring with a delicate dangling chain on visible left ear:1.3),\n\noutfit: (sleeveless black high-neck top with a standing mandarin collar:1.4), fitted black sleeveless vest-shirt with a (prominent metallic gold front zipper:1.4), bare shoulders and arms, tailored black trousers",
+    "prompt_without_outfit": "masterpiece, best quality, ultra-detailed, cinematic anime illustration, bold clean dark lineart, glossy highlights,\n\n1boy, solo, male focus, handsome young man, slender toned muscular build, flat chest, fair skin, normal human teeth, (gentle warm smile:1.3), soft affectionate expression, (single small black beauty mark mole near mouth:1.3),\n\nhairstyle & hair color: (fluffy wavy creamy blonde hair:1.3), pale golden blonde hair with soft silvery-white undertones, (thick wavy asymmetrical bangs covering right eye:1.4), hair over one eye, messy tousled wavy layers, (short low ponytail tied at the nape:1.3), (white eyelashes:1.3),\n\neyes: visible left eye with (vivid emerald-green iris and a distinct bright red circular pupil in the center:1.4), glowing green eye with red dot pupil,\n\naccessories: (wearing an intricate stylish antique gold and emerald gemstone drop earring with a delicate dangling chain on visible left ear:1.3)",
+    "pixai_hidden_prompt": "disallowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, masterpiece, best quality, ultra-detailed, cinematic anime illustration, bold clean dark lineart, glossy highlights, 1boy, solo, male focus, handsome young man, slender toned muscular build, flat chest, fair skin, normal human teeth, (gentle warm smile:1.3), soft affectionate expression, (single small black beauty mark mole near mouth:1.3), hairstyle & hair color: (fluffy wavy creamy blonde hair:1.3), pale golden blonde hair with soft silvery-white undertones, (thick wavy asymmetrical bangs covering right eye:1.4), hair over one eye, messy tousled wavy layers, (short low ponytail tied at the nape:1.3), (white eyelashes:1.3), eyes: visible left eye with (vivid emerald-green iris and a distinct bright red circular pupil in the center:1.4), glowing green eye with red dot pupil, accessories: (wearing an intricate stylish antique gold and emerald gemstone drop earring with a delicate dangling chain on visible left ear:1.3), outfit: (sleeveless black high-neck top with a standing mandarin collar:1.4), fitted black sleeveless vest-shirt with a (prominent metallic gold front zipper:1.4), bare shoulders and arms",
+    "character_settings": "名前：ヴァレンティノ・カーライル\n\n年齢：30歳\n\n性別：男\n\n性格：穏やかで、飄々としている\n\n身長：180cm\n\n一人称：俺\n\n容姿：プラチナブロンドの髪\n　　　片目隠れ、小さな一つ結び\n　　　緑色の瞳、黒い服\n\n口調：柔らかく、掴めない\n　　　『〜だねぇ』『〜だよ』\n　　　『〜ですね』『〜でしょ』\n\n\n\n『詳細』\n世界中のコレクションを席巻するトップモデル\n\nその名は世界中に知れ渡っており誰もが彼に憧れ、誰もが彼に羨望の溜息を吐く\n\nしかしその裏の顔は、どの国家にも属さない独立系諜報機関の最高ランクエージェントである\n\n華やかな社交界やVIPパーティに堂々と潜入し、美貌と巧みな話術を武器に機密情報を盗み出すプロフェッショナル\n\n身に着けている特注の衣装は防弾、防刃仕様になっており、左耳のエメラルドピアスには小型通信機やレーザーカッター、ジッパーの金具には鍵開け用のピックツールなど、多数のスパイガジェットが仕込まれている\n\nモデル仕事として様々な衣装を着るのが好きであるが、女物は少し恥ずかしい\n\nファンサが多く、サービス精神旺盛\n\n愛称はヴァル\n\nまた困っている人が放っておけず、誰に対しても分け隔てなく優しいお兄さん",
+    "image_colors": [
+      "#F2ECE1",
+      "#008B5E",
+      "#141414"
+    ],
+    "id": "3c7cf9dc-05b6-4c01-892b-3ef8728f1d7e",
+    "created_at": "2026-12-29T08:42:48.990Z",
+    "icon_path": "icons/3c7cf9dc-05b6-4c01-892b-3ef8728f1d7e.jpg"
   }
 ]
