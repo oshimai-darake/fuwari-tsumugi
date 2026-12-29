@@ -4396,5 +4396,17 @@
     "id": "c93cd2de-305e-46b4-a45c-5b85a4c524f4",
     "created_at": "2026-12-29T05:02:14.856Z",
     "icon_path": "icons/c93cd2de-305e-46b4-a45c-5b85a4c524f4.jpg"
+  },
+  {
+    "character_name": "カイル",
+    "owner_name": "サクラサク",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, male focus, mature male, adult, 30 years old, upper body, looking at viewer, head tilt, smirk, open mouth, fang, half-closed eyes, black eyes, sharp eyes, medium hair, messy hair, light brown hair, hair between eyes, bangs, ash brown hair, chain earring, ear piercing, neck tattoo, rose tattoo, grey cardigan, open cardigan, white t-shirt, collarbone, defined jaw, flushed skin, white background, simple background, detailed hair strands, distressed black leather biker jacket, open jacket, relaxed fit, beige and black botanical print shirt, open collar shirt, partially unbuttoned shirt, loose charcoal gray cropped trousers, wide tapered trousers, mid-calf length pants, black leather toe-loop sandals, silver dog tag necklace, tiger's eye gemstone bead bracelet, silver chain bracelet, black leather bracelet, stacked bracelets, chunky silver rings (つ∀-)ｵﾔｽﾐｰ, anime style, high quality, best quality, masterpiece, ultra-detailed, sharp lines, vibrant colors, soft shading, smooth gradients, expressive eyes, detailed hair, beautiful lighting, dynamic pose, cinematic composition, cel shading, high contra, theme-driven art direction, concept-integrated decorative design, intentional visual hierarchy, controlled visual complexity, restrained ornamentation. sophisticated graphic composition, dynamic framing and spatial layering. smooth continuous contours., cgptbg, cohesive background, atmospheric background, environmental depth, soft background details, clean scene composition, aquarelume, ephemeral_yp,ephemeral_yp,theme-driven art direction, concept-integrated decorative design, intentional visual hierarchy, controlled visual complexity, restrained ornamentation. sophisticated graphic composition, dynamic framing and spatial layering. smooth continuous contours.,anime style, high quality, best quality, masterpiece, ultra-detailed, sharp lines, vibrant colors, soft shading, smooth gradients, expressive eyes, detailed hair, beautiful lighting, dynamic pose, cinematic composition, cel shading, high contra,cgptbg, cohesive background, atmospheric background, environmental depth, soft background details, clean scene composition,aquarelume",
+    "prompt_without_outfit": "1boy, solo, male focus, mature male, adult, 30 years old, upper body, looking at viewer, head tilt, smirk, open mouth, fang, half-closed eyes, black eyes, sharp eyes, medium hair, messy hair, light brown hair, ash brown hair, hair between eyes, bangs, neck tattoo, rose tattoo, collarbone, defined jaw, flushed skin, dynamic pose",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前:カイル\n(苗字は誰も知らない)\n年齢:28歳\n職業:売人（犯罪者）\n\n犯罪者向けのバイヤーをしている。\n銃や火薬、麻薬など色々取り扱ってる。\n本人はどこの組織にも所属してなく、フリーである。\n口達者で多分どの世界でも生きていける。\n今は実家で大麻栽培してる。\n冷え性の癖に靴下履くのが嫌い。\n植物の成長を操る能力を持つ。",
+    "id": "5d93c043-f915-4d59-9d5f-48e608d2cc02",
+    "created_at": "2026-12-29T05:30:44.313Z",
+    "icon_path": "icons/5d93c043-f915-4d59-9d5f-48e608d2cc02.jpg"
   }
 ]
