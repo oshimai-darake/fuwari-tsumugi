@@ -1942,11 +1942,11 @@
     "candidate_profile_ids": []
   },
   {
-    "character_id": "326d96e8-9ae4-424f-b4df-8b5fc46b9ad7",
-    "character_name": "シャノ",
-    "owner_name": "ファルファッレ",
-    "status": "unlinked",
-    "profile_id": null,
+    "character_id": "6f9698a3-70db-4dbe-9e79-7e51c98269b7",
+    "character_name": "レヴ",
+    "owner_name": "ものもの汰",
+    "status": "confirmed",
+    "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
     "candidate_profile_ids": []
   }
 ]
