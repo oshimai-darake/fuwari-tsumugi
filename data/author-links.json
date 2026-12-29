@@ -1948,5 +1948,13 @@
     "status": "confirmed",
     "profile_id": "2467e1ce-5954-4d60-8b1a-3538a6b338d3",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "6e9f4d24-d953-430f-bab4-a2646c028c1d",
+    "character_name": "シャノ",
+    "owner_name": "ファルファッレ",
+    "status": "unlinked",
+    "profile_id": null,
+    "candidate_profile_ids": []
   }
 ]
