@@ -1908,5 +1908,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "c93cd2de-305e-46b4-a45c-5b85a4c524f4",
+    "character_name": "リヒト・ヴァイス",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
