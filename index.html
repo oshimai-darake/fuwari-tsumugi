@@ -117,6 +117,17 @@ function goCompositionGacha(id){
   try { if(prompt) localStorage.setItem('atlas-character-prompt-v1', prompt); } catch(e) {}
   if(prompt) toast('構図ガチャにこのキャラのプロンプトをセットしました');
 }
+function copyApplyJson(id){
+  const c = CHARS.find(x => x.id === id);
+  if(!c) return;
+  const o = { schema_version: '1.0' };
+  for(const k of ['character_name','owner_name','gender','prompt_with_outfit','prompt_without_outfit','pixai_hidden_prompt','character_settings','extra_blocks','image_colors','image_songs']){
+    const v = c[k];
+    if(v === undefined || v === null || v === '' || (Array.isArray(v) && !v.length)) continue;
+    o[k] = v;
+  }
+  copyText(JSON.stringify(o, null, 2), '申請JSON');
+}
 function spoonCountForProfile(id){ return SPOON.sites.filter(s => s.author_key === id).length; }
 function spoonCountForOwner(name){ return SPOON.sites.filter(s => s.author_key === 'name:' + name).length; }
 async function load(){
@@ -255,7 +266,7 @@ function viewChar(id){
           <p class="meta">作者：<b>${authorHtml}</b></p>
           <p class="meta">性別：<b>${esc(c.gender)}</b> ／ 登録：<b>${esc((c.created_at || '').slice(0, 10))}</b></p>
           <p class="meta">PixAI秘匿プロンプト：<b>${esc(PERM[c.pixai_hidden_prompt] || c.pixai_hidden_prompt)}</b></p>
-          <div class="detail-actions"><button class="btn small" onclick="toggleFav('${c.id}', event)">${isFav(c.id) ? '★ お気に入り済み' : '☆ お気に入り'}</button><a class="btn small" href="https://oshimai-darake.github.io/composition-gacha/" target="_blank" rel="noopener noreferrer" title="このキャラのプロンプトをセットして構図ガチャを開く" onclick="goCompositionGacha('${c.id}')">🎲 このキャラで構図ガチャへ ↗</a></div>
+          <div class="detail-actions"><button class="btn small" onclick="toggleFav('${c.id}', event)">${isFav(c.id) ? '★ お気に入り済み' : '☆ お気に入り'}</button><button class="btn small" onclick="copyApplyJson('${c.id}')">📋 申請JSONをコピー</button><a class="btn small" href="https://oshimai-darake.github.io/composition-gacha/" target="_blank" rel="noopener noreferrer" title="このキャラのプロンプトをセットして構図ガチャを開く" onclick="goCompositionGacha('${c.id}')">🎲 このキャラで構図ガチャへ ↗</a></div>
         </div>
       </div>
       ${promptBlock('プロンプト（服あり）', c.prompt_with_outfit)}
