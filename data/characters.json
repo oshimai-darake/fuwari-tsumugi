@@ -4365,5 +4365,20 @@
     "id": "cc378586-9cd4-432a-a224-2d31431c881d",
     "created_at": "2026-12-29T04:53:21.773Z",
     "icon_path": "icons/cc378586-9cd4-432a-a224-2d31431c881d.jpg"
+  },
+  {
+    "character_name": "アレク・グランツ",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, tan skin, short red men’s haircut, messy hair, hair completely covering his eyes, thick bangs, muscular build, sharp teeth, mischievous smile, many small black hoop earrings, tall stature.\n\nWearing a white tank top, red off-the-shoulder jacket, black trousers, black headphones around his neck, black cutout gloves.",
+    "prompt_without_outfit": "1boy, tan skin, short red men’s haircut, messy hair, hair completely covering his eyes, thick bangs, muscular build, sharp teeth, mischievous smile, many small black hoop earrings, tall stature.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：アレク・グランツ\n性別：男\n性格：イタズラっ子、自由人、実はヤンデレ\n年齢：24歳\n身長：190cm\n\n一人称：オレ\n二人称：お前、誰に対してもくん付け\n口調：軽くて大雑把。「〜じゃね」「〜だな」\n\n好き：リヒトくん♡、辛いもの\n嫌い：甘いもの\n\n備考：小学校の頃、虐められていた時にリヒトが先生を呼んだフリをして助けてくれた。その日からリヒトに一目惚れして中学、高校、大学とストーカーしている。変な妄想を言いまくる。親は権力がある金持ちなので、大体のことは揉み消してくれる。\n\nリヒトに対して：愛してる♡甘いのは嫌いだけどリヒトが食べさせてくれるなら美味しく感じる♡結婚式いつにする？♡幸せな家庭を作ろうね♡……他の人と付き合ったりでもしたら██する予定。",
+    "image_colors": [
+      "#AB1E15"
+    ],
+    "id": "404dca47-7140-4e1c-ba8a-49ac1e4976f6",
+    "created_at": "2026-12-29T05:00:53.689Z",
+    "icon_path": "icons/404dca47-7140-4e1c-ba8a-49ac1e4976f6.jpg"
   }
 ]
