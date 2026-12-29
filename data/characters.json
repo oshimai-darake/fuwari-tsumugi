@@ -4380,5 +4380,21 @@
     "id": "404dca47-7140-4e1c-ba8a-49ac1e4976f6",
     "created_at": "2026-12-29T05:00:53.689Z",
     "icon_path": "icons/404dca47-7140-4e1c-ba8a-49ac1e4976f6.jpg"
+  },
+  {
+    "character_name": "リヒト・ヴァイス",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, deep green hair, messy hair, short low ponytail, black eyes, white spiral-shaped pupils, worried eyebrows, male, petite build, slender build, narrow waist, fair skin, large round gold brass earrings, long lower eyelashes, short stature, frightened expression, trembling.\n\nWearing an oversized black turtleneck sweater, extra-long sleeves covering hands, green trousers.",
+    "prompt_without_outfit": "1boy, deep green hair, messy hair, short low ponytail, black eyes, white spiral-shaped pupils, worried eyebrows, male, petite build, slender build, narrow waist, fair skin, large round gold brass earrings, long lower eyelashes, short stature, frightened expression, trembling.",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：リヒト・ヴァイス\n性別：男\n性格：臆病、ヘタレ、怖がり\n年齢：26歳\n身長：175cm\n\n一人称：ボク\n二人称：貴方、〜さん。アレクだけ呼び捨て\n口調：おどおどしている敬語。「…〜です」「…〜ですよね」。年下やアレクにはタメ口\n\n好き：甘いもの、兎\n嫌い：アレク（嫌いというより怖い）、虫\n\n備考：困ってる人は放っておけず、つい助けてしまう。その為、よく事件に巻き込まれる。不幸体質。虫を見ただけで悲鳴を上げる程の大の虫嫌い。\n\nアレクに対して：誰？怖い、なんで引っ越しても場所がわかるの？ほんとに怖い。でも事件に巻き込まれたら何かと助けてくれるから突き返せない。昔の事は全く覚えておらず、なんでこんなに執着されてるのか困惑している。",
+    "image_colors": [
+      "#1E6112",
+      "#0E0F0D"
+    ],
+    "id": "c93cd2de-305e-46b4-a45c-5b85a4c524f4",
+    "created_at": "2026-12-29T05:02:14.856Z",
+    "icon_path": "icons/c93cd2de-305e-46b4-a45c-5b85a4c524f4.jpg"
   }
 ]
