@@ -1897,8 +1897,16 @@
     "character_id": "cc378586-9cd4-432a-a224-2d31431c881d",
     "character_name": "ミナモ",
     "owner_name": "ぱんだ",
-    "status": "unlinked",
-    "profile_id": null,
+    "status": "confirmed",
+    "profile_id": "a846060b-2b9c-41b6-90f7-3aaf7a1c7464",
+    "candidate_profile_ids": []
+  },
+  {
+    "character_id": "404dca47-7140-4e1c-ba8a-49ac1e4976f6",
+    "character_name": "アレク・グランツ",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
   }
 ]
