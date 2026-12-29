@@ -1932,5 +1932,13 @@
     "status": "unlinked",
     "profile_id": null,
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "3c7cf9dc-05b6-4c01-892b-3ef8728f1d7e",
+    "character_name": "ヴァレンティノ・カーライル",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]
