@@ -1916,5 +1916,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5d93c043-f915-4d59-9d5f-48e608d2cc02",
+    "character_name": "カイル",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
   }
 ]
