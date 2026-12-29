@@ -4408,5 +4408,27 @@
     "id": "5d93c043-f915-4d59-9d5f-48e608d2cc02",
     "created_at": "2026-12-29T05:30:44.313Z",
     "icon_path": "icons/5d93c043-f915-4d59-9d5f-48e608d2cc02.jpg"
+  },
+  {
+    "character_name": "ララ",
+    "owner_name": "白米",
+    "gender": "無性",
+    "prompt_with_outfit": "1girl, solo, ethereal fantasy girl, nonhuman celestial sugar spirit, pale skin, delicate otherworldly appearance, swept bangs, long flowing gradient hair, pastel aqua blue hair fading into pale pink and soft lavender, iridescent hair highlights, translucent wispy hair strands, unusual floating star-shaped hair ornaments, delicate crystal-like antennae resembling tiny sugar crystals, dreamy gradient eyes, pure white eyelashes, sparkling star-shaped pupils, pastel pink and lavender irises, glitter Face Makeup, Sugar-like blush shimmer, tiny crystalline white freckles across cheeks, shimmering star dust on skin, tiny floating pastel sugar crystals surrounding hair, unique star-shaped beauty marks, soft luminous appearance, pearlescent details,\n\nexquisite fantasy sweet lolita fashion, pastel aqua blue base color, pale pink and soft lavender gradient accents, strict white color reserved exclusively for lace, elaborate high-neck dress, delicate fitted bodice, oversized sculptural back ribbon, enormous layered translucent organza back bow, asymmetrical sheer veil draping over one eye, delicate detachable translucent puff sleeves, layered floating shoulder veils, voluminous bell-shaped skirt, asymmetrical translucent overskirt, flowing gradient fabric panels, cascading layered organza ruffles, intricate white lace edging, delicate white floral lace appliques, fine white lace embroidery, translucent aqua blue fabric fading into pale pink and lavender, scattered tiny star-shaped sugar crystal ornaments, pastel konpeito-inspired spiky crystal decorations, faceted translucent candy-like gemstones, miniature star fragments embedded in decorative accessories, delicate dangling crystal chains, tiny pearl beads, intricate ribbon lacing, gradient satin bows, sparkling star-shaped buttons, elaborate waist ornament resembling a cluster of crystalline sugar stars, ornate lace headpiece, delicate layered lace headdress, miniature crystal star decorations, cascading pastel ribbon streamers, translucent crystal hair ornaments, matching pastel aqua blue and lavender Mary Jane shoes, rounded toe shoes, delicate ankle straps, tiny star-shaped buckles, translucent pink shoe details, fine white lace shoe trim, pearlescent glossy finish, dreamy iridescent materials, delicate transparent layers, intricate confection-inspired ornamentation, ethereal celestial sweet lolita aesthetic",
+    "prompt_without_outfit": "1girl, solo, ethereal fantasy girl, nonhuman celestial sugar spirit, pale skin, delicate otherworldly appearance, swept bangs, long flowing gradient hair, pastel aqua blue hair fading into pale pink and soft lavender, iridescent hair highlights, translucent wispy hair strands, unusual floating star-shaped hair ornaments, delicate crystal-like antennae resembling tiny sugar crystals, dreamy gradient eyes, pure white eyelashes, sparkling star-shaped pupils, pastel pink and lavender irises, glitter Face Makeup, Sugar-like blush shimmer, tiny crystalline white freckles across cheeks, shimmering star dust on skin, tiny floating pastel sugar crystals surrounding hair, unique star-shaped beauty marks, soft luminous appearance, pearlescent details",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "ララ･ユニヴェール\n星のかけら、あるいは生命体の祈り。願いを叶える力を使うことがあるが、そこに救いの意思はない。\n\n一人称: ララ、わたし\n二人称: きみ、にんげん\n年齢不詳、寿命不明。おそらく無性だが、人類の混乱を防ぐ手段として女性と名乗っているように見られる。ララ自体が女性服を好む傾向あり。姿形を変えることができるが、155cmの少女のような外見を取ることが多い。\n口を開くと、どこまでも続く星空が広がっている。食事をしない。\n\n地球外知的生命体。\n彼女に家を聞くと、空を指さし「あそこ。」と言う。宇宙をふらふら漂う不思議でかわいい子。とってもきらきらしてた。\n人類に対して友好的に見られるが、何を考えているのか分からない。言葉は通じるが幼い子供のような喋り方をしている。人類についての知識は「ままから教えてもらった」とのこと。人類以外の生命体と意思疎通を行っている様子を確認済み。おさんぽが大好きで様々な星に遊びに行っている。外見を変えることも出来るようだが、今の姿が気に入っているらしく私たちが変化を観測した事例は非常に少ない。\n「かわいい」を好む。どうやら人類の多くが考えるかわいいと概ね一致しているようだが、この「かわいい」の基準は曖昧で定義しかねる。観察を続けているが、私たちが理解できることは極めて少ない。\nわかるのは、かわいいことだけ！",
+    "extra_blocks": [
+      {
+        "title": "口を開くとき用",
+        "text": "mouth with a gradient of navy and pink, no teeth, no tongue"
+      }
+    ],
+    "image_songs": [
+      "きらきら星",
+      "星に願いを"
+    ],
+    "id": "28476bbb-bbb4-45ff-8899-a7fc576b74f7",
+    "created_at": "2026-12-29T06:09:35.752Z",
+    "icon_path": "icons/28476bbb-bbb4-45ff-8899-a7fc576b74f7.jpg"
   }
 ]
