@@ -1980,5 +1980,13 @@
     "status": "confirmed",
     "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "37bff03c-1417-4b88-8178-cbfa144f3b48",
+    "character_name": "ラネオス シルヂオ",
+    "owner_name": "サクラサク",
+    "status": "confirmed",
+    "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
+    "candidate_profile_ids": []
   }
 ]
