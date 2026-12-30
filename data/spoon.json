@@ -228,6 +228,16 @@
       "genre": "便利ツール",
       "author_key": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
       "created_at": "2026-12-30T02:28:02.106Z"
+    },
+    {
+      "id": "925a224b-7330-4f5b-bca1-e2dd7c4e6b0f",
+      "name": "キメラネーム工房",
+      "url": "https://aiyasan-22.github.io/Khimaira/",
+      "desc": "モチーフからカタカナの名前を作れます、プロンプトや設定からもできますがプロンプトからにすると瞳や髪ばっかでてきます、設定入れた方がおすすめ",
+      "icon": "wand",
+      "genre": "便利ツール",
+      "author_key": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+      "created_at": "2026-12-30T02:29:22.291Z"
     }
   ]
 }
