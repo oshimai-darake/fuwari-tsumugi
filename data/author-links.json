@@ -1988,5 +1988,13 @@
     "status": "confirmed",
     "profile_id": "566474a1-660f-46d9-9fb5-e0890d86427f",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "cf7fe385-5866-4cef-879b-dd950ae55fe2",
+    "character_name": "舒 铭翔（シュー ミンシャン）",
+    "owner_name": "さにむさん",
+    "status": "confirmed",
+    "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
+    "candidate_profile_ids": []
   }
 ]
