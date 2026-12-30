@@ -188,6 +188,36 @@
       "genre": "ガチャ",
       "author_key": "9ef56fd0-998d-40a9-9d43-acfd91844f84",
       "created_at": "2026-12-28T11:00:21+09:00"
+    },
+    {
+      "id": "d61ce351-2390-4964-8238-28e4473a4b29",
+      "name": "フォルムグリッター",
+      "url": "https://muse.ai/s/huorumugurituta-uxf75xuxakxtxsda/phH8G6498GA_-vxtk6EQBlcrYLvqouRZnc-rYeqX7dk",
+      "desc": "キャラで変わる構図ガチャ。シャドウ（キャラの全身プロンプト）とシード（構図カード）が出会って、イラスト生成用プロンプトをコピーできます。",
+      "icon": "camera",
+      "genre": "構図ガチャ",
+      "author_key": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+      "created_at": "2026-12-30T11:11:39+09:00"
+    },
+    {
+      "id": "38a80c68-b3b9-4507-a3a2-3c32515822db",
+      "name": "トンチキ呉服店",
+      "url": "https://muse.ai/s/tontikiwu-fu-dian-tt75nxvkoq4j/Paos-ZPp_x3ZNmrPy8S_i7r3xgdUDF3dd0VXFXYvjnY",
+      "desc": "着物のパーツ・柄・配色を選んで、衣装プロンプトを作れる呉服屋さん。",
+      "icon": "ribbon",
+      "genre": "便利ツール",
+      "author_key": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+      "created_at": "2026-12-30T11:11:39+09:00"
+    },
+    {
+      "id": "50f87752-6d60-428e-815b-6cd23a718af3",
+      "name": "Dress Atelier",
+      "url": "https://muse.ai/s/dress-atelier-kb74q40xwzym/rKQOyZgNfUvW5ndo3iHaNkJaRd57uX8NE3uqNNSGkWY",
+      "desc": "ドレスのパーツと配色を選んで、衣装プロンプトを作れるドレス見本帳。",
+      "icon": "flower",
+      "genre": "便利ツール",
+      "author_key": "0b9f3f18-0f0d-4d8f-95e0-c4181581d960",
+      "created_at": "2026-12-30T11:11:39+09:00"
     }
   ]
 }
