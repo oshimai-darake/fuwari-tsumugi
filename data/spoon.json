@@ -25,6 +25,10 @@
       "name": "架空公式ホームページ",
       "icon": "spoon",
       "felt": "lemon"
+    },
+    {
+      "name": "ゲーム",
+      "icon": "game"
     }
   ],
   "authors": {
@@ -56,6 +60,9 @@
       "name": "花粉症",
       "hue": 235,
       "profile_id": "9ef56fd0-998d-40a9-9d43-acfd91844f84"
+    },
+    "name:さにむさん": {
+      "name": "さにむさん"
     }
   },
   "sites": [
@@ -238,6 +245,16 @@
       "genre": "便利ツール",
       "author_key": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
       "created_at": "2026-12-30T02:29:22.291Z"
+    },
+    {
+      "id": "310cf9ca-7eba-46ac-b307-d2060afbe799",
+      "name": "乙女ゲーム",
+      "url": "https://muse.ai/s/yi-nu-gemu-xke6mvrxsxo9tu/hgVfi6mFxLOOiPwP7VwlPANVziowlHS8qyKZjHBL9K4",
+      "desc": "ふわりにいるboyと恋愛ができるぞ！",
+      "icon": "game",
+      "genre": "ゲーム",
+      "author_key": "name:さにむさん",
+      "created_at": "2026-12-30T09:59:00.029Z"
     }
   ]
 }
