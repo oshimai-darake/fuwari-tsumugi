@@ -2012,5 +2012,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "24f58fde-8c1d-4764-85ec-087ed4b9464f",
+    "character_name": "黒木 影（くろき けい／イン）",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
   }
 ]
