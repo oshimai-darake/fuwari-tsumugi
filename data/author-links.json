@@ -2020,5 +2020,13 @@
     "status": "confirmed",
     "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a7b4d6b0-74f5-402e-a27f-e533c5f394f1",
+    "character_name": "黒木 宵",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
   }
 ]
