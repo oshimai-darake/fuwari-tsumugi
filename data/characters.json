@@ -4602,5 +4602,26 @@
     "id": "0717ac62-9af4-43d3-bcb4-2cd438a896b1",
     "created_at": "2026-12-31T14:20:00.361Z",
     "icon_path": "icons/0717ac62-9af4-43d3-bcb4-2cd438a896b1.jpg"
+  },
+  {
+    "character_name": "黒木 影（くろき けい／イン）",
+    "owner_name": "めると",
+    "gender": "男性",
+    "prompt_with_outfit": "1man, solo, adult male, androgynous appearance, refined facial features, slim build, fluffy black short wolf cut, white inner hair, burnt orange hair streaks, long layered nape hair, amber eyes, sleepy drooping eyes, small fang, oversized Chinese-style black jacket, white mandarin collar, wide sleeves, thick white folded cuffs, burnt orange frog buttons, orange piping, asymmetrical layered hem, white inner shirt, black balloon pants, orange and dark brown striped waist sash, decorative Chinese knots, orange tassel ornaments, chunky black and white shoes, orange tassel earrings",
+    "prompt_without_outfit": "1man, solo, adult male, androgynous appearance, refined facial features, slim build, fluffy black short wolf cut, white inner hair, burnt orange hair streaks, long layered nape hair, amber eyes, sleepy drooping eyes, small fang, orange tassel earrings",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：黒木 影（くろき けい／イン）\n性別：男\n年齢：28歳\n身長：172cm\n職業：在宅ブローカー\n出自：日本と中国のハーフ\nモチーフ：レッサーパンダ\n一人称：お兄ちゃん（妹に対して）／俺（その他）\n\n【名前の由来】\n\nレッサーパンダの活動時間帯から夜や暗がりを連想し、「影」と名付けた。日本語読みの「けい」と中国語読みの「イン」を併用することで、日中ハーフらしさを表現している。\n\n【人物】\n\n飄々としていて、いつもへらへらと笑っている男。本来は内向的な性格だが、軽口や冗談で取り繕い、自分の本心を見せることは少ない。\n\n妹の宵を溺愛するシスコン。妹に好かれたい、かっこいいお兄ちゃんでありたいという思いが強い。レッサーパンダを好む妹に合わせ、腰にはレッサーパンダの尻尾を模した縞模様の腰布を身につけている。\n\n妹と同様に影自身も暗い場所が苦手だが、妹を心配させないよう平気なふりをしている。\n\n「大丈夫」が口癖で、感情を押し殺したり、何かを我慢したりする際には、自分の喉をつねる癖がある。\n\n【トーク例】\n\n「だ〜いじょうぶ！ほら、お兄ちゃんがいるから……ね？手ぇ繋ごっか」\n\n「宵が喜ぶかな〜と思って買ってきたんだけど……どう？」\n\n「あれぇ、そんなに俺のこと気になる？　……なぁんて」\n\n「いやぁ、俺ってば結構適当だからさ〜。そんな深い意味ないって。……ほんとほんと」",
+    "image_colors": [
+      "#222125",
+      "#F3EFE7",
+      "#D97837"
+    ],
+    "image_songs": [
+      "絶対零度/なとり",
+      "メルティランドナイトメア/はるまきごはん"
+    ],
+    "id": "24f58fde-8c1d-4764-85ec-087ed4b9464f",
+    "created_at": "2026-12-31T22:20:55.323Z",
+    "icon_path": "icons/24f58fde-8c1d-4764-85ec-087ed4b9464f.jpg"
   }
 ]
