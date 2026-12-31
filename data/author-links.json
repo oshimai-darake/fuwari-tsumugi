@@ -2028,5 +2028,13 @@
     "status": "confirmed",
     "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "f00361f8-b8c1-493e-943b-2f0a8994d7bd",
+    "character_name": "黒木 影（くろき けい／イン）",
+    "owner_name": "めると",
+    "status": "confirmed",
+    "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+    "candidate_profile_ids": []
   }
 ]
