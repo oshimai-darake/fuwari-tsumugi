@@ -4623,5 +4623,34 @@
     "id": "24f58fde-8c1d-4764-85ec-087ed4b9464f",
     "created_at": "2026-12-31T22:20:55.323Z",
     "icon_path": "icons/24f58fde-8c1d-4764-85ec-087ed4b9464f.jpg"
+  },
+  {
+    "character_name": "黒木 宵",
+    "owner_name": "烏龍茶",
+    "gender": "女性",
+    "prompt_with_outfit": "1girl, solo, gothic lolita fashion, elegant cute appearance,\n\n**Appearance:**\\\nlong dark charcoal black hair, back-length hair, fluffy voluminous hair, soft airy texture, gently wavy hair, loose natural waves, soft flowing hair strands, fluffy hair ends, layered long hairstyle, slightly messy bangs, delicate face-framing strands, vivid orange eyes, warm orange irises, sleepy half-lidded eyes, gentle expression, red panda ears, rounded triangular red panda ears, reddish brown outer ears, cream colored inner ears, large fluffy red panda tail, alternating reddish brown and cream colored rings on tail,\n\n**Head accessories:**\\\nwhite frilled gothic headdress, black lace decorations, red panda ears naturally protruding from the headdress, no decorations on animal ears,\n\n**Outfit:**\\\nelegant gothic lolita dress, clearly defined white and black color blocking, pure white main dress, black secondary details, vivid orange accent color,\n\nwhite high-neck dress, black lace collar, large single orange ribbon bow on the center of the chest, long orange ribbon tails, delicate white lace around the neckline, voluminous puff sleeves, white sleeves, black ruffled sleeve cuffs, black dotted trim on sleeve cuffs,\n\nfitted waist, black crisscross ribbon lacing on both sides of the waist, white flared skirt, layered black ruffle underskirt, multiple layers of voluminous black frills along the hem, orange accent fabric panels on the sides of the skirt,\n\n**Legwear:**\\\nloose white slouch socks, knee-length white socks, relaxed loose fit, soft gathered fabric, naturally loose wrinkles, wide sock openings, socks loosely covering the calves, independent legwear, socks not tucked into footwear,\n\n**Footwear:**\\\nsimple black short ankle boots, low ankle-height shafts, compact silhouette, smooth matte black leather, rounded toe, moderately thick flat soles, small block heels, clean minimal design, plain black surface, no patterns, no ribbons, no buckles, no decorative hardware, elegant simple footwear,",
+    "prompt_without_outfit": "1girl, solo, gothic lolita fashion, elegant cute appearance,\n\n**Appearance:**\\\nlong dark charcoal black hair, back-length hair, fluffy voluminous hair, soft airy texture, gently wavy hair, loose natural waves, soft flowing hair strands, fluffy hair ends, layered long hairstyle, slightly messy bangs, delicate face-framing strands, vivid orange eyes, warm orange irises, sleepy half-lidded eyes, gentle expression,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "꙳.⋆ ᑭᖇOᖴIᒪᗴ‪ ෆ‪.*･ﾟ\n\n名前：黒木 宵（くろき よい/シャオ）\n性別：女\n年齢：18歳\n種族：人間\n身長：150cm\n一人称：私/シャオ\n二人称：おにいちゃん/いんにぃ/いーにぃ\n\n容姿：ゆるふわ黒髪ロングヘア/オレンジの瞳/レッサーパンダの耳付きのヘッドドレス/レッサーパンダのしっぽつきの服\n\n過去・現状：元は好奇心旺盛なただの女の子だったが、とある事件に巻き込まれた事をきっかけに喋らなくなってしまった。閉所と暗所を苦手とし、逆にトラウマが再発した時には自ら押し入れなどに入ってしまうこともある。レッサーパンダは事件後にふと兄がつけたテレビがレッサーパンダの特集で、そのレッサーパンダに癒されたことからレッサーパンダが好きになり、今では精神安定剤のような役割も担っている。精神年齢は実年齢より若干低い。\n\n性格：ふわふわ/優しい/繊細/他者の感情の変化に機敏/びっくりすると固まる/可愛いものが好き/根は純粋な女の子/お兄ちゃん大好きっ子\n\n口調：口癖などは無い。そもそも喋らないから。ただコミュニケーションの方法としては筆談やジェスチャーなどが多い。\n\n実は…？：兄と2人きりの時は調子がいいとゆっくりだが話せる。繊細な子だがそれ故に他者、特に兄に対しては変化に機敏で、兄が何か抱えていると何も言えないが一緒にいる。",
+    "extra_blocks": [
+      {
+        "title": "レッサーパンダぬいぐるみ",
+        "text": "Personal item:\nhugging a beloved red panda plush toy, cute red panda stuffed animal, reddish brown fur, cream colored cheeks, cream colored muzzle, small rounded ears, adorable black button eyes, tiny black nose, fluffy striped tail with alternating reddish brown and cream colored rings, short stubby legs, round chubby body, soft fluffy plush fabric, visible plush stitching, cuddly appearance, treasured companion."
+      }
+    ],
+    "image_colors": [
+      "#F18243",
+      "#121412",
+      "#FFFFFF"
+    ],
+    "image_songs": [
+      "パジャミィ/いよわ",
+      "アプリコット/いよわ",
+      "ツギハギスタッカート/とあ",
+      "Family Song/星野 源"
+    ],
+    "id": "a7b4d6b0-74f5-402e-a27f-e533c5f394f1",
+    "created_at": "2026-12-31T22:21:55.546Z",
+    "icon_path": "icons/a7b4d6b0-74f5-402e-a27f-e533c5f394f1.jpg"
   }
 ]
