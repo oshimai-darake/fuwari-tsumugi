@@ -4582,5 +4582,25 @@
     "id": "aa5012f6-2688-4083-97fa-982e7175251a",
     "created_at": "2026-12-31T09:12:08.427Z",
     "icon_path": "icons/aa5012f6-2688-4083-97fa-982e7175251a.jpg"
+  },
+  {
+    "character_name": "ロリップ",
+    "owner_name": "さにむさん",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful anime art style, clean delicate lineart, soft cel shading, vibrant colors,\n1girl, solo, cute quirky girl, eccentric candy girl, playful expression, full body,\nHair:\nvivid cherry pink hair, bright lemon yellow inner hair, two high spiky triangular hair buns, cat ear shaped hair buns, sharply pointed cone-shaped twin buns, upward-pointing spiky hair silhouette, fluffy voluminous hair, numerous colorful candies densely decorating hair buns, small hard candies, gummy candies, lollipops, wrapped sweets embedded in hair,\nEyes:\nlarge hypnotic spiral eyes, vivid neon pink and cyan spiral irises, swirling spiral pupils, mesmerizing eyes, colorful eye highlights,\nFace:\nmischievous smile, small sharp shark-like teeth, jagged teeth, colorful candy stickers on cheeks and face, heart stickers, star stickers, lollipop stickers, playful facial decorations,\nOutfit:\noversized bright yellow sporty jacket, black high collar, pastel pink abstract swirl patterns on sleeves, light blue zigzag patterns on jacket, oversized sleeves, loose streetwear silhouette, black shorts,\nLegwear:\nlong black fluffy leg warmers reaching up to the knees, knee-high black leg warmers, thick voluminous layered fabric, shaggy texture, frayed edges, decorative straps and buckles, legs partially visible,\nShoes:\nchunky black sneakers, pink shoe soles, sporty sneakers,\nPose:\nplayful relaxed pose, quirky body language, slightly tilted head,\nColor palette:\ncherry pink, lemon yellow, neon cyan, candy pink, colorful pastel accents,\nBackground:\ncolorful whimsical candy wonderland, psychedelic colorful atmosphere, playful pop aesthetic,\ncute but slightly unsettling, sweet and eccentric character design",
+    "prompt_without_outfit": "masterpiece, best quality, amazing quality, highly detailed anime illustration, beautiful anime art style, clean delicate lineart, soft cel shading, vibrant colors,\n\n1girl, solo, cute quirky girl, eccentric candy girl,\n\nvivid cherry pink hair, bright lemon yellow inner hair, two high spiky triangular hair buns, cat ear shaped hair buns, sharply pointed cone-shaped twin buns, upward-pointing spiky hair silhouette, fluffy voluminous hair, numerous colorful candies densely decorating hair buns, small hard candies, gummy candies, lollipops, wrapped sweets embedded in hair,\n\nlarge hypnotic spiral eyes, vivid neon pink and cyan spiral irises, swirling spiral pupils, mesmerizing eyes, colorful eye highlights,\n\nmischievous smile, small sharp shark-like teeth, jagged teeth, colorful candy stickers on cheeks and face, heart stickers, star stickers, lollipop stickers, playful facial decorations",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "性別：女性\n年齢：17\n身長：156\n\nキャンディが大好きでキャンディに狂っている女の子。キャンディが好きすぎてキャンディに塗れている。キャンディへの執着が異常に強く、狂気的まである。ただひたすらに全国のキャンディを求め探し続けている。",
+    "image_colors": [
+      "#FF3FAD"
+    ],
+    "image_songs": [
+      "CANDY CANDY／きゃりーぱみゅぱみゅ",
+      "PON PON PON／きゃりーぱみゅぱみゅ",
+      "メイクキャンディ／初音ミクと可不"
+    ],
+    "id": "0717ac62-9af4-43d3-bcb4-2cd438a896b1",
+    "created_at": "2026-12-31T14:20:00.361Z",
+    "icon_path": "icons/0717ac62-9af4-43d3-bcb4-2cd438a896b1.jpg"
   }
 ]
