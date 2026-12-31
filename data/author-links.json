@@ -1996,5 +1996,13 @@
     "status": "confirmed",
     "profile_id": "1c07842b-f48a-49c9-a5b4-a00268d80e7d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "aa5012f6-2688-4083-97fa-982e7175251a",
+    "character_name": "ミテイ",
+    "owner_name": "横木 零(ヨコギ レイ)",
+    "status": "confirmed",
+    "profile_id": "e9e76b9a-e2cd-42c1-90fb-c6b0454330a6",
+    "candidate_profile_ids": []
   }
 ]
