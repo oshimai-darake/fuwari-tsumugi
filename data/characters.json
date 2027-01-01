@@ -4847,5 +4847,21 @@
     "id": "c4c19a67-6d75-436e-90b3-89ed0a497a19",
     "created_at": "2027-01-01T15:24:01.314Z",
     "icon_path": "icons/c4c19a67-6d75-436e-90b3-89ed0a497a19.jpg"
+  },
+  {
+    "character_name": "四辻 凪(よつじ なぎ)",
+    "owner_name": "是が非",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, long olive green hair, muted olive green hair, messy layered wolf cut, very long hair, waist-length hair, long bangs, hair partially covering eyes, (twin braids:1.2), side braids, two braids beside sidelocks, braided sidelocks, loose flyaway hair, ahoge, pale skin, tired half-lidded eyes, drooping eyes, asymmetrical spiral irises, swirling iris pattern, small triangular pupils, mismatched spiral directions, dark under-eye circles, thin eyebrows, worried expression, exhausted expression, slightly open mouth, unfortunate appearance, slightly disheveled appearance\n\n(black peaked police cap with silver badge:1.2), wearing hat, peaked cap, black waist-length fitted zip-up police uniform jacket, high collar, silver zipper, white long-sleeved collared shirt, loosely worn black necktie, black shoulder epaulettes with silver trim, ornate silver police badge on left chest, gray armband on left upper arm, thin silver-gray piping along collar and cuffs, subtle silver buttons, slightly oversized sleeves, black straight-leg uniform trousers, black utility belt, silver belt buckle, attached handcuffs, small utility pouches, black leather ankle boots, dark charcoal uniform fabric, elegant military-inspired tailoring, practical fantasy police uniform, understated silver accents",
+    "prompt_without_outfit": "1boy, solo, long olive green hair, muted olive green hair, messy layered wolf cut, very long hair, waist-length hair, long bangs, hair partially covering eyes, (twin braids:1.2), side braids, two braids beside sidelocks, braided sidelocks, loose flyaway hair, ahoge, pale skin, tired half-lidded eyes, drooping eyes, asymmetrical spiral irises, swirling iris pattern, small triangular pupils, mismatched spiral directions, dark under-eye circles, thin eyebrows, worried expression, exhausted expression, slightly open mouth, unfortunate appearance, slightly disheveled appearance",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "四辻 凪（よつじ なぎ）\n性別：男\n身長：172cm\n外見：くすみ緑の腰までの無造作な長髪／長い前髪／左右に編み込み／アホ毛／垂れ目／渦巻き状の虹彩／小さな三角形の瞳孔／濃い隈／警察制服／小型の装備ポーチ\n\n好：静寂／平穏／\n嫌：騒音／面倒事／不条理／弟の悪ふざけ\n\n性格：苦労人／生真面目／心配性／面倒見がいい／不器用／忍耐強い／悲観的\n一人称：俺\n二人称：君／呼び捨て\n口調：疲れ気味／控えめ／自嘲気味／ぼやきが多い\n\n固有：凶運繰（きょううんくくり）\n詳細：周囲の不運や災難を引き寄せ、その向きや対象をある程度操作する能力／複数の不運を連鎖させることもできるが、大きな災難ほど制御が難しい／自身に降りかかる不運は制御しきれず、福には能力が通用しない\n\n補足\n福の実兄\n警察官\n仕事には真面目で規則や責任を重んじる\n不運に慣れており多少のトラブルでは動じない\n福の自由奔放な振る舞いに振り回されている\n自分の不運を嘆きながらも他人に迷惑をかけることは嫌う",
+    "image_colors": [
+      "#747D55",
+      "#AEB5A0"
+    ],
+    "id": "b8fd73c4-227c-4dd4-b6e9-61f296841b50",
+    "created_at": "2027-01-01T15:26:07.345Z",
+    "icon_path": "icons/b8fd73c4-227c-4dd4-b6e9-61f296841b50.jpg"
   }
 ]
