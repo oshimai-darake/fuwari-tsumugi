@@ -4652,5 +4652,33 @@
     "id": "f00361f8-b8c1-493e-943b-2f0a8994d7bd",
     "created_at": "2026-12-31T22:46:21.113Z",
     "icon_path": "icons/f00361f8-b8c1-493e-943b-2f0a8994d7bd.jpg"
+  },
+  {
+    "character_name": "コニレーヴェ・リノリュレット",
+    "owner_name": "是が非",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, male focus, (white hair:1.2), (purple inner hair:1.2), colored inner hair, (short hair:1.2), (slightly fluffy wavy short hair:1.1), (long nape hair:1.3), (only the nape hair is straight:1.4), (straight nape strands:1.3), (center part:1.4), (parted bangs:1.4), (long bangs:1.3), white eyelashes, long eyelashes, smile, jitome, narrow eyes, half-closed eyes, (yellow eyes:1.2), (red pupils:1.2), (black turtleneck:1.3), (black tailored jacket:1.3), open jacket, asymmetrical lapels, asymmetrical jacket hem, (dark purple vest:1.3), layered clothes, (two black leather belts:1.3), waist belts, minimal accessories, small silver buckles, (charcoal gray designer slacks:1.2), asymmetrical pants design,",
+    "prompt_without_outfit": "1boy, solo, male focus, (white hair:1.2), (purple inner hair:1.2), colored inner hair, (short hair:1.2), (slightly fluffy wavy short hair:1.1), (long nape hair:1.3), (only the nape hair is straight:1.4), (straight nape strands:1.3), (center part:1.4), (parted bangs:1.4), (long bangs:1.3), white eyelashes, long eyelashes, smile, jitome, narrow eyes, half-closed eyes, (yellow eyes:1.2), (red pupils:1.2),",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "コニレーヴェ・リノリュレット\n性別：男\n年齢：23歳\n\n身長：172cm\n外見：白髪／インナーに紫／くせっ毛のショート／襟足のみ長くストレート／白く長いまつ毛／センターパート／細いジト目／黄色い虹彩／赤い瞳孔／怪しげな笑み／黒タートルネック／上着はテーラードジャケット寄り／ジャケットの裾や襟に少し変形デザイン／ベスト／腰元にベルトを2本／スラックス\n\n性格：放任型ブラコン／丁寧／穏やか／余裕あり\n素：放任型ブラコン(重度)／砕けていて気安い\n一人称：私／素は俺\n二人称：貴方／素はお前\n口調：表は敬語で丁寧／素は男口調\n\n好：無論弟達／弟の成長／野菜\n嫌：弟達を軽んじる奴／過度な束縛\n\n家族\nミスティ：3つ下の弟、自身よりも高い身長については「大きく育って何より」と考えている、愛情を込め「スティ」と呼ぶ。\n\nマシュ：6つ下の弟、可愛らしい末っ子だ、彼もミスティの様に自分より大きくなるのだろうかと日々考えている、愛情を込め「シュゥ」と呼ぶ。\n\nコニレーヴェ：彼らの長男、いつもは怪しげな笑みを浮かべる内はただのブラコンらしい。あの笑みはただ弟達を想い、なにをすれば喜ぶかと考えている顔だ。\n\n補足\n弟が危険な目にあったり弟関連で動揺すると素が出る\n普段の怪しげな笑みは他意は無く元の顔面のせい\n弟に関しては異常な記憶力を持つ\n弟達には格好付けたい\n兄らしく振舞う事に密かに誇りを持つものの、弟達の為であればその立場すら捨てられる程重度のブラコン\n要求される前に用意をする甘やかし方をする\n弟達から昔貰った物を宝箱に入れている\n街によく出かけるが、大抵は弟達への贈り物探し\n\n目を大きく開くとうさぎ型の瞳孔になっている",
+    "extra_blocks": [
+      {
+        "title": "目かっ開き",
+        "text": "1boy, solo, male focus, (rabbit-shaped pupils:1.5), (bunny head pupils:1.3), (red pupils:1.2), (symbol-shaped pupils:1.2), (wide-eyed:1.5), (very large round eyes:1.4), (fully open eyes:1.3), large irises, (yellow eyes:1.2), detailed eyes, white eyelashes, long eyelashes, smile, (white hair:1.2), (purple inner hair:1.2), colored inner hair, (short hair:1.2), (slightly fluffy wavy short hair:1.1), (long nape hair:1.3), (only the nape hair is straight:1.4), (straight nape strands:1.3), (center part:1.4), (parted bangs:1.4), (long bangs:1.3), (black turtleneck:1.3), (black tailored jacket:1.3), open jacket, asymmetrical lapels, asymmetrical jacket hem, (dark purple vest:1.3), layered clothes, (two black leather belts:1.3), waist belts, minimal accessories, small silver buckles, (charcoal gray designer slacks:1.2), asymmetrical pants design,"
+      },
+      {
+        "title": "目かっ開き・服無し",
+        "text": "1boy, solo, male focus, (rabbit-shaped pupils:1.5), (bunny head pupils:1.3), (red pupils:1.2), (symbol-shaped pupils:1.2), (wide-eyed:1.5), (very large round eyes:1.4), (fully open eyes:1.3), large irises, (yellow eyes:1.2), detailed eyes, white eyelashes, long eyelashes, smile, (white hair:1.2), (purple inner hair:1.2), colored inner hair, (short hair:1.2), (slightly fluffy wavy short hair:1.1), (long nape hair:1.3), (only the nape hair is straight:1.4), (straight nape strands:1.3), (center part:1.4), (parted bangs:1.4), (long bangs:1.3),"
+      }
+    ],
+    "image_colors": [
+      "#FFFFFF",
+      "#FFE228",
+      "#B86CFF",
+      "#FF0000"
+    ],
+    "id": "5cccd583-238b-4312-b7dc-e61a914be1cb",
+    "created_at": "2027-01-01T02:41:15.447Z",
+    "icon_path": "icons/5cccd583-238b-4312-b7dc-e61a914be1cb.jpg"
   }
 ]
