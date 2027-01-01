@@ -2100,5 +2100,13 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "83f2b302-1ae4-4673-a2c3-0a7abab9603c",
+    "character_name": "結月 莉々",
+    "owner_name": "烏龍茶",
+    "status": "confirmed",
+    "profile_id": "08e4c678-bd09-4008-bda9-15cf980f4acf",
+    "candidate_profile_ids": []
   }
 ]
