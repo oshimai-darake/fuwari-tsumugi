@@ -2044,5 +2044,13 @@
     "status": "confirmed",
     "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "9f84c082-9042-4ed5-b543-6f96e006d4f5",
+    "character_name": "ミスティ・リノリュレット",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]
