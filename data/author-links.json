@@ -2036,5 +2036,13 @@
     "status": "confirmed",
     "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "5cccd583-238b-4312-b7dc-e61a914be1cb",
+    "character_name": "コニレーヴェ・リノリュレット",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
   }
 ]
