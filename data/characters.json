@@ -4791,5 +4791,22 @@
     "id": "a1206dda-5b41-450b-b53f-014e45d63ebc",
     "created_at": "2027-01-01T13:56:04.318Z",
     "icon_path": "icons/a1206dda-5b41-450b-b53f-014e45d63ebc.jpg"
+  },
+  {
+    "character_name": "京月尾上",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra-detailed, cinematic anime style illustration, bold clean dark lineart, glossy highlights, dramatic painterly shading,\n\n1boy, solo, male focus, handsome young adult man, (lean toned physique, slender muscular build, swimmer's build:1.3), flat chest, (pale porcelain skin, fair white skin, light skin:1.4),\n\n(chin-length straight okappa bob haircut, slightly longer center-parted bob hair:1.4), (middle part curtain bangs, parted front hair exposing forehead, no blunt bangs:1.4), (smooth sleek straight hair framing jawline, natural nape, no undercut, no mullet:1.3), (jet-black hair on top with contrasting pure white side hair at temples, two-tone black and white hair:1.4),\n\n(wearing large pitch-black opaque sunglasses worn properly over eyes, dark black lenses completely covering eyes, no eyes visible, hidden eyes:1.5), (sharp canine fang, single fang:1.3),\n\n(wearing large ornate gold drop earrings set with big luminous white pearl and white diamond gemstones:1.3),\n\n(no jacket, shirt only:1.3), (wearing a split-color two-tone button-up dress shirt:1.4), (crimson red on the character's right side and crisp white on the character's left side, vertical half-and-half red and white shirt:1.4), (deeply unbuttoned open collar revealing collarbone and lean upper chest:1.3), (loosely tied black necktie hanging around open collar:1.3), rolled-up sleeves, (prominent wide black and silver leather belt cinching waist:1.3), tailored black trousers, black leather half-gloves",
+    "prompt_without_outfit": "masterpiece, best quality, ultra-detailed, cinematic anime style illustration, bold clean dark lineart, glossy highlights, dramatic painterly shading,\n\n1boy, solo, male focus, handsome young adult man, (lean toned physique, slender muscular build, swimmer's build:1.3), flat chest, (pale porcelain skin, fair white skin, light skin:1.4),\n\n(chin-length straight okappa bob haircut, slightly longer center-parted bob hair:1.4), (middle part curtain bangs, parted front hair exposing forehead, no blunt bangs:1.4), (smooth sleek straight hair framing jawline, natural nape, no undercut, no mullet:1.3), (jet-black hair on top with contrasting pure white side hair at temples, two-tone black and white hair:1.4),\n\n(wearing large pitch-black opaque sunglasses worn properly over eyes, dark black lenses completely covering eyes, no eyes visible, hidden eyes:1.5), (sharp canine fang, single fang:1.3),\n\n(wearing large ornate gold drop earrings set with big luminous white pearl and white diamond gemstones:1.3)",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：京月尾上(きょうづき　おがみ)\n\n年齢：32歳\n\n性別：男\n\n性格：飄々としており、楽観的\n\n身長：172cm\n\n一人称：俺\n\n容姿：黒から白へのグラデーションレア\n　　　短髪、センター分け\n　　　目が見えないほど黒いサングラス\n\n口調：元気で、軽い関西弁\n　　　『〜やろ』『〜やなぁ』\n　　　『〜ちゃう』『〜や』\n\n\n『詳細』\n代々ヤクザの家系である家の男\n\n昔から受け継がれてきた『京月組』を絶やすこと無く繋いでいっている\n\n尾上が28になった頃父親が病にかかり他界して、尾上が組長となることになった\n\n明るく弾むような関西弁とは裏腹に裏切り者や敵には容赦なし\n\n基本拳で戦う脳筋だがたまーに銃を取り出すこともある\n\n美鶴と莉々が大好きであり、偶に気を引くような事をする\n\n美鶴に苦労をかけている自覚はあるものの反省はせず、己の気の向くままにすごしている\n\n時折ヤバそうな時があれば躊躇うことなく寄り添う\n\n莉々の事は拾った当初から可愛がっており京月と深く結び付け、大事にしたいと思い結月という苗字を与えた\n\n二人に何かあれば己の全てを投げ出してでも駆け付ける\n\n少しポンコツというかマイペースな所がある\n\n幼い頃父親がぎっくり腰になった際に駆け付けるのでは無く『アリさんやぁ』などと呟いて庭のアリを眺めていた",
+    "image_colors": [
+      "#8F1616",
+      "#F2F2F5",
+      "#141416"
+    ],
+    "id": "077943f8-8187-4b06-9dd1-ae295444ec5a",
+    "created_at": "2027-01-01T13:57:45.545Z",
+    "icon_path": "icons/077943f8-8187-4b06-9dd1-ae295444ec5a.jpg"
   }
 ]
