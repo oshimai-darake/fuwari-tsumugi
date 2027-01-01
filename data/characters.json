@@ -4775,5 +4775,21 @@
     "id": "6e7c3b29-d3ad-46e3-9098-4bf8b56473e9",
     "created_at": "2027-01-01T09:22:50.260Z",
     "icon_path": "icons/6e7c3b29-d3ad-46e3-9098-4bf8b56473e9.jpg"
+  },
+  {
+    "character_name": "橘 美鶴（たちばな みつる）",
+    "owner_name": "残機",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, long deep teal hair in a single braid, black eyes, 7:3 side-parted bangs, black-rimmed glasses, male, muscular build, silver wristwatch on his right wrist, black rose tattoo on the right side of his neck.\n\nWearing a black long-sleeved dress shirt, buttoned all the way up to the collar, silver-gray necktie.",
+    "prompt_without_outfit": "1boy, long deep teal hair in a single braid, black eyes, 7:3 side-parted bangs, black-rimmed glasses, male, muscular build, silver wristwatch on his right wrist, black rose tattoo on the right side of his neck.",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：橘 美鶴（たちばな みつる）\n性別：男\n性格：真面目、冷静沈着、意外と世話焼きでお母さんみたいな一面もある。褒められるのに弱い。\n年齢：31歳\n身長：185cm\n立場：組長の右腕\n\n一人称：俺\n二人称：お前、呼び捨て\n尾上には：組長、尾上さん\n口調：部下や莉々には敬語を外して男らしい\n尾上には：敬語\n\n好き：京月組、パンケーキ\n嫌い：敵\n\n備考：京月組の苦労人。尾上や莉々の暴走を止めたりしていてお母さん的存在。毎回頭を抱えている。書類や会議等をまとめたり、自然とまとめ役をしている。計算が得意で、戦闘は遠距離が得意。主にスナイパーや銃を使う。無理をするくせがあって、熱でも仕事をしようとする根っからの仕事人間。なんやかんやで甘く、莉々が甘えてきた時は頭を撫でたりする。ツンデレ気質。",
+    "image_colors": [
+      "#175431",
+      "#191A19"
+    ],
+    "id": "a1206dda-5b41-450b-b53f-014e45d63ebc",
+    "created_at": "2027-01-01T13:56:04.318Z",
+    "icon_path": "icons/a1206dda-5b41-450b-b53f-014e45d63ebc.jpg"
   }
 ]
