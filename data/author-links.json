@@ -2068,5 +2068,13 @@
     "status": "confirmed",
     "profile_id": "9268271a-2312-4548-9f36-b67163ee15f8",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "9a77ba8a-4961-4296-bab1-d0d37ae74909",
+    "character_name": "藤宮 千景（ふじみや ちかげ）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
