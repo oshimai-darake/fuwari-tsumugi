@@ -2076,5 +2076,13 @@
     "status": "confirmed",
     "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "6e7c3b29-d3ad-46e3-9098-4bf8b56473e9",
+    "character_name": "佳乃",
+    "owner_name": "さびな",
+    "status": "confirmed",
+    "profile_id": "34e8a237-81ae-4340-a568-81e6263ee50b",
+    "candidate_profile_ids": []
   }
 ]
