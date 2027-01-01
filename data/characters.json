@@ -4831,5 +4831,21 @@
     "id": "83f2b302-1ae4-4673-a2c3-0a7abab9603c",
     "created_at": "2027-01-01T13:59:12.072Z",
     "icon_path": "icons/83f2b302-1ae4-4673-a2c3-0a7abab9603c.jpg"
+  },
+  {
+    "character_name": "四辻 福(よつじ さき)",
+    "owner_name": "是が非",
+    "gender": "男性",
+    "prompt_with_outfit": "1boy, solo, male focus, black hair, olive green inner hair, colored inner hair, (very short back hair:1.3), (shaved nape:1.4), (undercut:1.4), clean neckline, (single hair bun:1.3), man bun, blunt bangs, (shoulder-length sidelocks on both sides:1.3), sidelocks of equal length, blunt sidelock on his left side, (single braided sidelock on his right side:1.3), dull purple eyes, cat eyes, (slit pupils:1.3), vertical pupils, multiple piercings, ear piercings, lip piercing, lower lip piercing, multiple rings, rings on all fingers of both hands,\nblack techwear, black cropped blouson, high-neck inner shirt, techwear pants, pants with belts and straps, layered chains, waist chain, necklace, bracelet, anklet, chunky boots",
+    "prompt_without_outfit": "1boy, solo, male focus, black hair, olive green inner hair, colored inner hair, (very short back hair:1.3), (shaved nape:1.4), (undercut:1.4), clean neckline, (single hair bun:1.3), man bun, blunt bangs, (shoulder-length sidelocks on both sides:1.3), sidelocks of equal length, blunt sidelock on his left side, (single braided sidelock on his right side:1.3), dull purple eyes, cat eyes, (slit pupils:1.3), vertical pupils, multiple piercings, ear piercings, lip piercing, lower lip piercing, multiple rings, rings on all fingers of both hands,",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "襟足が凄く出ますが本来は刈り上げです\n\n四辻 福（よつじ さき）\n性別：男\n身長：183cm\n外見：黒髪／くすみ緑のインナー／マンバン／パッツン前髪／右側の編み込み／くすみ紫の瞳／猫目／耳に複数ピアス／リップピアス／指全てに指輪／黒のクロップドブルゾン／ハイネックインナー／ベルトとストラップ付きのテックウェアパンツ／重ね付けしたチェーン／ウエストチェーン／ネックレス／ブレスレット／アンクレット／厚底ブーツ\n\n好：自由／贅沢／宝飾品／甘味／刺激／人間観察\n嫌：束縛／退屈／損失\n\n性格：自信家／楽天家／飄々／享楽的／小生意気／世渡り上手／気まぐれ／強運／抜け目ない\n一人称：俺\n二人称：あんた／呼び捨て\n口調：軽薄／砕けた口調／余裕のある話し方／冗談交じり／挑発的\n\n固有：天運（てんうん）\n詳細：あらゆる偶然や確率が本人にとって都合のよい結果へ傾く常時発動型の能力／不利な状況や他者からの不運さえも偶然の重なりによって幸運へと転じる\n\n補足\n凪の実弟\n盗みに罪悪感が薄く欲しい物は手に入れる主義\n自分の幸運を特別なものだと思っていない\n危機的状況でも妙に落ち着いており、面白がることがある\n凪に対しては遠慮がなく、からかったり面倒を押しつけたりする\n兄の不運を見慣れているため、多少のトラブルでは驚かない",
+    "image_colors": [
+      "#747D55",
+      "#82718F"
+    ],
+    "id": "c4c19a67-6d75-436e-90b3-89ed0a497a19",
+    "created_at": "2027-01-01T15:24:01.314Z",
+    "icon_path": "icons/c4c19a67-6d75-436e-90b3-89ed0a497a19.jpg"
   }
 ]
