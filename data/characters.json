@@ -4715,5 +4715,21 @@
     "id": "1e2c012b-2804-4aec-941c-061836b9bc05",
     "created_at": "2027-01-01T02:53:23.196Z",
     "icon_path": "icons/1e2c012b-2804-4aec-941c-061836b9bc05.jpg"
+  },
+  {
+    "character_name": "陳楽(チェン･ラー)",
+    "owner_name": "ムー",
+    "gender": "男性",
+    "prompt_with_outfit": "1 boy, petite, slender, blonde hair, long straight hair, large deep-green eyes with five-pointed yellow star-shaped pupils, multiple arms, four ornate golden cybernetic mechanical arms extending from his back, bandages on his forearms, small round black-rimmed sunglasses,a viridian-colored Chinese-style tunic (cheongsam-style) with wide sleeves and gold-trimmed edges,",
+    "prompt_without_outfit": "1 boy, petite, slender, blonde hair, long straight hair, large deep-green eyes with five-pointed yellow star-shaped pupils, multiple arms, four ornate golden cybernetic mechanical arms extending from his back, bandages on his forearms, small round black-rimmed sunglasses,",
+    "pixai_hidden_prompt": "allowed",
+    "prompt_bust_up": "chest-up portrait, head and shoulders, upper chest visible, 1 boy, petite, slender, blonde hair, long straight hair, large deep-green eyes with five-pointed yellow star-shaped pupils, multiple arms, four ornate golden cybernetic mechanical arms extending from his back, bandages on his forearms, small round black-rimmed sunglasses,a viridian-colored Chinese-style tunic (cheongsam-style) with wide sleeves and gold-trimmed edges,",
+    "character_settings": "20代後半ばぶばぶカタカナ語尾成人男性\n\n年齢：29歳\n身長：151.1cm\nお酒：とても飲む    煙草：吸わない\n\n中国で技師をやっている。大体なんでも作れるが、しょーもないものを作りがち。仕事は選ばないので、頼めば大抵作ってくれる。また、視野の広さをなんにも活かさないタイプである。\n\n「〜だヨ」「〜だネ」といった、語尾にカタカナがつくような喋り方。たまにふざけて「〜だヨヨ」とか「〜だネネ」と最後の文字を増やしてくる。\n\n普段は強気そうに見えるがかなりメンタルが弱く、ちょっと反論されただけでも結構心にくるらしく幼児退行する。低身長の事を言われたりなんかしたらもうそれはそれは悲惨である。\n\n背中のロボットアームは自作のもので、自由に動かすことができる。荷物などをすぐにロボットアームで持つので、握力とかが衰えていて現在の握力は11kgまで落ちている。\n\nマフィアなどにもその技術を提供することが多くあり、時には狙われることもあるので54式手槍(拳銃)を所持している。",
+    "image_colors": [
+      "#1E7C51"
+    ],
+    "id": "67640b4c-352f-4111-9acd-83285f405e7c",
+    "created_at": "2027-01-01T05:24:42.985Z",
+    "icon_path": "icons/67640b4c-352f-4111-9acd-83285f405e7c.jpg"
   }
 ]
