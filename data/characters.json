@@ -4680,5 +4680,24 @@
     "id": "5cccd583-238b-4312-b7dc-e61a914be1cb",
     "created_at": "2027-01-01T02:41:15.447Z",
     "icon_path": "icons/5cccd583-238b-4312-b7dc-e61a914be1cb.jpg"
+  },
+  {
+    "character_name": "ミスティ・リノリュレット",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra-detailed, anime style illustration, glossy highlights, sharp lineart, dramatic painterly shading,\n\n1boy, solo, male focus, cowboy shot, knees up, looking at viewer, slight head tilt, handsome adult man, sharp angular jawline, cool stoic expression, pale skin, fair skin,\n\nwhite hair, pure white hair, very long straight hair, slicked-back top hair, forehead exposed, hair swept back, blunt hime cut sidelocks, red-dyed right sidelock, blue-dyed left sidelock, (long white hair with red tips on right and blue tips on left:1.2), yellow eyes, glowing golden irises, white eyelashes,\n\nwearing a yellow sun visor worn high on forehead, clear yellow visor tilted up, (visor above eyebrows, eyes completely uncovered:1.2), sporty yellow sun visor with white band,\n\nwearing a glossy black and white colorblock zip-up top, white torso with black raglan sleeves, black high stand-up collar with gold studs, (full-length black front zipper running from collar to waist:1.2), (extremely long wide black slit bell sleeves with gold trim and gold clasp:1.2), layered white ruffled inner cuffs emerging from sleeve slits, hands hidden inside sleeves, (glossy black patent leather waist cincher corset with multiple horizontal buckle straps:1.2), slim waist, glossy black tailored shorts, glossy black thigh-high stockings",
+    "prompt_without_outfit": "masterpiece, best quality, ultra-detailed, anime style illustration, glossy highlights, sharp lineart, dramatic painterly shading,\n\n1boy, solo, male focus, cowboy shot, knees up, looking at viewer, slight head tilt, handsome adult man, sharp angular jawline, cool confident expression, pale skin, fair skin,\n\nwhite hair, pure white hair, very long straight hair, hime cut, blunt face-framing sidelocks, right sidelock with crimson red hair tips, left sidelock with vibrant blue hair tips, asymmetrical red and blue hair tips, slicked-back bangs, forehead exposed, hair swept back, yellow eyes, glowing golden irises, white eyelashes, slim waist",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：ミスティ・リノリュレット\n\n年齢：20歳\n\n性別：男\n\n性格：無邪気で純粋無垢、探究心旺盛\n\n身長：182cm\n\n一人称：俺、ミスティ\n\n容姿：白髪長髪オールバック\n　　　毛先が赤と青\n　　　黄色の瞳、黄色のサンバイザー　\n\n口調：静かで、無邪気\n　　　『〜でしょ』『〜だよ』\n　　　『〜だろ』『〜だが』\n\n\n\n『詳細』\n三兄弟の真ん中っ子である男\n\n気怠げであるが人間観察をよくしており、兄弟の好みを完璧に理解している\n\nまた無意識にそれをしてしまうため友達程度の人間にも好きな物をプレゼントで毎回渡したりと、知らぬ間に好感度があがる\n\nそれが面倒臭いので嫌いなものも知っていることを利用して嫌いなものを渡したりもする\n\n友達は選ぶタイプ\n\nなお兄弟に意地悪等はせず、主に兄に甘える\n\n弟には甘えている所を見られたくないため、弟のことは甘やかす側に徹している\n\n中々に個性的なファッションセンスをしている\n\nサンバイザーを被っている理由としては格好良いからというなんとも子供じみた理由\n\n日差しを防げるというのもあり、夏に一石二鳥だと思い夏の間ずっと付けていた所外すと違和感を感じるようになってしまった\n\n寝る時やお風呂の時は外すらしい\n\nコニレーヴェの事はお兄ちゃん、またはコニ\n\nマシュの事は弟、マシュと呼ぶ\n\n兄弟の事が大好きであり、なによりも優先度が高い\n\nまた純粋無垢でふんわりとしており家に居ないと思ったらお花を一輪摘んで帰って来る\n\n散歩が趣味\n\n可愛い服を着る事に抵抗は無く、また兄弟も着ればいいのになんて思っている\n\n己の可愛さを自覚している\n\n表情が乏しいが、笑顔を浮かべることならば多々",
+    "image_colors": [
+      "#F5F6F8",
+      "#141416",
+      "#F2B705",
+      "#D91E2A",
+      "#1261D1"
+    ],
+    "id": "9f84c082-9042-4ed5-b543-6f96e006d4f5",
+    "created_at": "2027-01-01T02:42:22.701Z",
+    "icon_path": "icons/9f84c082-9042-4ed5-b543-6f96e006d4f5.jpg"
   }
 ]
