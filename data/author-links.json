@@ -2084,5 +2084,13 @@
     "status": "confirmed",
     "profile_id": "34e8a237-81ae-4340-a568-81e6263ee50b",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "a1206dda-5b41-450b-b53f-014e45d63ebc",
+    "character_name": "橘 美鶴（たちばな みつる）",
+    "owner_name": "残機",
+    "status": "confirmed",
+    "profile_id": "c4307c43-5402-489f-a8d9-9ee8ef1945e7",
+    "candidate_profile_ids": []
   }
 ]
