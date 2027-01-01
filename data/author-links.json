@@ -2116,5 +2116,13 @@
     "status": "confirmed",
     "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "b8fd73c4-227c-4dd4-b6e9-61f296841b50",
+    "character_name": "四辻 凪(よつじ なぎ)",
+    "owner_name": "是が非",
+    "status": "confirmed",
+    "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
+    "candidate_profile_ids": []
   }
 ]
