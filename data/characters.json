@@ -4883,5 +4883,22 @@
     "id": "d13b24b4-e563-4770-908f-3b3af98a206b",
     "created_at": "2027-01-02T09:00:03.177Z",
     "icon_path": "icons/d13b24b4-e563-4770-908f-3b3af98a206b.jpg"
+  },
+  {
+    "character_name": "ヴィクトリア・アシュフォード",
+    "owner_name": "ヒカリ",
+    "gender": "女性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra-detailed, anime style illustration, glossy highlights, sharp lineart, rich painterly shading,\n\n1girl, solo, female focus, small young girl, petite child, cute delicate face, fair skin, looking at viewer, gentle sweet smile, full body, standing pose,\n\n(golden blonde hair, fluffy wavy long blonde hair:1.3), voluminous soft curls, (asymmetrical blunt bangs, diagonal blunt-cut bangs:1.3), (large purple satin ribbon bow on head:1.3), big violet hair bow, (vivid red eyes, ruby red irises:1.3),\n\n(wearing an ornate classical lolita dress in crimson red, white, and black:1.3), vintage gothic classical lolita fashion, high-neck white Victorian blouse with lace ruffles and black cameo brooch, dark red velvet corset bodice with black ribbon lacing and pintucks, voluminous tiered skirt in deep red and black with delicate white lace trim, petticoat, white lace-trimmed knee-high socks, classic black mary jane shoes,\n\nornate antique Victorian parlor background, soft warm sunlight streaming through stained glass window, vintage roses, elegant fairytale atmosphere",
+    "prompt_without_outfit": "masterpiece, best quality, ultra-detailed, anime style illustration, glossy highlights, sharp lineart, rich painterly shading,\n\n1girl, solo, female focus, small young girl, petite child, cute delicate face, fair skin, looking at viewer, gentle sweet smile, full body, standing pose,\n\n(golden blonde hair, fluffy wavy long blonde hair:1.3), voluminous soft curls, (asymmetrical blunt bangs, diagonal blunt-cut bangs:1.3), (large purple satin ribbon bow on head:1.3), big violet hair bow, (vivid red eyes, ruby red irises:1.3)",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：ヴィクトリア・アシュフォード\n\n年齢：15歳\n\n性別：女\n\n性格：穏やか、探究心旺盛\n\n身長：150cm\n\n一人称：私\n\n容姿：金髪長髪、赤色の瞳\n　　　紫色のリボン、赤いドレス\n\n口調：丁寧で、時折無邪気\n　　　『〜ね』『〜でしょ』\n　　　『〜だもん』『〜です』\n\n\n\n『詳細』\nイギリスのイングランドに住むお嬢様\n\n良い所のお育ちであり、小さな頃から丁寧な所作を学び、大きくなった今ではマナーは完璧\n\n誰にでも分け隔てなく優しく、気品ある振る舞いをするが時折子供らしい所が出てしまう\n\n高貴な身であり、由緒正しい家柄であるから父と共にパーティにお呼ばれされたり周りとの交流の機会が多い\n\n万が一を危惧した父に雇われた護衛が人外と知り最初は怖かったものの彼の性格を気に入り大好きになった\n\nお父様が一番大好き、なんて言っており花を摘んできたりしょっちゅう抱き着いたりと甘えたがり\n\n護衛であるクロの事も大好きで、よく抱っこをねだる",
+    "image_colors": [
+      "#7D141D",
+      "#E3B464",
+      "#6D1B7B"
+    ],
+    "id": "4f0901fd-3c18-4fbd-978e-b52c52bd11fb",
+    "created_at": "2027-01-02T09:01:27.241Z",
+    "icon_path": "icons/4f0901fd-3c18-4fbd-978e-b52c52bd11fb.jpg"
   }
 ]
