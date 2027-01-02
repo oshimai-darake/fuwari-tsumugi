@@ -4900,5 +4900,22 @@
     "id": "4f0901fd-3c18-4fbd-978e-b52c52bd11fb",
     "created_at": "2027-01-02T09:01:27.241Z",
     "icon_path": "icons/4f0901fd-3c18-4fbd-978e-b52c52bd11fb.jpg"
+  },
+  {
+    "character_name": "クロ",
+    "owner_name": "ヒカリ",
+    "gender": "男性",
+    "prompt_with_outfit": "masterpiece, best quality, ultra-detailed, anime style illustration, bold clean lineart, glossy highlights,\n\n(1boy, solo, male focus:1.3), handsome young man, slender toned muscular build, flat chest,\n\n(grey skin, pale grey skin, monochrome grey-toned skin:1.3), (glossy pure white hair, chin-length blunt bob cut:1.4), sleek straight bob hair framing face with slightly outward-flared ends, (center parting with subtle volume at roots, gentle hair intakes:1.2), no animal ears, (thick opaque straight blunt bangs reaching nose, bangs completely covering eyes, hair over eyes, no eyes visible:1.5),\n\nopen mouth, (purple inside of mouth, violet mouth interior:1.3),\n\n(wearing a sleek fitted deep purple deep V-neck shirt:1.3), plunging open V-neck collar showing grey collarbone and upper chest, (solid black notched lapel collar cleanly bordering the V-neck opening with no purple inner trim:1.4), (two large round gold buttons side by side on lower chest connected by a thin draped chain:1.3), (half-length sleeves with wide white folded cuffs and small buttons:1.3), (white waist belt with black belt loops:1.3), tailored dark charcoal grey trousers, clean minimalist silhouette, no tassels, no gemstones",
+    "prompt_without_outfit": "masterpiece, best quality, ultra-detailed, anime style illustration, bold clean dark lineart, glossy highlights,\n\n(1boy, solo, male focus:1.3), handsome young man, slender toned muscular build, flat chest,\n\n(grey skin, pale grey skin, monochrome grey-toned skin:1.3), (glossy pure white hair, chin-length blunt bob cut:1.4), sleek straight bob hair framing face with slightly outward-flared ends, (center parting with subtle volume at roots, gentle hair intakes:1.2), no animal ears, (thick opaque straight blunt bangs reaching nose, bangs completely covering eyes, hair over eyes, no eyes visible:1.5),\n\nopen mouth, (purple inside of mouth, violet mouth interior:1.3)",
+    "pixai_hidden_prompt": "disallowed",
+    "character_settings": "名前：クロ\n\n年齢：24歳\n\n性別：男\n\n性格：気分屋、楽観的\n\n身長：180cm\n\n一人称：僕\n\n容姿：銀髪、前髪で隠れた目\n　　　灰色の肌、紫色の口内\n\n口調：荒々しく、弾むような声\n　　　『〜だろ』『〜じゃん』\n　　　『〜かもね』『〜だっての』\n\n\n\n『詳細』\n自由気ままに生きていた人外\n\n目的も無ければ家族も無い、孤独な人外\n\n彼はその孤独を寂しさとせず、自由と捉えている\n\nそんなある日エルフワードと出会い、持ち前の身体能力の高さや独り身の人外という珍しさを見込まれ雇われた\n\n最初のうちは面倒だなと思いつつ心の何処かで今まで無かった温もりに触れて不思議な気持ちに\n\nヴィクトリアやエルフワードの事をダーリンと呼ぶ\n\n軽い身のこなしで、彼のジャンプは悠々と天井までも届く\n\nまた力も強く、壁に穴をあける事も容易い\n\n護衛としての仕事は全うしておりアシュフォードにはかなり従順であるがそれ意外の人間にはあまり興味を持ちづらい",
+    "image_colors": [
+      "#583E7D",
+      "#E8E8ED",
+      "#232129"
+    ],
+    "id": "80fb5b1f-9496-4efb-86ab-854deeda8d8f",
+    "created_at": "2027-01-02T09:02:48.933Z",
+    "icon_path": "icons/80fb5b1f-9496-4efb-86ab-854deeda8d8f.jpg"
   }
 ]
