@@ -4863,5 +4863,25 @@
     "id": "b8fd73c4-227c-4dd4-b6e9-61f296841b50",
     "created_at": "2027-01-01T15:26:07.345Z",
     "icon_path": "icons/b8fd73c4-227c-4dd4-b6e9-61f296841b50.jpg"
+  },
+  {
+    "character_name": "エルフワード・アッシュフォード",
+    "owner_name": "ゆんゆん",
+    "gender": "男性",
+    "prompt_with_outfit": "semi-realistic anime illustration,\n\n1man, 45-year-old handsome British aristocrat, dignified gentleman, mature masculine features, strong jawline, deep emerald green eyes, refined eyebrows, neatly groomed full upper-lip mustache, short trimmed goatee,\n\nbright golden blonde hair, rich warm gold color, healthy lustrous hair, classic deep side-parted hairstyle, voluminous top, long side-swept fringe, thick layered bangs swept diagonally across the forehead, softly separated wispy strands, feathered hair ends, naturally tousled hair, short neatly trimmed sides, elegant masculine hairstyle,\n\n193cm tall, 100kg, sturdy muscular build, broad shoulders, thick arms, strong chest, defined musculature,\n\ntailored deep burgundy formal jacket, elegant fitted jacket, luxurious woven fabric, antique gold buttons, ivory waistcoat, crisp white dress shirt, refined ivory cravat, elegant formal attire,\n\ngold pocket watch chain draped across the waistcoat, antique gold hunter-case pocket watch tucked into the waistcoat pocket,\n\nivory straight-leg dress trousers with pressed creases, polished black leather dress shoes",
+    "prompt_without_outfit": "semi-realistic anime illustration,\n\n1man, 45-year-old handsome British aristocrat, dignified gentleman, mature masculine features, strong jawline, deep emerald green eyes, refined eyebrows, neatly groomed full upper-lip mustache, short trimmed goatee,\n\nbright golden blonde hair, rich warm gold color, healthy lustrous hair, classic deep side-parted hairstyle, voluminous top, long side-swept fringe, thick layered bangs swept diagonally across the forehead, softly separated wispy strands, feathered hair ends, naturally tousled hair, short neatly trimmed sides, elegant masculine hairstyle,\n\n193cm tall, 100kg, sturdy muscular build, broad shoulders, thick arms, strong chest, defined musculature",
+    "pixai_hidden_prompt": "allowed",
+    "character_settings": "名前：Ælfweard Ashford\n45歳。193cm。100kg。\n一人称：私\n二人称：貴方、貴女、ヴィクちゃん、クロちゃん\n\nイングランドの良家の家長。娘であるヴィクトリアを愛してやまず、護衛としてクロを雇った。なお、独り身であるクロに対し「私がパパだ！」とパパを自称している。\nヴィクトリアが幼いうちに妻を亡くしている。妻を亡くした喪失感と共にこの子は守らなければという気持ちが生まれ「私はパパでありママである！　つまりパマ！」と迷言を発したこともある。\n\n家族愛に溢れており、家/家族を守るという意識/意思がとても強く、護衛のはずのクロですら守ろうとしてしまう。\nスキンシップは結構ダイナミック。\n\nイメソン\nYou're My Family / Doro Pesch\n\nイメカラ\n#B08D57\n#800020\n#006B50",
+    "image_colors": [
+      "#B08D57",
+      "#800020",
+      "#006B50"
+    ],
+    "image_songs": [
+      "You're My Family / Doro Pesch"
+    ],
+    "id": "d13b24b4-e563-4770-908f-3b3af98a206b",
+    "created_at": "2027-01-02T09:00:03.177Z",
+    "icon_path": "icons/d13b24b4-e563-4770-908f-3b3af98a206b.jpg"
   }
 ]
