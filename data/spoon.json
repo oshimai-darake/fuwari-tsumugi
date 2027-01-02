@@ -29,6 +29,11 @@
     {
       "name": "ゲーム",
       "icon": "game"
+    },
+    {
+      "name": "複合型個人サイト",
+      "icon": "spoon",
+      "felt": "ecru"
     }
   ],
   "authors": {
@@ -63,6 +68,11 @@
     },
     "name:さにむさん": {
       "name": "さにむさん"
+    },
+    "440c45d7-c282-4625-b320-87a8f5a73519": {
+      "name": "めると",
+      "profile_id": "440c45d7-c282-4625-b320-87a8f5a73519",
+      "hue": 282
     }
   },
   "sites": [
@@ -255,6 +265,16 @@
       "genre": "ゲーム",
       "author_key": "name:さにむさん",
       "created_at": "2026-12-30T09:59:00.029Z"
+    },
+    {
+      "id": "367bae3e-eaae-4afd-9b79-85988a7f97e3",
+      "name": "M_Lt_Do_N — MELT DOWN",
+      "url": "https://blackred3713x107-max.github.io/M_Lt_Do_N/index.html",
+      "desc": "プロンプトも、ガチャも、創作も。めるとの「作ってみたい」を集めた個人サイト『M_Lt_Do_N — MELT DOWN』です。",
+      "icon": "crown",
+      "genre": "複合型個人サイト",
+      "author_key": "440c45d7-c282-4625-b320-87a8f5a73519",
+      "created_at": "2027-01-02T06:28:55.028Z"
     }
   ]
 }
