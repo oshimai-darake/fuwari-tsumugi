@@ -2124,5 +2124,13 @@
     "status": "confirmed",
     "profile_id": "0c33ff5a-ff9a-4e9a-a2b6-582c6196ef4d",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "d13b24b4-e563-4770-908f-3b3af98a206b",
+    "character_name": "エルフワード・アッシュフォード",
+    "owner_name": "ゆんゆん",
+    "status": "confirmed",
+    "profile_id": "624928d9-1317-41c4-a8e5-c60052688dd8",
+    "candidate_profile_ids": []
   }
 ]
