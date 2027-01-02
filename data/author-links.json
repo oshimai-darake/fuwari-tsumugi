@@ -2140,5 +2140,13 @@
     "status": "confirmed",
     "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
     "candidate_profile_ids": []
+  },
+  {
+    "character_id": "80fb5b1f-9496-4efb-86ab-854deeda8d8f",
+    "character_name": "クロ",
+    "owner_name": "ヒカリ",
+    "status": "confirmed",
+    "profile_id": "d5eeb5b1-6be2-4738-81a8-451b62011322",
+    "candidate_profile_ids": []
   }
 ]
